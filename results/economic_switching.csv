@@ -1,0 +1,85 @@
+input,dc_share,basis,low,high,margin_at_low,margin_at_high,switching_value,note
+SWRO capital,0.4,capital,1120.0,1750.0,-87.62562,-166.72176000000002,,with MED cheaper across the range
+SWRO capital,0.4,lifecycle,1120.0,1750.0,-3.6189843228039535,-56.71703188745124,,with MED cheaper across the range
+SWRO capital,0.5,capital,1120.0,1750.0,-204.60270000000003,-315.78264,,with MED cheaper across the range
+SWRO capital,0.5,lifecycle,1120.0,1750.0,-32.06282441721169,-145.2924014197256,,with MED cheaper across the range
+MED capital,0.4,capital,1768.0,3388.0,-156.86212,-23.388860000000022,,with MED cheaper across the range
+MED capital,0.4,lifecycle,1768.0,3388.0,-51.576815872407224,33.39977175791813,2473.882568359375,with MED cheaper below
+MED capital,0.5,capital,1768.0,3388.0,-306.41118000000006,-62.819150000000036,,with MED cheaper across the range
+MED capital,0.5,lifecycle,1768.0,3388.0,-137.33286217783007,13.424010808163985,3020.672119140625,with MED cheaper below
+MSF capital,0.4,capital,2504.0,4566.0,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+MSF capital,0.4,lifecycle,2504.0,4566.0,-30.093698798244475,-30.093698798244475,,with MED cheaper across the range
+MSF capital,0.5,capital,2504.0,4566.0,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+MSF capital,0.5,lifecycle,2504.0,4566.0,-83.62506949242322,-83.62506949242322,,with MED cheaper across the range
+Storage capital,0.4,capital,130.0,205.0,-80.79243,-143.79243000000002,,with MED cheaper across the range
+Storage capital,0.4,lifecycle,130.0,205.0,7.148440545049084,-52.28898874241588,146.09954833984375,with MED cheaper above
+Storage capital,0.5,capital,130.0,205.0,-169.26605,-304.26605000000006,,with MED cheaper across the range
+Storage capital,0.5,lifecycle,130.0,205.0,-7.27849791866231,-139.11329435285165,,with MED cheaper across the range
+DAF + UF premium,0.4,capital,0.05,0.18,-113.01168000000001,-176.35474000000002,,with MED cheaper across the range
+DAF + UF premium,0.4,lifecycle,0.05,0.18,-26.073576907106542,-57.24553873317183,,with MED cheaper across the range
+DAF + UF premium,0.5,capital,0.05,0.18,-249.4853,-303.04761,,with MED cheaper across the range
+DAF + UF premium,0.5,lifecycle,0.05,0.18,-71.56470381900931,-123.82628840380357,,with MED cheaper across the range
+Subsurface intake premium,0.4,capital,0.045,0.2,-122.79242999999997,-122.79243,,with MED cheaper across the range
+Subsurface intake premium,0.4,lifecycle,0.045,0.2,-30.09369879824453,-30.09369879824459,,with MED cheaper across the range
+Subsurface intake premium,0.5,capital,0.045,0.2,-259.26605,-259.26604999999995,,with MED cheaper across the range
+Subsurface intake premium,0.5,lifecycle,0.045,0.2,-83.62506949242334,-83.62506949242334,,with MED cheaper across the range
+"Steam penalty, MED",0.4,capital,8.4,15.5,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+"Steam penalty, MED",0.4,lifecycle,8.4,15.5,-73.39615874108256,3.2153206210184067,14.883343505859376,with MED cheaper below
+"Steam penalty, MED",0.5,capital,8.4,15.5,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+"Steam penalty, MED",0.5,lifecycle,8.4,15.5,-177.544801024575,-16.988386069950366,,with MED cheaper across the range
+"Steam penalty, MSF",0.4,capital,8.9,17.2,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+"Steam penalty, MSF",0.4,lifecycle,8.9,17.2,-30.093698798244475,-30.093698798244475,,with MED cheaper across the range
+"Steam penalty, MSF",0.5,capital,8.9,17.2,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+"Steam penalty, MSF",0.5,lifecycle,8.9,17.2,-83.62506949242322,-83.62506949242322,,with MED cheaper across the range
+Electricity price,0.4,capital,0.032,0.064,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+Electricity price,0.4,lifecycle,0.032,0.064,-18.909537531251544,-31.250680998278256,,with MED cheaper across the range
+Electricity price,0.5,capital,0.032,0.064,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+Electricity price,0.5,lifecycle,0.032,0.064,-55.664666324940754,-86.51752499250767,,with MED cheaper across the range
+Value of lost CCGT output,0.4,capital,0.015,0.061,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+Value of lost CCGT output,0.4,lifecycle,0.015,0.061,-146.1438785643158,5.370483542649879,0.057091796874999996,with MED cheaper below
+Value of lost CCGT output,0.5,capital,0.015,0.061,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+Value of lost CCGT output,0.5,lifecycle,0.015,0.061,-294.6041765574019,-14.605277407104268,,with MED cheaper across the range
+Gas price,0.4,capital,2.15,9.0,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+Gas price,0.4,lifecycle,2.15,9.0,-30.093698798244475,-30.093698798244475,,with MED cheaper across the range
+Gas price,0.5,capital,2.15,9.0,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+Gas price,0.5,lifecycle,2.15,9.0,-83.62506949242322,-83.62506949242322,,with MED cheaper across the range
+Discount rate (real),0.4,capital,0.03,0.1,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+Discount rate (real),0.4,lifecycle,0.03,0.1,2.714318116205334,-45.984627555854615,0.0346826171875,with MED cheaper above
+Discount rate (real),0.5,capital,0.03,0.1,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+Discount rate (real),0.5,lifecycle,0.03,0.1,-20.979525454016198,-122.45832446856218,,with MED cheaper across the range
+Economic life,0.4,capital,20.0,30.0,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+Economic life,0.4,lifecycle,20.0,30.0,-36.62863082855068,-25.434382576771043,,with MED cheaper across the range
+Economic life,0.5,capital,20.0,30.0,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+Economic life,0.5,lifecycle,20.0,30.0,-99.5947264996064,-72.23892475520722,,with MED cheaper across the range
+Thermal availability,0.4,capital,0.88,0.95,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+Thermal availability,0.4,lifecycle,0.88,0.95,-32.3537211088115,-24.443643021826972,,with MED cheaper across the range
+Thermal availability,0.5,capital,0.88,0.95,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+Thermal availability,0.5,lifecycle,0.88,0.95,-89.27512526884084,-69.49993005137935,,with MED cheaper across the range
+Boiler efficiency (HHV),0.4,capital,0.8,0.9,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+Boiler efficiency (HHV),0.4,lifecycle,0.8,0.9,-30.093698798244475,-30.093698798244475,,with MED cheaper across the range
+Boiler efficiency (HHV),0.5,capital,0.8,0.9,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+Boiler efficiency (HHV),0.5,lifecycle,0.8,0.9,-83.62506949242322,-83.62506949242322,,with MED cheaper across the range
+Boiler capital,0.4,capital,80.0,170.0,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+Boiler capital,0.4,lifecycle,80.0,170.0,-30.093698798244475,-30.093698798244475,,with MED cheaper across the range
+Boiler capital,0.5,capital,80.0,170.0,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+Boiler capital,0.5,lifecycle,80.0,170.0,-83.62506949242322,-83.62506949242322,,with MED cheaper across the range
+SWRO energy,0.4,capital,2.8,5.4,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+SWRO energy,0.4,lifecycle,2.8,5.4,-20.406808613648195,-56.483801287647964,,with MED cheaper across the range
+SWRO energy,0.5,capital,2.8,5.4,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+SWRO energy,0.5,lifecycle,2.8,5.4,-59.40784403093244,-149.35753860218415,,with MED cheaper across the range
+MED electricity,0.4,capital,1.2,2.5,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+MED electricity,0.4,lifecycle,1.2,2.5,-38.39674752789847,-20.406808613648195,,with MED cheaper across the range
+MED electricity,0.5,capital,1.2,2.5,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+MED electricity,0.5,lifecycle,1.2,2.5,-104.38269131655818,-59.40784403093244,,with MED cheaper across the range
+Fixed O&M,0.4,capital,0.015,0.04,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+Fixed O&M,0.4,lifecycle,0.015,0.04,-31.70377999196006,-23.653374023382185,,with MED cheaper across the range
+Fixed O&M,0.5,capital,0.015,0.04,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+Fixed O&M,0.5,lifecycle,0.015,0.04,-87.39698184633289,-68.537420076785,,with MED cheaper across the range
+Storage O&M,0.4,capital,0.005,0.02,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+Storage O&M,0.4,lifecycle,0.005,0.02,-7.4391330997192995,-30.093698798244475,,with MED cheaper across the range
+Storage O&M,0.5,capital,0.005,0.02,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+Storage O&M,0.5,lifecycle,0.005,0.02,-34.017286632830405,-83.62506949242322,,with MED cheaper across the range
+DAF + UF running cost,0.4,capital,0.01,0.06,-122.79243000000002,-122.79243000000002,,with MED cheaper across the range
+DAF + UF running cost,0.4,lifecycle,0.01,0.06,-27.063038822949864,-53.41223952532687,,with MED cheaper across the range
+DAF + UF running cost,0.5,capital,0.01,0.06,-259.26605000000006,-259.26605000000006,,with MED cheaper across the range
+DAF + UF running cost,0.5,lifecycle,0.01,0.06,-74.5330895665395,-119.99298919595844,,with MED cheaper across the range

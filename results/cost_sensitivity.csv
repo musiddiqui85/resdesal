@@ -1,305 +1,721 @@
 parameter,value,dc_share,family,basis,design,steam,capital_musd,lifecycle_musd
-Base costs,1400.0,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,212.825,552.0550550425958
-Base costs,1400.0,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,249.34420438957477,537.8990675716378
-Base costs,1400.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,211.814,606.2427737360111
-Base costs,1400.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,260.30801920438955,601.8668804454929
-Base costs,1400.0,0.4,With MED,capital,4/2/4/0/4.5,CCGT,145.881,440.04100767235803
-Base costs,1400.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,176.103,369.9823371821487
-Base costs,1400.0,0.4,No thermal,capital,14/2/0/0/8,-,294.525,377.9107577340972
-Base costs,1400.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,294.525,377.9107577340972
-Base costs,1400.0,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,344.125,977.6823974014826
-Base costs,1400.0,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,439.54420438957476,757.0946392170305
-Base costs,1400.0,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,279.203,757.2929126444141
-Base costs,1400.0,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,355.7080192043896,728.8757681186089
-Base costs,1400.0,0.5,With MED,capital,5/2/6/0/4.5,CCGT,215.559,652.3786617392357
-Base costs,1400.0,0.5,With MED,lifecycle,9/2/4/0/5.5,CCGT,264.981,590.0965663385432
-Base costs,1400.0,0.5,No thermal,capital,14/2/0/0/10.5,-,515.925,625.111790890751
-Base costs,1400.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,515.925,625.111790890751
-"MED capital, USD per m³/d",1100.0,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,212.825,552.0550550425958
-"MED capital, USD per m³/d",1100.0,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,249.34420438957477,537.8990675716378
-"MED capital, USD per m³/d",1100.0,0.4,With MED and MSF,capital,0/2/5/1/4.5,CCGT,189.725,824.9881501429978
-"MED capital, USD per m³/d",1100.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,251.41901920438957,590.9061064280631
-"MED capital, USD per m³/d",1100.0,0.4,With MED,capital,0/2/8/0/4.5,CCGT,97.125,625.904062027055
-"MED capital, USD per m³/d",1100.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,158.325,348.0607891472888
-"MED capital, USD per m³/d",1100.0,0.4,No thermal,capital,14/2/0/0/8,-,294.525,377.9107577340972
-"MED capital, USD per m³/d",1100.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,294.525,377.9107577340972
-"MED capital, USD per m³/d",1100.0,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,344.125,977.6823974014826
-"MED capital, USD per m³/d",1100.0,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,439.54420438957476,757.0946392170305
-"MED capital, USD per m³/d",1100.0,0.5,With MED and MSF,capital,0/2/7/1/4.5,CCGT,238.325,1008.3044597099564
-"MED capital, USD per m³/d",1100.0,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,346.8190192043896,717.9149941011791
-"MED capital, USD per m³/d",1100.0,0.5,With MED,capital,0/2/11/0/4.5,CCGT,145.725,873.7467056651768
-"MED capital, USD per m³/d",1100.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,172.125,543.3870729586705
-"MED capital, USD per m³/d",1100.0,0.5,No thermal,capital,14/2/0/0/10.5,-,515.925,625.111790890751
-"MED capital, USD per m³/d",1100.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,515.925,625.111790890751
-"MED capital, USD per m³/d",2300.0,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,212.825,552.0550550425958
-"MED capital, USD per m³/d",2300.0,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,249.34420438957477,537.8990675716378
-"MED capital, USD per m³/d",2300.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,238.481,639.125095788301
-"MED capital, USD per m³/d",2300.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,286.9750192043896,634.7492024977829
-"MED capital, USD per m³/d",2300.0,0.4,With MED,capital,12/2/2/0/5,CCGT,229.437,435.7469812867283
-"MED capital, USD per m³/d",2300.0,0.4,With MED,lifecycle,11/2/1/0/7,CCGT,276.981,416.7464505467969
-"MED capital, USD per m³/d",2300.0,0.4,No thermal,capital,14/2/0/0/8,-,294.525,377.9107577340972
-"MED capital, USD per m³/d",2300.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,294.525,377.9107577340972
-"MED capital, USD per m³/d",2300.0,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,344.125,977.6823974014826
-"MED capital, USD per m³/d",2300.0,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,439.54420438957476,757.0946392170305
-"MED capital, USD per m³/d",2300.0,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,332.537,823.0575567489936
-"MED capital, USD per m³/d",2300.0,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,382.37501920438956,761.7580901708989
-"MED capital, USD per m³/d",2300.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,349.905,762.6025533072693
-"MED capital, USD per m³/d",2300.0,0.5,With MED,lifecycle,11/2/2/0/8,CCGT,442.137,669.8189244866969
-"MED capital, USD per m³/d",2300.0,0.5,No thermal,capital,14/2/0/0/10.5,-,515.925,625.111790890751
-"MED capital, USD per m³/d",2300.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,515.925,625.111790890751
-"DAF + UF premium, % of SWRO capital",0.05,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,204.1625,541.3735717569632
-"DAF + UF premium, % of SWRO capital",0.05,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,240.68170438957478,527.2175842860055
-"DAF + UF premium, % of SWRO capital",0.05,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,206.864,600.139069001364
-"DAF + UF premium, % of SWRO capital",0.05,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,255.35801920438956,595.763175710846
-"DAF + UF premium, % of SWRO capital",0.05,0.4,With MED,capital,8/2/3/0/4.5,CCGT,140.292,380.7456759747077
-"DAF + UF premium, % of SWRO capital",0.05,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,161.253,351.67122297820737
-"DAF + UF premium, % of SWRO capital",0.05,0.4,No thermal,capital,14/2/0/0/8,-,277.2,356.5477911628323
-"DAF + UF premium, % of SWRO capital",0.05,0.4,No thermal,lifecycle,14/2/0/0/8,-,277.2,356.5477911628323
-"DAF + UF premium, % of SWRO capital",0.05,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,339.175,971.5786926668354
-"DAF + UF premium, % of SWRO capital",0.05,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,428.40670438957477,743.3613035640745
-"DAF + UF premium, % of SWRO capital",0.05,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,270.5405,746.6114293587816
-"DAF + UF premium, % of SWRO capital",0.05,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,343.3330192043896,713.6165062819913
-"DAF + UF premium, % of SWRO capital",0.05,0.5,With MED,capital,8/2/5/0/4.5,CCGT,206.67,585.9835335765259
-"DAF + UF premium, % of SWRO capital",0.05,0.5,With MED,lifecycle,9/2/4/0/5.5,CCGT,253.8435,576.3632306855872
-"DAF + UF premium, % of SWRO capital",0.05,0.5,No thermal,capital,14/2/0/0/10.5,-,498.6,603.7488243194861
-"DAF + UF premium, % of SWRO capital",0.05,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,498.6,603.7488243194861
-"DAF + UF premium, % of SWRO capital",0.18,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,241.7,587.6599993280373
-"DAF + UF premium, % of SWRO capital",0.18,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,278.21920438957477,573.5040118570795
-"DAF + UF premium, % of SWRO capital",0.18,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,228.314,626.588456184835
-"DAF + UF premium, % of SWRO capital",0.18,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,276.80801920438955,622.2125628943168
-"DAF + UF premium, % of SWRO capital",0.18,0.4,With MED,capital,4/2/4/0/4.5,CCGT,162.381,460.38669012118174
-"DAF + UF premium, % of SWRO capital",0.18,0.4,With MED,lifecycle,10/2/2/0/5.5,CCGT,232.353,430.76412434059205
-"DAF + UF premium, % of SWRO capital",0.18,0.4,No thermal,capital,14/2/0/0/8,-,352.275,449.12064630498026
-"DAF + UF premium, % of SWRO capital",0.18,0.4,No thermal,lifecycle,14/2/0/0/8,-,352.275,449.12064630498026
-"DAF + UF premium, % of SWRO capital",0.18,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,360.625,998.0280798503063
-"DAF + UF premium, % of SWRO capital",0.18,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,476.66920438957476,802.8724247268839
-"DAF + UF premium, % of SWRO capital",0.18,0.5,With MED and MSF,capital,3/2/4/1/4.5,CCGT,296.156,895.1272047979813
-"DAF + UF premium, % of SWRO capital",0.18,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,396.9580192043896,779.7399742406683
-"DAF + UF premium, % of SWRO capital",0.18,0.5,With MED,capital,2/2/8/0/4.5,CCGT,231.687,792.2263297456565
-"DAF + UF premium, % of SWRO capital",0.18,0.5,With MED,lifecycle,9/2/4/0/5.5,CCGT,302.106,635.8743518483965
-"DAF + UF premium, % of SWRO capital",0.18,0.5,No thermal,capital,14/2/0/0/10.5,-,573.675,696.3216794616341
-"DAF + UF premium, % of SWRO capital",0.18,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,573.675,696.3216794616341
-"Subsurface intake premium, % of SWRO capital",0.045,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,205.8125,543.4081400018456
-"Subsurface intake premium, % of SWRO capital",0.045,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,242.33170438957475,529.2521525308879
-"Subsurface intake premium, % of SWRO capital",0.045,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,204.8015,597.595858695261
-"Subsurface intake premium, % of SWRO capital",0.045,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,253.29551920438956,593.219965404743
-"Subsurface intake premium, % of SWRO capital",0.045,0.4,With MED,capital,4/2/4/0/4.5,CCGT,138.8685,431.394092631608
-"Subsurface intake premium, % of SWRO capital",0.045,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,169.0905,361.33542214139857
-"Subsurface intake premium, % of SWRO capital",0.045,0.4,No thermal,capital,14/2/0/0/8,-,287.5125,369.26384269334716
-"Subsurface intake premium, % of SWRO capital",0.045,0.4,No thermal,lifecycle,14/2/0/0/8,-,287.5125,369.26384269334716
-"Subsurface intake premium, % of SWRO capital",0.045,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,337.1125,969.0354823607325
-"Subsurface intake premium, % of SWRO capital",0.045,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,432.53170438957477,748.4477241762804
-"Subsurface intake premium, % of SWRO capital",0.045,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,272.1905,748.6459976036639
-"Subsurface intake premium, % of SWRO capital",0.045,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,348.6955192043896,720.228853077859
-"Subsurface intake premium, % of SWRO capital",0.045,0.5,With MED,capital,5/2/6/0/4.5,CCGT,208.5465,643.7317466984856
-"Subsurface intake premium, % of SWRO capital",0.045,0.5,With MED,lifecycle,9/2/4/0/5.5,CCGT,257.9685,581.449651297793
-"Subsurface intake premium, % of SWRO capital",0.045,0.5,No thermal,capital,14/2/0/0/10.5,-,508.9125,616.4648758500009
-"Subsurface intake premium, % of SWRO capital",0.045,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,508.9125,616.4648758500009
-"Subsurface intake premium, % of SWRO capital",0.2,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,218.6,559.1760438996839
-"Subsurface intake premium, % of SWRO capital",0.2,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,255.11920438957478,545.0200564287262
-"Subsurface intake premium, % of SWRO capital",0.2,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,217.589,613.3637625930995
-"Subsurface intake premium, % of SWRO capital",0.2,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,266.0830192043896,608.9878693025813
-"Subsurface intake premium, % of SWRO capital",0.2,0.4,With MED,capital,4/2/4/0/4.5,CCGT,151.656,447.1619965294463
-"Subsurface intake premium, % of SWRO capital",0.2,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,181.878,377.103326039237
-"Subsurface intake premium, % of SWRO capital",0.2,0.4,No thermal,capital,14/2/0/0/8,-,300.3,385.0317465911856
-"Subsurface intake premium, % of SWRO capital",0.2,0.4,No thermal,lifecycle,14/2/0/0/8,-,300.3,385.0317465911856
-"Subsurface intake premium, % of SWRO capital",0.2,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,349.9,984.8033862585709
-"Subsurface intake premium, % of SWRO capital",0.2,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,445.3192043895748,764.2156280741187
-"Subsurface intake premium, % of SWRO capital",0.2,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,284.978,764.4139015015023
-"Subsurface intake premium, % of SWRO capital",0.2,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,361.48301920438956,735.9967569756973
-"Subsurface intake premium, % of SWRO capital",0.2,0.5,With MED,capital,5/2/6/0/4.5,CCGT,221.334,659.4996505963239
-"Subsurface intake premium, % of SWRO capital",0.2,0.5,With MED,lifecycle,9/2/4/0/5.5,CCGT,270.756,597.2175551956313
-"Subsurface intake premium, % of SWRO capital",0.2,0.5,No thermal,capital,14/2/0/0/10.5,-,521.7,632.2327797478392
-"Subsurface intake premium, % of SWRO capital",0.2,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,521.7,632.2327797478392
-"Storage capital, USD per m³",160.0,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,203.225,541.3363110574834
-"Storage capital, USD per m³",160.0,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,239.74420438957478,527.1803235865256
-"Storage capital, USD per m³",160.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,202.214,595.5240297508989
-"Storage capital, USD per m³",160.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,250.7080192043896,591.1481364603808
-"Storage capital, USD per m³",160.0,0.4,With MED,capital,4/2/4/0/4.5,CCGT,136.281,429.32226368724565
-"Storage capital, USD per m³",160.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,164.103,356.58390720075823
-"Storage capital, USD per m³",160.0,0.4,No thermal,capital,14/2/0/0/8,-,268.125,348.43421177503825
-"Storage capital, USD per m³",160.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,268.125,348.43421177503825
-"Storage capital, USD per m³",160.0,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,329.125,960.9343599247445
-"Storage capital, USD per m³",160.0,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,409.54420438957476,723.5985642635543
-"Storage capital, USD per m³",160.0,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,264.203,740.544875167676
-"Storage capital, USD per m³",160.0,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,337.7080192043896,708.7781231465234
-"Storage capital, USD per m³",160.0,0.5,With MED,capital,5/2/6/0/4.5,CCGT,200.559,635.6306242624977
-"Storage capital, USD per m³",160.0,0.5,With MED,lifecycle,11/2/2/0/8,CCGT,352.803,563.858990437946
-"Storage capital, USD per m³",160.0,0.5,No thermal,capital,14/2/0/0/10.5,-,464.925,568.1684634698416
-"Storage capital, USD per m³",160.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,464.925,568.1684634698416
-"Storage capital, USD per m³",200.0,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,222.425,562.773799027708
-"Storage capital, USD per m³",200.0,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,258.9442043895748,548.6178115567503
-"Storage capital, USD per m³",200.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,221.414,616.9615177211234
-"Storage capital, USD per m³",200.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,269.9080192043896,612.5856244306054
-"Storage capital, USD per m³",200.0,0.4,With MED,capital,4/2/4/0/4.5,CCGT,155.481,450.75975165747036
-"Storage capital, USD per m³",200.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,188.103,383.38076716353913
-"Storage capital, USD per m³",200.0,0.4,No thermal,capital,14/2/0/0/8,-,320.925,407.38730369315624
-"Storage capital, USD per m³",200.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,320.925,407.38730369315624
-"Storage capital, USD per m³",200.0,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,359.125,994.4304348782207
-"Storage capital, USD per m³",200.0,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,469.54420438957476,790.5907141705065
-"Storage capital, USD per m³",200.0,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,294.203,774.0409501211522
-"Storage capital, USD per m³",200.0,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,373.7080192043896,748.9734130906946
-"Storage capital, USD per m³",200.0,0.5,With MED,capital,5/2/6/0/4.5,CCGT,230.559,669.1266992159738
-"Storage capital, USD per m³",200.0,0.5,With MED,lifecycle,9/2/4/0/5.5,CCGT,285.981,613.5438188059763
-"Storage capital, USD per m³",200.0,0.5,No thermal,capital,14/2/0/0/10.5,-,566.925,682.0551183116604
-"Storage capital, USD per m³",200.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,566.925,682.0551183116604
-"CCGT steam penalty, kWh per m³",7.0,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,212.825,552.0550550425958
-"CCGT steam penalty, kWh per m³",7.0,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,249.34420438957477,537.8990675716378
-"CCGT steam penalty, kWh per m³",7.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,211.814,575.515947987838
-"CCGT steam penalty, kWh per m³",7.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,211.814,575.515947987838
-"CCGT steam penalty, kWh per m³",7.0,0.4,With MED,capital,4/2/4/0/4.5,CCGT,145.881,317.1337046796656
-"CCGT steam penalty, kWh per m³",7.0,0.4,With MED,lifecycle,8/2/3/0/4.5,CCGT,150.192,300.77260819948253
-"CCGT steam penalty, kWh per m³",7.0,0.4,No thermal,capital,14/2/0/0/8,-,294.525,377.9107577340972
-"CCGT steam penalty, kWh per m³",7.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,294.525,377.9107577340972
-"CCGT steam penalty, kWh per m³",7.0,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,344.125,977.6823974014826
-"CCGT steam penalty, kWh per m³",7.0,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,439.54420438957476,757.0946392170305
-"CCGT steam penalty, kWh per m³",7.0,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,279.203,695.8392611480677
-"CCGT steam penalty, kWh per m³",7.0,0.5,With MED and MSF,lifecycle,7/2/2/1/4.5,CCGT,279.203,695.8392611480677
-"CCGT steam penalty, kWh per m³",7.0,0.5,With MED,capital,5/2/6/0/4.5,CCGT,215.559,468.0177072501969
-"CCGT steam penalty, kWh per m³",7.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,216.57,444.5568143049546
-"CCGT steam penalty, kWh per m³",7.0,0.5,No thermal,capital,14/2/0/0/10.5,-,515.925,625.111790890751
-"CCGT steam penalty, kWh per m³",7.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,515.925,625.111790890751
-"CCGT steam penalty, kWh per m³",18.0,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,212.825,552.0550550425958
-"CCGT steam penalty, kWh per m³",18.0,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,249.34420438957477,537.8990675716378
-"CCGT steam penalty, kWh per m³",18.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,211.814,643.1149646338189
-"CCGT steam penalty, kWh per m³",18.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,260.30801920438955,601.8668804454929
-"CCGT steam penalty, kWh per m³",18.0,0.4,With MED,capital,4/2/4/0/4.5,CCGT,145.881,587.5297712635889
-"CCGT steam penalty, kWh per m³",18.0,0.4,With MED,lifecycle,12/2/2/0/5,boiler,200.05262962962965,389.54252554302815
-"CCGT steam penalty, kWh per m³",18.0,0.4,No thermal,capital,14/2/0/0/8,-,294.525,377.9107577340972
-"CCGT steam penalty, kWh per m³",18.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,294.525,377.9107577340972
-"CCGT steam penalty, kWh per m³",18.0,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,344.125,977.6823974014826
-"CCGT steam penalty, kWh per m³",18.0,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,439.54420438957476,757.0946392170305
-"CCGT steam penalty, kWh per m³",18.0,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,279.203,831.0372944400294
-"CCGT steam penalty, kWh per m³",18.0,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,355.7080192043896,728.8757681186089
-"CCGT steam penalty, kWh per m³",18.0,0.5,With MED,capital,5/2/6/0/4.5,CCGT,215.559,873.6118071260821
-"CCGT steam penalty, kWh per m³",18.0,0.5,With MED,lifecycle,11/2/2/0/8,boiler,412.7526296296296,623.6144687429968
-"CCGT steam penalty, kWh per m³",18.0,0.5,No thermal,capital,14/2/0/0/10.5,-,515.925,625.111790890751
-"CCGT steam penalty, kWh per m³",18.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,515.925,625.111790890751
-"Electricity price, USD per kWh",0.032,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,212.825,441.71366372279454
-"Electricity price, USD per kWh",0.032,0.4,With MSF,lifecycle,7/2/0/1/4.5,CCGT,212.825,441.71366372279454
-"Electricity price, USD per kWh",0.032,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,211.814,470.3343443880131
-"Electricity price, USD per kWh",0.032,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,211.814,470.3343443880131
-"Electricity price, USD per kWh",0.032,0.4,With MED,capital,4/2/4/0/4.5,CCGT,145.881,337.7728555595705
-"Electricity price, USD per kWh",0.032,0.4,With MED,lifecycle,8/2/3/0/4.5,CCGT,150.192,316.2519713594113
-"Electricity price, USD per kWh",0.032,0.4,No thermal,capital,14/2/0/0/8,-,294.525,377.9107577340972
-"Electricity price, USD per kWh",0.032,0.4,No thermal,lifecycle,14/2/0/0/8,-,294.525,377.9107577340972
-"Electricity price, USD per kWh",0.032,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,344.125,756.9996147618803
-"Electricity price, USD per kWh",0.032,0.5,With MSF,lifecycle,9/2/0/1/7,CCGT,403.025,660.9092353681871
-"Electricity price, USD per kWh",0.032,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,279.203,595.8174452682191
-"Electricity price, USD per kWh",0.032,0.5,With MED and MSF,lifecycle,7/2/2/1/4.5,CCGT,279.203,595.8174452682191
-"Electricity price, USD per kWh",0.032,0.5,With MED,capital,5/2/6/0/4.5,CCGT,215.559,498.9764335700543
-"Electricity price, USD per kWh",0.032,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,216.57,470.3557529048358
-"Electricity price, USD per kWh",0.032,0.5,No thermal,capital,14/2/0/0/10.5,-,515.925,625.111790890751
-"Electricity price, USD per kWh",0.032,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,515.925,625.111790890751
-"Electricity price, USD per kWh",0.064,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,212.825,609.8529266863011
-"Electricity price, USD per kWh",0.064,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,249.34420438957477,539.8920976283174
-"Electricity price, USD per kWh",0.064,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,211.814,677.4329033944864
-"Electricity price, USD per kWh",0.064,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,260.30801920438955,601.9467307857768
-"Electricity price, USD per kWh",0.064,0.4,With MED,capital,4/2/4/0/4.5,CCGT,145.881,493.61003973143715
-"Electricity price, USD per kWh",0.064,0.4,With MED,lifecycle,12/2/2/0/5,boiler,200.05262962962965,385.7161661102368
-"Electricity price, USD per kWh",0.064,0.4,No thermal,capital,14/2/0/0/8,-,294.525,377.9107577340972
-"Electricity price, USD per kWh",0.064,0.4,No thermal,lifecycle,14/2/0/0/8,-,294.525,377.9107577340972
-"Electricity price, USD per kWh",0.064,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,344.125,1093.2781406888932
-"Electricity price, USD per kWh",0.064,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,439.54420438957476,759.08766927371
-"Electricity price, USD per kWh",0.064,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,279.203,841.875300317659
-"Electricity price, USD per kWh",0.064,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,355.7080192043896,728.9556184588928
-"Electricity price, USD per kWh",0.064,0.5,With MED,capital,5/2/6/0/4.5,CCGT,215.559,732.7322098278544
-"Electricity price, USD per kWh",0.064,0.5,With MED,lifecycle,11/2/2/0/8,boiler,412.7526296296296,619.7881093102054
-"Electricity price, USD per kWh",0.064,0.5,No thermal,capital,14/2/0/0/10.5,-,515.925,625.111790890751
-"Electricity price, USD per kWh",0.064,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,515.925,625.111790890751
-Discount rate,0.04,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,212.825,667.576037350784
-Discount rate,0.04,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,249.34420438957477,636.1631828794964
-Discount rate,0.04,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,211.814,740.5610592631491
-Discount rate,0.04,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,260.30801920438955,718.1809115288648
-Discount rate,0.04,0.4,With MED,capital,4/2/4/0/4.5,CCGT,145.881,540.2138919347152
-Discount rate,0.04,0.4,With MED,lifecycle,11/2/1/0/7,CCGT,250.314,429.34312365350905
-Discount rate,0.04,0.4,No thermal,capital,14/2/0/0/8,-,294.525,406.30684027680104
-Discount rate,0.04,0.4,No thermal,lifecycle,14/2/0/0/8,-,294.525,406.30684027680104
-Discount rate,0.04,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,344.125,1193.433247918688
-Discount rate,0.04,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,439.54420438957476,865.2328705392928
-Discount rate,0.04,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,279.203,920.1010586778888
-Discount rate,0.04,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,355.7080192043896,855.953850616025
-Discount rate,0.04,0.5,With MED,capital,5/2/6/0/4.5,CCGT,215.559,801.1326877034467
-Discount rate,0.04,0.5,With MED,lifecycle,11/2/2/0/8,CCGT,388.803,677.355684497726
-Discount rate,0.04,0.5,No thermal,capital,14/2/0/0/10.5,-,515.925,662.2941252720442
-Discount rate,0.04,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,515.925,662.2941252720442
-Discount rate,0.12,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,212.825,441.1349088061845
-Discount rate,0.12,0.4,With MSF,lifecycle,7/2/0/1/4.5,CCGT,212.825,441.1349088061845
-Discount rate,0.12,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,211.814,477.2739615322895
-Discount rate,0.12,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,211.814,477.2739615322895
-Discount rate,0.12,0.4,With MED,capital,4/2/4/0/4.5,CCGT,145.881,343.85769318442215
-Discount rate,0.12,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,176.103,306.58841287387327
-Discount rate,0.12,0.4,No thermal,capital,14/2/0/0/8,-,294.525,350.6456015239889
-Discount rate,0.12,0.4,No thermal,lifecycle,14/2/0/0/8,-,294.525,350.6456015239889
-Discount rate,0.12,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,344.125,770.5242222211955
-Discount rate,0.12,0.5,With MSF,lifecycle,9/2/0/1/7,CCGT,403.025,650.8496193093902
-Discount rate,0.12,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,279.203,600.9689011472232
-Discount rate,0.12,0.5,With MED and MSF,lifecycle,10/2/1/1/5,CCGT,307.214,593.9474959813756
-Discount rate,0.12,0.5,With MED,capital,5/2/6/0/4.5,CCGT,215.559,509.54903907218824
-Discount rate,0.12,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,216.57,473.40998634608326
-Discount rate,0.12,0.5,No thermal,capital,14/2/0/0/10.5,-,515.925,589.4103115180998
-Discount rate,0.12,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,515.925,589.4103115180998
-"MSF capital, USD per m³/d",1700.0,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,175.785,506.3820806241454
-"MSF capital, USD per m³/d",1700.0,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,212.30420438957478,492.22609315318755
-"MSF capital, USD per m³/d",1700.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,174.774,560.5697993175608
-"MSF capital, USD per m³/d",1700.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,223.26801920438956,556.1939060270427
-"MSF capital, USD per m³/d",1700.0,0.4,With MED,capital,4/2/4/0/4.5,CCGT,145.881,440.04100767235803
-"MSF capital, USD per m³/d",1700.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,176.103,369.9823371821487
-"MSF capital, USD per m³/d",1700.0,0.4,No thermal,capital,14/2/0/0/8,-,294.525,377.9107577340972
-"MSF capital, USD per m³/d",1700.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,294.525,377.9107577340972
-"MSF capital, USD per m³/d",1700.0,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,270.045,886.3364485645818
-"MSF capital, USD per m³/d",1700.0,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,402.50420438957474,711.4216647985802
-"MSF capital, USD per m³/d",1700.0,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,242.163,711.6199382259636
-"MSF capital, USD per m³/d",1700.0,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,318.66801920438957,683.2027937001586
-"MSF capital, USD per m³/d",1700.0,0.5,With MED,capital,5/2/6/0/4.5,CCGT,215.559,652.3786617392357
-"MSF capital, USD per m³/d",1700.0,0.5,With MED,lifecycle,9/2/4/0/5.5,CCGT,264.981,590.0965663385432
-"MSF capital, USD per m³/d",1700.0,0.5,No thermal,capital,14/2/0/0/10.5,-,515.925,625.111790890751
-"MSF capital, USD per m³/d",1700.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,515.925,625.111790890751
-"MSF capital, USD per m³/d",2800.0,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,277.645,631.9827602748838
-"MSF capital, USD per m³/d",2800.0,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,314.16420438957476,617.826772803926
-"MSF capital, USD per m³/d",2800.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,276.634,686.1704789682992
-"MSF capital, USD per m³/d",2800.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,325.12801920438955,681.7945856777811
-"MSF capital, USD per m³/d",2800.0,0.4,With MED,capital,4/2/4/0/4.5,CCGT,145.881,440.04100767235803
-"MSF capital, USD per m³/d",2800.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,176.103,369.9823371821487
-"MSF capital, USD per m³/d",2800.0,0.4,No thermal,capital,14/2/0/0/8,-,294.525,377.9107577340972
-"MSF capital, USD per m³/d",2800.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,294.525,377.9107577340972
-"MSF capital, USD per m³/d",2800.0,0.5,With MSF,capital,9/2/0/1/7,CCGT,467.845,851.1783319202764
-"MSF capital, USD per m³/d",2800.0,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,504.36420438957475,837.0223444493187
-"MSF capital, USD per m³/d",2800.0,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,344.023,837.2206178767021
-"MSF capital, USD per m³/d",2800.0,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,420.5280192043896,808.8034733508971
-"MSF capital, USD per m³/d",2800.0,0.5,With MED,capital,5/2/6/0/4.5,CCGT,215.559,652.3786617392357
-"MSF capital, USD per m³/d",2800.0,0.5,With MED,lifecycle,9/2/4/0/5.5,CCGT,264.981,590.0965663385432
-"MSF capital, USD per m³/d",2800.0,0.5,No thermal,capital,14/2/0/0/10.5,-,515.925,625.111790890751
-"MSF capital, USD per m³/d",2800.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,515.925,625.111790890751
-"MSF CCGT steam penalty, kWh per m³",8.0,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,212.825,436.82168085639944
-"MSF CCGT steam penalty, kWh per m³",8.0,0.4,With MSF,lifecycle,7/2/0/1/4.5,CCGT,212.825,436.82168085639944
-"MSF CCGT steam penalty, kWh per m³",8.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,211.814,491.0093995498149
-"MSF CCGT steam penalty, kWh per m³",8.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,211.814,491.0093995498149
-"MSF CCGT steam penalty, kWh per m³",8.0,0.4,With MED,capital,4/2/4/0/4.5,CCGT,145.881,440.04100767235803
-"MSF CCGT steam penalty, kWh per m³",8.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,176.103,369.9823371821487
-"MSF CCGT steam penalty, kWh per m³",8.0,0.4,No thermal,capital,14/2/0/0/8,-,294.525,377.9107577340972
-"MSF CCGT steam penalty, kWh per m³",8.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,294.525,377.9107577340972
-"MSF CCGT steam penalty, kWh per m³",8.0,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,344.125,747.21564902909
-"MSF CCGT steam penalty, kWh per m³",8.0,0.5,With MSF,lifecycle,9/2/0/1/7,CCGT,403.025,656.017252501792
-"MSF CCGT steam penalty, kWh per m³",8.0,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,279.203,642.0595384582177
-"MSF CCGT steam penalty, kWh per m³",8.0,0.5,With MED and MSF,lifecycle,10/2/1/1/5,CCGT,307.214,618.0182872229308
-"MSF CCGT steam penalty, kWh per m³",8.0,0.5,With MED,capital,5/2/6/0/4.5,CCGT,215.559,652.3786617392357
-"MSF CCGT steam penalty, kWh per m³",8.0,0.5,With MED,lifecycle,9/2/4/0/5.5,CCGT,264.981,590.0965663385432
-"MSF CCGT steam penalty, kWh per m³",8.0,0.5,No thermal,capital,14/2/0/0/10.5,-,515.925,625.111790890751
-"MSF CCGT steam penalty, kWh per m³",8.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,515.925,625.111790890751
-"MSF CCGT steam penalty, kWh per m³",19.0,0.4,With MSF,capital,7/2/0/1/4.5,CCGT,212.825,648.0828668644259
-"MSF CCGT steam penalty, kWh per m³",19.0,0.4,With MSF,lifecycle,7/2/0/1/4.5,boiler,249.34420438957477,537.8990675716378
-"MSF CCGT steam penalty, kWh per m³",19.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,211.814,702.2705855578413
-"MSF CCGT steam penalty, kWh per m³",19.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,260.30801920438955,601.8668804454929
-"MSF CCGT steam penalty, kWh per m³",19.0,0.4,With MED,capital,4/2/4/0/4.5,CCGT,145.881,440.04100767235803
-"MSF CCGT steam penalty, kWh per m³",19.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,176.103,369.9823371821487
-"MSF CCGT steam penalty, kWh per m³",19.0,0.4,No thermal,capital,14/2/0/0/8,-,294.525,377.9107577340972
-"MSF CCGT steam penalty, kWh per m³",19.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,294.525,377.9107577340972
-"MSF CCGT steam penalty, kWh per m³",19.0,0.5,With MSF,capital,4/2/0/2/4.5,CCGT,344.125,1169.738021045143
-"MSF CCGT steam penalty, kWh per m³",19.0,0.5,With MSF,lifecycle,9/2/0/1/7,boiler,439.54420438957476,757.0946392170305
-"MSF CCGT steam penalty, kWh per m³",19.0,0.5,With MED and MSF,capital,7/2/2/1/4.5,CCGT,279.203,853.3207244662441
-"MSF CCGT steam penalty, kWh per m³",19.0,0.5,With MED and MSF,lifecycle,10/2/1/1/5,boiler,355.7080192043896,728.8757681186089
-"MSF CCGT steam penalty, kWh per m³",19.0,0.5,With MED,capital,5/2/6/0/4.5,CCGT,215.559,652.3786617392357
-"MSF CCGT steam penalty, kWh per m³",19.0,0.5,With MED,lifecycle,9/2/4/0/5.5,CCGT,264.981,590.0965663385432
-"MSF CCGT steam penalty, kWh per m³",19.0,0.5,No thermal,capital,14/2/0/0/10.5,-,515.925,625.111790890751
-"MSF CCGT steam penalty, kWh per m³",19.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,515.925,625.111790890751
+Base costs,2062.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+Base costs,2062.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+Base costs,2062.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,657.5886765536026
+Base costs,2062.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,657.5886765536026
+Base costs,2062.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,410.8255505915694
+Base costs,2062.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,397.7761716151165
+Base costs,2062.0,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+Base costs,2062.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+Base costs,2062.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+Base costs,2062.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+Base costs,2062.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,824.3262662868196
+Base costs,2062.0,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,372.46453,824.3262662868196
+Base costs,2062.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,617.2468672342452
+Base costs,2062.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,617.2468672342452
+Base costs,2062.0,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+Base costs,2062.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MED capital, USD per m³/d",1768.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"MED capital, USD per m³/d",1768.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"MED capital, USD per m³/d",1768.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,279.60212,646.8471180165212
+"MED capital, USD per m³/d",1768.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,279.60212,646.8471180165212
+"MED capital, USD per m³/d",1768.0,0.4,With MED,capital,4/2/4/0/4.5,CCGT,155.72363,407.5430433527027
+"MED capital, USD per m³/d",1768.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,193.19569,376.29305454095373
+"MED capital, USD per m³/d",1768.0,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"MED capital, USD per m³/d",1768.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"MED capital, USD per m³/d",1768.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"MED capital, USD per m³/d",1768.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"MED capital, USD per m³/d",1768.0,0.5,With MED and MSF,capital,5/2/3/1/4.5,CCGT,351.45306,840.1761400818463
+"MED capital, USD per m³/d",1768.0,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,355.04209,802.843149212657
+"MED capital, USD per m³/d",1768.0,0.5,With MED,capital,5/2/6/0/4.5,CCGT,227.57457,600.8720654180277
+"MED capital, USD per m³/d",1768.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,231.1636,563.5390745488384
+"MED capital, USD per m³/d",1768.0,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MED capital, USD per m³/d",1768.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MED capital, USD per m³/d",3388.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"MED capital, USD per m³/d",3388.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"MED capital, USD per m³/d",3388.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,327.60272,706.0352977106429
+"MED capital, USD per m³/d",3388.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,327.60272,706.0352977106429
+"MED capital, USD per m³/d",3388.0,0.4,With MED,capital,12/2/2/0/5,CCGT,289.19689,494.6694139291972
+"MED capital, USD per m³/d",3388.0,0.4,With MED,lifecycle,13/2/1/0/6.5,CCGT,300.89132,461.2696421712791
+"MED capital, USD per m³/d",3388.0,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"MED capital, USD per m³/d",3388.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"MED capital, USD per m³/d",3388.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"MED capital, USD per m³/d",3388.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"MED capital, USD per m³/d",3388.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,451.04329,921.2195086009004
+"MED capital, USD per m³/d",3388.0,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,451.93772,874.5025628764796
+"MED capital, USD per m³/d",3388.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,471.1666,859.4799730194471
+"MED capital, USD per m³/d",3388.0,0.5,With MED,lifecycle,13/2/1/0/9,CCGT,506.09132,714.2959475348324
+"MED capital, USD per m³/d",3388.0,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MED capital, USD per m³/d",3388.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"SWRO capital, USD per m³/d",1120.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,306.8998,641.7792516190087
+"SWRO capital, USD per m³/d",1120.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,306.8998,641.7792516190087
+"SWRO capital, USD per m³/d",1120.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,321.37126,698.3514609620037
+"SWRO capital, USD per m³/d",1120.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,321.37126,698.3514609620037
+"SWRO capital, USD per m³/d",1120.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,207.93438,433.19477762460326
+"SWRO capital, USD per m³/d",1120.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,215.06292,403.2569162146139
+"SWRO capital, USD per m³/d",1120.0,0.4,No thermal,capital,14/2/0/0/8,-,295.56,406.87590053741786
+"SWRO capital, USD per m³/d",1120.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,295.56,406.87590053741786
+"SWRO capital, USD per m³/d",1120.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,473.5798,856.3996164279191
+"SWRO capital, USD per m³/d",1120.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,473.5798,856.3996164279191
+"SWRO capital, USD per m³/d",1120.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,411.32272,872.2411992732475
+"SWRO capital, USD per m³/d",1120.0,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,440.77126,860.7335174681467
+"SWRO capital, USD per m³/d",1120.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,312.3573,663.6567252788419
+"SWRO capital, USD per m³/d",1120.0,0.5,With MED,lifecycle,11/2/3/0/6.5,CCGT,374.61438,647.8151424335138
+"SWRO capital, USD per m³/d",1120.0,0.5,No thermal,capital,14/2/0/0/10.5,-,516.96,679.8779668507254
+"SWRO capital, USD per m³/d",1120.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,516.96,679.8779668507254
+"SWRO capital, USD per m³/d",1750.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,269.8243,596.0625031565017
+"SWRO capital, USD per m³/d",1750.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,269.8243,596.0625031565017
+"SWRO capital, USD per m³/d",1750.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,258.06886,620.2950652863419
+"SWRO capital, USD per m³/d",1750.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,258.06886,620.2950652863419
+"SWRO capital, USD per m³/d",1750.0,0.4,With MED,capital,4/2/4/0/4.5,CCGT,161.44074,414.5926496911872
+"SWRO capital, USD per m³/d",1750.0,0.4,With MED,lifecycle,8/2/3/0/4.5,CCGT,173.19618,390.36008756134703
+"SWRO capital, USD per m³/d",1750.0,0.4,No thermal,capital,14/2/0/0/8,-,328.1625,447.07711944879827
+"SWRO capital, USD per m³/d",1750.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,328.1625,447.07711944879827
+"SWRO capital, USD per m³/d",1750.0,0.5,With MSF,capital,5/2/0/2/4.5,CCGT,427.0361,1019.9284638715409
+"SWRO capital, USD per m³/d",1750.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,442.1743,817.6743842978261
+"SWRO capital, USD per m³/d",1750.0,0.5,With MED and MSF,capital,5/2/3/1/4.5,CCGT,330.40798,814.2260482763861
+"SWRO capital, USD per m³/d",1750.0,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,336.91342,780.4891999375349
+"SWRO capital, USD per m³/d",1750.0,0.5,With MED,capital,5/2/6/0/4.5,CCGT,233.77986,608.5236326812313
+"SWRO capital, USD per m³/d",1750.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,240.2853,574.7867843423801
+"SWRO capital, USD per m³/d",1750.0,0.5,No thermal,capital,14/2/0/0/10.5,-,549.5625,720.0791857621057
+"SWRO capital, USD per m³/d",1750.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,549.5625,720.0791857621057
+"DAF + UF premium, % of SWRO capital",0.05,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,274.49715,601.8244620795919
+"DAF + UF premium, % of SWRO capital",0.05,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,274.49715,601.8244620795919
+"DAF + UF premium, % of SWRO capital",0.05,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,281.79284,649.5484327713266
+"DAF + UF premium, % of SWRO capital",0.05,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,281.79284,649.5484327713266
+"DAF + UF premium, % of SWRO capital",0.05,0.4,With MED,capital,8/2/3/0/4.5,CCGT,176.75232,394.74506302701735
+"DAF + UF premium, % of SWRO capital",0.05,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,191.05663,373.65544026828826
+"DAF + UF premium, % of SWRO capital",0.05,0.4,No thermal,capital,14/2/0/0/8,-,289.764,399.7290171753948
+"DAF + UF premium, % of SWRO capital",0.05,0.4,No thermal,lifecycle,14/2/0/0/8,-,289.764,399.7290171753948
+"DAF + UF premium, % of SWRO capital",0.05,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,439.247775,814.0657692476115
+"DAF + UF premium, % of SWRO capital",0.05,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,439.247775,814.0657692476115
+"DAF + UF premium, % of SWRO capital",0.05,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,359.42353,808.2457787222676
+"DAF + UF premium, % of SWRO capital",0.05,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,397.977215,807.9653932093179
+"DAF + UF premium, % of SWRO capital",0.05,0.5,With MED,capital,8/2/5/0/4.5,CCGT,261.6787,601.166379669693
+"DAF + UF premium, % of SWRO capital",0.05,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,261.6787,601.166379669693
+"DAF + UF premium, % of SWRO capital",0.05,0.5,No thermal,capital,14/2/0/0/10.5,-,511.164,672.7310834887023
+"DAF + UF premium, % of SWRO capital",0.05,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,511.164,672.7310834887023
+"DAF + UF premium, % of SWRO capital",0.18,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,331.00815,671.5065748593178
+"DAF + UF premium, % of SWRO capital",0.18,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,331.00815,671.5065748593178
+"DAF + UF premium, % of SWRO capital",0.18,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,310.04834,684.3894891611895
+"DAF + UF premium, % of SWRO capital",0.18,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,310.04834,684.3894891611895
+"DAF + UF premium, % of SWRO capital",0.18,0.4,With MED,capital,4/2/4/0/4.5,CCGT,212.30351,477.31009010861493
+"DAF + UF premium, % of SWRO capital",0.18,0.4,With MED,lifecycle,8/2/3/0/4.5,CCGT,233.26332,464.42717580674326
+"DAF + UF premium, % of SWRO capital",0.18,0.4,No thermal,capital,14/2/0/0/8,-,388.65825,521.6727145399151
+"DAF + UF premium, % of SWRO capital",0.18,0.4,No thermal,lifecycle,14/2/0/0/8,-,388.65825,521.6727145399151
+"DAF + UF premium, % of SWRO capital",0.18,0.5,With MSF,capital,5/2/0/2/4.5,CCGT,502.5003,1112.9812305051485
+"DAF + UF premium, % of SWRO capital",0.18,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,516.9504,909.8786743197346
+"DAF + UF premium, % of SWRO capital",0.18,0.5,With MED and MSF,capital,5/2/3/1/4.5,CCGT,404.75547,905.9018314525738
+"DAF + UF premium, % of SWRO capital",0.18,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,415.93453,877.9278915019935
+"DAF + UF premium, % of SWRO capital",0.18,0.5,With MED,capital,5/2/6/0/4.5,CCGT,307.01064,698.8224323999993
+"DAF + UF premium, % of SWRO capital",0.18,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,318.1897,670.848492449419
+"DAF + UF premium, % of SWRO capital",0.18,0.5,No thermal,capital,14/2/0/0/10.5,-,610.05825,794.6747808532226
+"DAF + UF premium, % of SWRO capital",0.18,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,610.05825,794.6747808532226
+"Subsurface intake premium, % of SWRO capital",0.045,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,278.300775,606.5146042859195
+"Subsurface intake premium, % of SWRO capital",0.045,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,278.300775,606.5146042859195
+"Subsurface intake premium, % of SWRO capital",0.045,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,279.075965,646.198331195378
+"Subsurface intake premium, % of SWRO capital",0.045,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,279.075965,646.198331195378
+"Subsurface intake premium, % of SWRO capital",0.045,0.4,With MED,capital,8/2/3/0/4.5,CCGT,180.555945,399.435205233345
+"Subsurface intake premium, % of SWRO capital",0.045,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,201.380755,386.385826256892
+"Subsurface intake premium, % of SWRO capital",0.045,0.4,No thermal,capital,14/2/0/0/8,-,303.348375,416.47952505513655
+"Subsurface intake premium, % of SWRO capital",0.045,0.4,No thermal,lifecycle,14/2/0/0/8,-,303.348375,416.47952505513655
+"Subsurface intake premium, % of SWRO capital",0.045,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,447.941775,824.7860942906462
+"Subsurface intake premium, % of SWRO capital",0.045,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,447.941775,824.7860942906462
+"Subsurface intake premium, % of SWRO capital",0.045,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,363.227155,812.9359209285954
+"Subsurface intake premium, % of SWRO capital",0.045,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,363.227155,812.9359209285954
+"Subsurface intake premium, % of SWRO capital",0.045,0.5,With MED,capital,8/2/5/0/4.5,CCGT,265.482325,605.8565218760208
+"Subsurface intake premium, % of SWRO capital",0.045,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,265.482325,605.8565218760208
+"Subsurface intake premium, % of SWRO capital",0.045,0.5,No thermal,capital,14/2/0/0/10.5,-,524.748375,689.4815913684441
+"Subsurface intake premium, % of SWRO capital",0.045,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,524.748375,689.4815913684441
+"Subsurface intake premium, % of SWRO capital",0.2,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,295.1454,627.2852340567994
+"Subsurface intake premium, % of SWRO capital",0.2,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,295.1454,627.2852340567994
+"Subsurface intake premium, % of SWRO capital",0.2,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,295.92059,666.968960966258
+"Subsurface intake premium, % of SWRO capital",0.2,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,295.92059,666.968960966258
+"Subsurface intake premium, % of SWRO capital",0.2,0.4,With MED,capital,8/2/3/0/4.5,CCGT,197.40057,420.2058350042249
+"Subsurface intake premium, % of SWRO capital",0.2,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,218.22538,407.1564560277718
+"Subsurface intake premium, % of SWRO capital",0.2,0.4,No thermal,capital,14/2/0/0/8,-,320.193,437.2501548260164
+"Subsurface intake premium, % of SWRO capital",0.2,0.4,No thermal,lifecycle,14/2/0/0/8,-,320.193,437.2501548260164
+"Subsurface intake premium, % of SWRO capital",0.2,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,464.7864,845.5567240615261
+"Subsurface intake premium, % of SWRO capital",0.2,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,464.7864,845.5567240615261
+"Subsurface intake premium, % of SWRO capital",0.2,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,380.07178,833.7065506994752
+"Subsurface intake premium, % of SWRO capital",0.2,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,380.07178,833.7065506994752
+"Subsurface intake premium, % of SWRO capital",0.2,0.5,With MED,capital,8/2/5/0/4.5,CCGT,282.32695,626.6271516469006
+"Subsurface intake premium, % of SWRO capital",0.2,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,282.32695,626.6271516469006
+"Subsurface intake premium, % of SWRO capital",0.2,0.5,No thermal,capital,14/2/0/0/10.5,-,541.593,710.252221139324
+"Subsurface intake premium, % of SWRO capital",0.2,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,541.593,710.252221139324
+"MED capital with heat integration, USD per m³/d",2268,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"MED capital with heat integration, USD per m³/d",2268,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"MED capital with heat integration, USD per m³/d",2268,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,294.41712,665.1150747122379
+"MED capital with heat integration, USD per m³/d",2268,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,294.41712,665.1150747122379
+"MED capital with heat integration, USD per m³/d",2268,0.4,With MED,capital,8/2/3/0/4.5,CCGT,208.10466,433.4047450674751
+"MED capital with heat integration, USD per m³/d",2268,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,222.82569,412.82896793238694
+"MED capital with heat integration, USD per m³/d",2268,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"MED capital with heat integration, USD per m³/d",2268,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"MED capital with heat integration, USD per m³/d",2268,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"MED capital with heat integration, USD per m³/d",2268,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"MED capital with heat integration, USD per m³/d",2268,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,384.67209,839.3790626040902
+"MED capital with heat integration, USD per m³/d",2268,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,418.75212,833.5823398780744
+"MED capital with heat integration, USD per m³/d",2268,0.5,With MED,capital,8/2/5/0/4.5,CCGT,305.2386,654.8788580274213
+"MED capital with heat integration, USD per m³/d",2268,0.5,With MED,lifecycle,11/2/3/0/6.5,CCGT,377.74566,651.6762350722017
+"MED capital with heat integration, USD per m³/d",2268,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MED capital with heat integration, USD per m³/d",2268,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MED capital with heat integration, USD per m³/d",2578,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"MED capital with heat integration, USD per m³/d",2578,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"MED capital with heat integration, USD per m³/d",2578,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,303.60242,676.4412078635821
+"MED capital with heat integration, USD per m³/d",2578,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,303.60242,676.4412078635821
+"MED capital with heat integration, USD per m³/d",2578,0.4,With MED,capital,8/2/3/0/4.5,CCGT,235.66056,467.383144521508
+"MED capital with heat integration, USD per m³/d",2578,0.4,With MED,lifecycle,13/2/1/0/6.5,CCGT,276.89102,431.67555232421824
+"MED capital with heat integration, USD per m³/d",2578,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"MED capital with heat integration, USD per m³/d",2578,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"MED capital with heat integration, USD per m³/d",2578,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"MED capital with heat integration, USD per m³/d",2578,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"MED capital with heat integration, USD per m³/d",2578,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,403.04269,862.0313289067786
+"MED capital with heat integration, USD per m³/d",2578,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,427.93742,844.9084730294187
+"MED capital with heat integration, USD per m³/d",2578,0.5,With MED,capital,8/2/5/0/4.5,CCGT,351.1651,711.5095237841427
+"MED capital with heat integration, USD per m³/d",2578,0.5,With MED,lifecycle,13/2/1/0/9,CCGT,482.09102,684.7018576877715
+"MED capital with heat integration, USD per m³/d",2578,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MED capital with heat integration, USD per m³/d",2578,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MED capital with heat integration, USD per m³/d",3093,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"MED capital with heat integration, USD per m³/d",3093,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"MED capital with heat integration, USD per m³/d",3093,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,318.86187,695.2572032601702
+"MED capital with heat integration, USD per m³/d",3093,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,318.86187,695.2572032601702
+"MED capital with heat integration, USD per m³/d",3093,0.4,With MED,capital,12/2/2/0/5,CCGT,271.71519,473.11322502825163
+"MED capital with heat integration, USD per m³/d",3093,0.4,With MED,lifecycle,13/2/1/0/6.5,CCGT,292.15047,450.49154772080635
+"MED capital with heat integration, USD per m³/d",3093,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"MED capital with heat integration, USD per m³/d",3093,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"MED capital with heat integration, USD per m³/d",3093,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"MED capital with heat integration, USD per m³/d",3093,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"MED capital with heat integration, USD per m³/d",3093,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,433.56159,899.6633196999549
+"MED capital with heat integration, USD per m³/d",3093,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,443.19687,863.7244684260068
+"MED capital with heat integration, USD per m³/d",3093,0.5,With MED,capital,8/2/5/0/4.5,CCGT,427.46235,805.5895007670832
+"MED capital with heat integration, USD per m³/d",3093,0.5,With MED,lifecycle,13/2/1/0/9,CCGT,497.35047,703.5178530843597
+"MED capital with heat integration, USD per m³/d",3093,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MED capital with heat integration, USD per m³/d",3093,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Storage capital, USD per m³",160.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,277.93815,606.0674616739192
+"Storage capital, USD per m³",160.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,277.93815,606.0674616739192
+"Storage capital, USD per m³",160.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,278.71334,645.7511885833778
+"Storage capital, USD per m³",160.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,278.71334,645.7511885833778
+"Storage capital, USD per m³",160.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,180.19332,398.98806262134474
+"Storage capital, USD per m³",160.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,198.61813,382.9793116523355
+"Storage capital, USD per m³",160.0,0.4,No thermal,capital,14/2/0/0/8,-,286.18575,395.316778495243
+"Storage capital, USD per m³",160.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,286.18575,395.316778495243
+"Storage capital, USD per m³",160.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,430.17915,802.8835047326136
+"Storage capital, USD per m³",160.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,430.17915,802.8835047326136
+"Storage capital, USD per m³",160.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,357.46453,805.8301913333436
+"Storage capital, USD per m³",160.0,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,391.64834,800.1614367845726
+"Storage capital, USD per m³",160.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,259.7197,598.7507922807691
+"Storage capital, USD per m³",160.0,0.5,With MED,lifecycle,11/2/3/0/6.5,CCGT,332.43432,595.804105680039
+"Storage capital, USD per m³",160.0,0.5,No thermal,capital,14/2/0/0/10.5,-,482.98575,637.9852818848497
+"Storage capital, USD per m³",160.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,482.98575,637.9852818848497
+"Storage capital, USD per m³",200.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,297.13815,629.7424376143687
+"Storage capital, USD per m³",200.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,297.13815,629.7424376143687
+"Storage capital, USD per m³",200.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,297.91334,669.4261645238273
+"Storage capital, USD per m³",200.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,297.91334,669.4261645238273
+"Storage capital, USD per m³",200.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,199.39332,422.66303856179417
+"Storage capital, USD per m³",200.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,222.61813,412.5730315778973
+"Storage capital, USD per m³",200.0,0.4,No thermal,capital,14/2/0/0/8,-,338.98575,460.42296233147897
+"Storage capital, USD per m³",200.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,338.98575,460.42296233147897
+"Storage capital, USD per m³",200.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,484.17915,869.4693745651276
+"Storage capital, USD per m³",200.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,484.17915,869.4693745651276
+"Storage capital, USD per m³",200.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,387.46453,842.8223412402959
+"Storage capital, USD per m³",200.0,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,387.46453,842.8223412402959
+"Storage capital, USD per m³",200.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,289.7197,635.7429421877213
+"Storage capital, USD per m³",200.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,289.7197,635.7429421877213
+"Storage capital, USD per m³",200.0,0.5,No thermal,capital,14/2/0/0/10.5,-,584.98575,763.7585915684873
+"Storage capital, USD per m³",200.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,584.98575,763.7585915684873
+"Storage capital, wider range, USD per m³",100.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,249.13815,570.5549977632451
+"Storage capital, wider range, USD per m³",100.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,249.13815,570.5549977632451
+"Storage capital, wider range, USD per m³",100.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,249.91334,610.2387246727037
+"Storage capital, wider range, USD per m³",100.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,249.91334,610.2387246727037
+"Storage capital, wider range, USD per m³",100.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,151.39332,363.47559871067057
+"Storage capital, wider range, USD per m³",100.0,0.4,With MED,lifecycle,13/2/1/0/6.5,CCGT,184.80194,318.123117252441
+"Storage capital, wider range, USD per m³",100.0,0.4,No thermal,capital,14/2/0/0/8,-,206.98575,297.65750274088913
+"Storage capital, wider range, USD per m³",100.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,206.98575,297.65750274088913
+"Storage capital, wider range, USD per m³",100.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,349.17915,703.0046999838426
+"Storage capital, wider range, USD per m³",100.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,349.17915,703.0046999838426
+"Storage capital, wider range, USD per m³",100.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,312.46453,750.3419664729153
+"Storage capital, wider range, USD per m³",100.0,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,328.64834,722.4779219799728
+"Storage capital, wider range, USD per m³",100.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,214.7197,543.2625674203408
+"Storage capital, wider range, USD per m³",100.0,0.5,With MED,lifecycle,13/2/1/0/9,CCGT,298.80194,458.6932868988595
+"Storage capital, wider range, USD per m³",100.0,0.5,No thermal,capital,14/2/0/0/10.5,-,329.98575,449.3253173593933
+"Storage capital, wider range, USD per m³",100.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,329.98575,449.3253173593933
+"Storage capital, wider range, USD per m³",300.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,345.13815,688.9298774654923
+"Storage capital, wider range, USD per m³",300.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,345.13815,688.9298774654923
+"Storage capital, wider range, USD per m³",300.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,345.91334,728.6136043749509
+"Storage capital, wider range, USD per m³",300.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,345.91334,728.6136043749509
+"Storage capital, wider range, USD per m³",300.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,247.39332,481.8504784129177
+"Storage capital, wider range, USD per m³",300.0,0.4,With MED,lifecycle,8/2/3/0/4.5,CCGT,247.39332,481.8504784129177
+"Storage capital, wider range, USD per m³",300.0,0.4,No thermal,capital,14/2/0/0/8,-,470.98575,623.1884219220689
+"Storage capital, wider range, USD per m³",300.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,470.98575,623.1884219220689
+"Storage capital, wider range, USD per m³",300.0,0.5,With MSF,capital,5/2/0/2/4.5,CCGT,565.33155,1190.4566644665215
+"Storage capital, wider range, USD per m³",300.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,619.17915,1035.9340491464127
+"Storage capital, wider range, USD per m³",300.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,462.46453,935.3027160076764
+"Storage capital, wider range, USD per m³",300.0,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,462.46453,935.3027160076764
+"Storage capital, wider range, USD per m³",300.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,364.7197,728.223316955102
+"Storage capital, wider range, USD per m³",300.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,364.7197,728.223316955102
+"Storage capital, wider range, USD per m³",300.0,0.5,No thermal,capital,14/2/0/0/10.5,-,839.98575,1078.1918657775811
+"Storage capital, wider range, USD per m³",300.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,839.98575,1078.1918657775811
+"Storage capital, wider range, USD per m³",400.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,393.13815,748.1173173166159
+"Storage capital, wider range, USD per m³",400.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,393.13815,748.1173173166159
+"Storage capital, wider range, USD per m³",400.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,393.91334,787.8010442260745
+"Storage capital, wider range, USD per m³",400.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,393.91334,787.8010442260745
+"Storage capital, wider range, USD per m³",400.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,295.39332,541.0379182640413
+"Storage capital, wider range, USD per m³",400.0,0.4,With MED,lifecycle,8/2/3/0/4.5,CCGT,295.39332,541.0379182640413
+"Storage capital, wider range, USD per m³",400.0,0.4,No thermal,capital,14/2/0/0/8,-,602.98575,785.9538815126585
+"Storage capital, wider range, USD per m³",400.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,602.98575,785.9538815126585
+"Storage capital, wider range, USD per m³",400.0,0.5,With MSF,capital,5/2/0/2/4.5,CCGT,640.33155,1282.937039233902
+"Storage capital, wider range, USD per m³",400.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,754.17915,1202.3987237276979
+"Storage capital, wider range, USD per m³",400.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,537.46453,1027.7830907750572
+"Storage capital, wider range, USD per m³",400.0,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,537.46453,1027.7830907750572
+"Storage capital, wider range, USD per m³",400.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,439.7197,820.7036917224824
+"Storage capital, wider range, USD per m³",400.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,439.7197,820.7036917224824
+"Storage capital, wider range, USD per m³",400.0,0.5,No thermal,capital,14/2/0/0/10.5,-,1094.98575,1392.6251399866753
+"Storage capital, wider range, USD per m³",400.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,1094.98575,1392.6251399866753
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,263.53815,588.3112297185821
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,263.53815,588.3112297185821
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,264.31334,627.9949566280408
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,264.31334,627.9949566280408
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,165.79332,381.2318306660076
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.4,With MED,lifecycle,13/2/1/0/6.5,CCGT,213.60194,353.63558116311515
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.4,No thermal,capital,14/2/0/0/8,-,246.58575,346.48714061806606
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,246.58575,346.48714061806606
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,389.67915,752.9441023582281
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,389.67915,752.9441023582281
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,334.96453,778.0860789031294
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,360.14834,761.3196793822727
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,237.2197,571.006679850555
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.5,With MED,lifecycle,13/2/1/0/9,CCGT,361.80194,536.3768017034591
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.5,No thermal,capital,14/2/0/0/10.5,-,406.48575,543.6552996221214
+"Storage capital, sourced reservoir range, USD per m³",130.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,406.48575,543.6552996221214
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,299.53815,632.7018096069249
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,299.53815,632.7018096069249
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,300.31334,672.3855365163834
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,300.31334,672.3855365163834
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,201.79332,425.6224105543504
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,225.61813,416.27224656859255
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.4,No thermal,capital,14/2/0/0/8,-,345.58575,468.56123531100843
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,345.58575,468.56123531100843
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,490.92915,877.7926082941918
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,490.92915,877.7926082941918
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,391.21453,847.4463599786649
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,391.21453,847.4463599786649
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,293.4697,640.3669609260903
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,293.4697,640.3669609260903
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.5,No thermal,capital,14/2/0/0/10.5,-,597.73575,779.480255278942
+"Storage capital, sourced reservoir range, USD per m³",205.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,597.73575,779.480255278942
+"Storage capital with pumping and transmission, USD per m³",800.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,585.13815,984.8670767211102
+"Storage capital with pumping and transmission, USD per m³",800.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,585.13815,984.8670767211102
+"Storage capital with pumping and transmission, USD per m³",800.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,585.91334,1024.5508036305687
+"Storage capital with pumping and transmission, USD per m³",800.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,585.91334,1024.5508036305687
+"Storage capital with pumping and transmission, USD per m³",800.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,487.39332,777.7876776685356
+"Storage capital with pumping and transmission, USD per m³",800.0,0.4,With MED,lifecycle,8/2/3/0/4.5,CCGT,487.39332,777.7876776685356
+"Storage capital with pumping and transmission, USD per m³",800.0,0.4,No thermal,capital,14/2/0/0/8,-,1130.98575,1437.0157198750178
+"Storage capital with pumping and transmission, USD per m³",800.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,1130.98575,1437.0157198750178
+"Storage capital with pumping and transmission, USD per m³",800.0,0.5,With MSF,capital,5/2/0/2/4.5,CCGT,940.33155,1652.8585383034244
+"Storage capital with pumping and transmission, USD per m³",800.0,0.5,With MSF,lifecycle,5/2/0/2/4.5,CCGT,940.33155,1652.8585383034244
+"Storage capital with pumping and transmission, USD per m³",800.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,837.46453,1397.7045898445792
+"Storage capital with pumping and transmission, USD per m³",800.0,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,837.46453,1397.7045898445792
+"Storage capital with pumping and transmission, USD per m³",800.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,739.7197,1190.6251907920048
+"Storage capital with pumping and transmission, USD per m³",800.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,739.7197,1190.6251907920048
+"Storage capital with pumping and transmission, USD per m³",800.0,0.5,No thermal,capital,14/2/0/0/10.5,-,2114.98575,2650.358236823051
+"Storage capital with pumping and transmission, USD per m³",800.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,2114.98575,2650.358236823051
+"CCGT steam penalty, kWh per m³",8.4,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"CCGT steam penalty, kWh per m³",8.4,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"CCGT steam penalty, kWh per m³",8.4,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,638.8047302471722
+"CCGT steam penalty, kWh per m³",8.4,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,638.8047302471722
+"CCGT steam penalty, kWh per m³",8.4,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,354.4737116722784
+"CCGT steam penalty, kWh per m³",8.4,0.4,With MED,lifecycle,8/2/3/0/4.5,CCGT,189.79332,354.4737116722784
+"CCGT steam penalty, kWh per m³",8.4,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"CCGT steam penalty, kWh per m³",8.4,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"CCGT steam penalty, kWh per m³",8.4,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"CCGT steam penalty, kWh per m³",8.4,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"CCGT steam penalty, kWh per m³",8.4,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,786.758373673959
+"CCGT steam penalty, kWh per m³",8.4,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,372.46453,786.758373673959
+"CCGT steam penalty, kWh per m³",8.4,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,523.3271357020934
+"CCGT steam penalty, kWh per m³",8.4,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,523.3271357020934
+"CCGT steam penalty, kWh per m³",8.4,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"CCGT steam penalty, kWh per m³",8.4,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"CCGT steam penalty, kWh per m³",15.5,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"CCGT steam penalty, kWh per m³",15.5,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,617.904949644144
+"CCGT steam penalty, kWh per m³",15.5,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,675.8508465737431
+"CCGT steam penalty, kWh per m³",15.5,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,675.8508465737431
+"CCGT steam penalty, kWh per m³",15.5,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,465.6120606519913
+"CCGT steam penalty, kWh per m³",15.5,0.4,With MED,lifecycle,13/2/1/0/6.5,CCGT,261.60194,431.08519103437936
+"CCGT steam penalty, kWh per m³",15.5,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"CCGT steam penalty, kWh per m³",15.5,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"CCGT steam penalty, kWh per m³",15.5,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"CCGT steam penalty, kWh per m³",15.5,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,836.1764396488705
+"CCGT steam penalty, kWh per m³",15.5,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,860.8506063271009
+"CCGT steam penalty, kWh per m³",15.5,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,412.64834,844.3181117395796
+"CCGT steam penalty, kWh per m³",15.5,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,708.5577173349483
+"CCGT steam penalty, kWh per m³",15.5,0.5,With MED,lifecycle,11/2/3/0/6.5,CCGT,359.43432,683.8835506567181
+"CCGT steam penalty, kWh per m³",15.5,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"CCGT steam penalty, kWh per m³",15.5,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Electricity price, USD per kWh",0.032,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,612.7648227193087
+"Electricity price, USD per kWh",0.032,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,612.7648227193087
+"Electricity price, USD per kWh",0.032,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,658.0406302622636
+"Electricity price, USD per kWh",0.032,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,658.0406302622636
+"Electricity price, USD per kWh",0.032,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,427.6017924920589
+"Electricity price, USD per kWh",0.032,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,408.9603328821094
+"Electricity price, USD per kWh",0.032,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"Electricity price, USD per kWh",0.032,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"Electricity price, USD per kWh",0.032,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,831.0363127240352
+"Electricity price, USD per kWh",0.032,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,831.0363127240352
+"Electricity price, USD per kWh",0.032,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,830.3703006289772
+"Electricity price, USD per kWh",0.032,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,412.64834,826.5078954281001
+"Electricity price, USD per kWh",0.032,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,645.2072704017277
+"Electricity price, USD per kWh",0.032,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,645.2072704017277
+"Electricity price, USD per kWh",0.032,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Electricity price, USD per kWh",0.032,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Electricity price, USD per kWh",0.064,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,618.4366869122305
+"Electricity price, USD per kWh",0.064,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,618.4366869122305
+"Electricity price, USD per kWh",0.064,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,657.5419227216722
+"Electricity price, USD per kWh",0.064,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,657.5419227216722
+"Electricity price, USD per kWh",0.064,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,409.0900772915188
+"Electricity price, USD per kWh",0.064,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,396.6191894150827
+"Electricity price, USD per kWh",0.064,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"Electricity price, USD per kWh",0.064,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"Electricity price, USD per kWh",0.064,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,836.7081769169571
+"Electricity price, USD per kWh",0.064,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,836.7081769169571
+"Electricity price, USD per kWh",0.064,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,823.7010213548723
+"Electricity price, USD per kWh",0.064,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,372.46453,823.7010213548723
+"Electricity price, USD per kWh",0.064,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,614.3544117341607
+"Electricity price, USD per kWh",0.064,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,614.3544117341607
+"Electricity price, USD per kWh",0.064,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Electricity price, USD per kWh",0.064,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Value of lost CCGT output, USD per kWh",0.015,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,464.0556334111379
+"Value of lost CCGT output, USD per kWh",0.015,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,464.0556334111379
+"Value of lost CCGT output, USD per kWh",0.015,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,461.54353890760075
+"Value of lost CCGT output, USD per kWh",0.015,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,461.54353890760075
+"Value of lost CCGT output, USD per kWh",0.015,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,284.2380863525823
+"Value of lost CCGT output, USD per kWh",0.015,0.4,With MED,lifecycle,4/2/4/0/4.5,CCGT,190.56851,281.72599184904516
+"Value of lost CCGT output, USD per kWh",0.015,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"Value of lost CCGT output, USD per kWh",0.015,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"Value of lost CCGT output, USD per kWh",0.015,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,682.3271234158644
+"Value of lost CCGT output, USD per kWh",0.015,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,682.3271234158644
+"Value of lost CCGT output, USD per kWh",0.015,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,586.0853072278221
+"Value of lost CCGT output, USD per kWh",0.015,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,372.46453,586.0853072278221
+"Value of lost CCGT output, USD per kWh",0.015,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,406.2677601692665
+"Value of lost CCGT output, USD per kWh",0.015,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,406.2677601692665
+"Value of lost CCGT output, USD per kWh",0.015,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Value of lost CCGT output, USD per kWh",0.015,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Value of lost CCGT output, USD per kWh",0.061,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,692.3481671762438
+"Value of lost CCGT output, USD per kWh",0.061,0.4,With MSF,lifecycle,8/2/0/1/4.5,boiler,326.20554288307915,654.491292720972
+"Value of lost CCGT output, USD per kWh",0.061,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,752.4492270274744
+"Value of lost CCGT output, USD per kWh",0.061,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,boiler,339.6599485693537,718.4168653107615
+"Value of lost CCGT output, USD per kWh",0.061,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,472.07754941688586
+"Value of lost CCGT output, USD per kWh",0.061,0.4,With MED,lifecycle,13/2/1/0/6.5,CCGT,261.60194,433.24035395601084
+"Value of lost CCGT output, USD per kWh",0.061,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"Value of lost CCGT output, USD per kWh",0.061,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"Value of lost CCGT output, USD per kWh",0.061,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,910.6196571809704
+"Value of lost CCGT output, USD per kWh",0.061,0.5,With MSF,lifecycle,11/2/0/1/6.5,boiler,495.84654288307917,872.7627827256986
+"Value of lost CCGT output, USD per kWh",0.061,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,939.6041497024636
+"Value of lost CCGT output, USD per kWh",0.061,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,boiler,463.9949485693537,886.8841304765981
+"Value of lost CCGT output, USD per kWh",0.061,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,719.3335319431058
+"Value of lost CCGT output, USD per kWh",0.061,0.5,With MED,lifecycle,13/2/1/0/9,CCGT,466.80194,686.2666593195642
+"Value of lost CCGT output, USD per kWh",0.061,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Value of lost CCGT output, USD per kWh",0.061,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+Discount rate,0.03,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,781.1825327194081
+Discount rate,0.03,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,781.1825327194081
+Discount rate,0.03,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,840.0960728982816
+Discount rate,0.03,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,840.0960728982816
+Discount rate,0.03,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,520.0665773279121
+Discount rate,0.03,0.4,With MED,lifecycle,13/2/1/0/6.5,CCGT,261.60194,487.5611988354654
+Discount rate,0.03,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,484.84688071926007
+Discount rate,0.03,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,484.84688071926007
+Discount rate,0.03,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,1023.488728633719
+Discount rate,0.03,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,1023.488728633719
+Discount rate,0.03,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,1047.650438887019
+Discount rate,0.03,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,412.64834,1030.3748808694975
+Discount rate,0.03,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,786.5344834955232
+Discount rate,0.03,0.5,With MED,lifecycle,11/2/3/0/6.5,CCGT,359.43432,762.372773242223
+Discount rate,0.03,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,783.3522986962392
+Discount rate,0.03,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,783.3522986962392
+Discount rate,0.1,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,544.8626668627711
+Discount rate,0.1,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,544.8626668627711
+Discount rate,0.1,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,575.9439302116921
+Discount rate,0.1,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,575.9439302116921
+Discount rate,0.1,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,361.956539819127
+Discount rate,0.1,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,356.396557758081
+Discount rate,0.1,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,402.3811853139356
+Discount rate,0.1,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,402.3811853139356
+Discount rate,0.1,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,752.3822229366424
+Discount rate,0.1,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,752.3822229366424
+Discount rate,0.1,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,724.4221210897372
+Discount rate,0.1,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,372.46453,724.4221210897372
+Discount rate,0.1,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,541.515994046093
+Discount rate,0.1,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,541.515994046093
+Discount rate,0.1,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,663.9743185146552
+Discount rate,0.1,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,663.9743185146552
+"Economic life, years",20.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,587.8672872396678
+"Economic life, years",20.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,587.8672872396678
+"Economic life, years",20.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,624.0133660028922
+"Economic life, years",20.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,624.0133660028922
+"Economic life, years",20.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,390.72882316566154
+"Economic life, years",20.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,380.7593585565001
+"Economic life, years",20.0,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,417.3879893850508
+"Economic life, years",20.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,417.3879893850508
+"Economic life, years",20.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,801.7171881413135
+"Economic life, years",20.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,801.7171881413135
+"Economic life, years",20.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,783.2420220385961
+"Economic life, years",20.0,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,372.46453,783.2420220385961
+"Economic life, years",20.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,586.10355796459
+"Economic life, years",20.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,586.10355796459
+"Economic life, years",20.0,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,685.6982844641964
+"Economic life, years",20.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,685.6982844641964
+"Economic life, years",30.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,639.3213878025317
+"Economic life, years",30.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,639.3213878025317
+"Economic life, years",30.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,681.5274089481313
+"Economic life, years",30.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,681.5274089481313
+"Economic life, years",30.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,425.1542394990922
+"Economic life, years",30.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,409.9089241447672
+"Economic life, years",30.0,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,435.3433067215382
+"Economic life, years",30.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,435.3433067215382
+"Economic life, years",30.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,860.7454097291105
+"Economic life, years",30.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,860.7454097291105
+"Economic life, years",30.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,853.6187646303345
+"Economic life, years",30.0,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,412.64834,852.8556030230827
+"Economic life, years",30.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,639.451616326895
+"Economic life, years",30.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,639.451616326895
+"Economic life, years",30.0,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,711.6905410821022
+"Economic life, years",30.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,711.6905410821022
+"MSF capital, USD per m³/d",2504.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,232.99675,550.6514948129759
+"MSF capital, USD per m³/d",2504.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,232.99675,550.6514948129759
+"MSF capital, USD per m³/d",2504.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,233.77194,590.3352217224344
+"MSF capital, USD per m³/d",2504.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,233.77194,590.3352217224344
+"MSF capital, USD per m³/d",2504.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,410.8255505915694
+"MSF capital, USD per m³/d",2504.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,397.7761716151165
+"MSF capital, USD per m³/d",2504.0,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"MSF capital, USD per m³/d",2504.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"MSF capital, USD per m³/d",2504.0,0.5,With MSF,capital,5/2/0/2/4.5,CCGT,366.24875,944.9733050833285
+"MSF capital, USD per m³/d",2504.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,402.63775,768.9229848177025
+"MSF capital, USD per m³/d",2504.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,317.92313,757.0728114556515
+"MSF capital, USD per m³/d",2504.0,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,317.92313,757.0728114556515
+"MSF capital, USD per m³/d",2504.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,617.2468672342452
+"MSF capital, USD per m³/d",2504.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,617.2468672342452
+"MSF capital, USD per m³/d",2504.0,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MSF capital, USD per m³/d",2504.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MSF capital, USD per m³/d",4124.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,383.00875,735.6270412076998
+"MSF capital, USD per m³/d",4124.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,383.00875,735.6270412076998
+"MSF capital, USD per m³/d",4124.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,383.78394,775.3107681171584
+"MSF capital, USD per m³/d",4124.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,383.78394,775.3107681171584
+"MSF capital, USD per m³/d",4124.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,410.8255505915694
+"MSF capital, USD per m³/d",4124.0,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,397.7761716151165
+"MSF capital, USD per m³/d",4124.0,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"MSF capital, USD per m³/d",4124.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"MSF capital, USD per m³/d",4124.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,552.64975,953.8985312124264
+"MSF capital, USD per m³/d",4124.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,552.64975,953.8985312124264
+"MSF capital, USD per m³/d",4124.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,467.93513,942.0483578503755
+"MSF capital, USD per m³/d",4124.0,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,467.93513,942.0483578503755
+"MSF capital, USD per m³/d",4124.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,617.2468672342452
+"MSF capital, USD per m³/d",4124.0,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,617.2468672342452
+"MSF capital, USD per m³/d",4124.0,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MSF capital, USD per m³/d",4124.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MSF CCGT steam penalty, kWh per m³",8.9,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,534.7412409154268
+"MSF CCGT steam penalty, kWh per m³",8.9,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,534.7412409154268
+"MSF CCGT steam penalty, kWh per m³",8.9,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,574.4249678248854
+"MSF CCGT steam penalty, kWh per m³",8.9,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,574.4249678248854
+"MSF CCGT steam penalty, kWh per m³",8.9,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,410.8255505915694
+"MSF CCGT steam penalty, kWh per m³",8.9,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,397.7761716151165
+"MSF CCGT steam penalty, kWh per m³",8.9,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"MSF CCGT steam penalty, kWh per m³",8.9,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"MSF CCGT steam penalty, kWh per m³",8.9,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,753.0127309201534
+"MSF CCGT steam penalty, kWh per m³",8.9,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,753.0127309201534
+"MSF CCGT steam penalty, kWh per m³",8.9,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,741.1625575581027
+"MSF CCGT steam penalty, kWh per m³",8.9,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,372.46453,741.1625575581027
+"MSF CCGT steam penalty, kWh per m³",8.9,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,617.2468672342452
+"MSF CCGT steam penalty, kWh per m³",8.9,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,617.2468672342452
+"MSF CCGT steam penalty, kWh per m³",8.9,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MSF CCGT steam penalty, kWh per m³",8.9,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MSF CCGT steam penalty, kWh per m³",17.2,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,670.0861002190253
+"MSF CCGT steam penalty, kWh per m³",17.2,0.4,With MSF,lifecycle,8/2/0/1/4.5,boiler,326.20554288307915,654.491292720972
+"MSF CCGT steam penalty, kWh per m³",17.2,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,709.7698271284838
+"MSF CCGT steam penalty, kWh per m³",17.2,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,709.7698271284838
+"MSF CCGT steam penalty, kWh per m³",17.2,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,410.8255505915694
+"MSF CCGT steam penalty, kWh per m³",17.2,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,397.7761716151165
+"MSF CCGT steam penalty, kWh per m³",17.2,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"MSF CCGT steam penalty, kWh per m³",17.2,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"MSF CCGT steam penalty, kWh per m³",17.2,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,888.357590223752
+"MSF CCGT steam penalty, kWh per m³",17.2,0.5,With MSF,lifecycle,11/2/0/1/6.5,boiler,495.84654288307917,872.7627827256986
+"MSF CCGT steam penalty, kWh per m³",17.2,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,876.507416861701
+"MSF CCGT steam penalty, kWh per m³",17.2,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,372.46453,876.507416861701
+"MSF CCGT steam penalty, kWh per m³",17.2,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,617.2468672342452
+"MSF CCGT steam penalty, kWh per m³",17.2,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,617.2468672342452
+"MSF CCGT steam penalty, kWh per m³",17.2,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"MSF CCGT steam penalty, kWh per m³",17.2,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,712.9086748755856
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,712.9086748755856
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,777.683035377933
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,777.683035377933
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,486.097451370236
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.4,With MED,lifecycle,13/2/1/0/6.5,CCGT,261.60194,437.9136546071276
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,931.1801648803122
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,931.1801648803122
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,969.5112587040389
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,412.64834,946.1503005437696
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,742.7000351986894
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.5,With MED,lifecycle,13/2/1/0/9,CCGT,466.80194,690.9399599706809
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Economic gas price with power priced from it, USD per MMBtu",5.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,852.7201272311099
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,852.7201272311099
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,949.2729321610512
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,949.2729321610512
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,581.4327846530174
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.4,With MED,lifecycle,13/2/1/0/6.5,CCGT,261.60194,469.69209903472137
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,1070.9916172358367
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,1070.9916172358367
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,1172.879599914751
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,412.64834,1117.740197326888
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,901.5922573366583
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.5,With MED,lifecycle,13/2/1/0/9,CCGT,466.80194,722.7184043982746
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Economic gas price with power priced from it, USD per MMBtu",9.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Carbon price, USD per t CO2",50.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,710.7048011451234
+"Carbon price, USD per t CO2",50.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,710.7048011451234
+"Carbon price, USD per t CO2",50.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,771.4814705433973
+"Carbon price, USD per t CO2",50.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,771.4814705433973
+"Carbon price, USD per t CO2",50.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,474.1043780580155
+"Carbon price, USD per t CO2",50.0,0.4,With MED,lifecycle,13/2/1/0/6.5,CCGT,261.60194,433.9159635030541
+"Carbon price, USD per t CO2",50.0,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"Carbon price, USD per t CO2",50.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"Carbon price, USD per t CO2",50.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,928.97629114985
+"Carbon price, USD per t CO2",50.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,928.97629114985
+"Carbon price, USD per t CO2",50.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,959.3120027654297
+"Carbon price, USD per t CO2",50.0,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,412.64834,939.9487357092339
+"Carbon price, USD per t CO2",50.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,722.7115796783221
+"Carbon price, USD per t CO2",50.0,0.5,With MED,lifecycle,13/2/1/0/9,CCGT,466.80194,686.9422688666074
+"Carbon price, USD per t CO2",50.0,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Carbon price, USD per t CO2",50.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Carbon price, USD per t CO2",100.0,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,803.5046526461026
+"Carbon price, USD per t CO2",100.0,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,803.5046526461026
+"Carbon price, USD per t CO2",100.0,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,885.374264533192
+"Carbon price, USD per t CO2",100.0,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,885.374264533192
+"Carbon price, USD per t CO2",100.0,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,537.3832055244616
+"Carbon price, USD per t CO2",100.0,0.4,With MED,lifecycle,13/2/1/0/6.5,CCGT,261.60194,455.0089059918694
+"Carbon price, USD per t CO2",100.0,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"Carbon price, USD per t CO2",100.0,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"Carbon price, USD per t CO2",100.0,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,1021.7761426508293
+"Carbon price, USD per t CO2",100.0,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,1021.7761426508293
+"Carbon price, USD per t CO2",100.0,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,1094.29773924404
+"Carbon price, USD per t CO2",100.0,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,412.64834,1053.8415296990286
+"Carbon price, USD per t CO2",100.0,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,828.1762921223989
+"Carbon price, USD per t CO2",100.0,0.5,With MED,lifecycle,13/2/1/0/9,CCGT,466.80194,708.0352113554227
+"Carbon price, USD per t CO2",100.0,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Carbon price, USD per t CO2",100.0,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,596.6354589206869
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,596.6354589206869
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,629.5134081828882
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,629.5134081828882
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,390.40821764979734
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,384.1646163206017
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,814.9069489254136
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,814.9069489254136
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,789.445220268848
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,372.46453,789.445220268848
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,583.2179789979583
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,583.2179789979583
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"RO membranes and chemicals credited alone, USD per m³",0.06,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,612.3030139424415
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,612.3030139424415
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,643.656828352225
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,643.656828352225
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,416.14241284549047
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,411.42294636871253
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,449.08449024042324
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,449.08449024042324
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,835.12049391011
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,835.12049391011
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,814.1871454869456
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,372.46453,814.1871454869456
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,618.0265443899946
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,618.0265443899946
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,722.0865565537307
+"Running costs other than energy, all from World Bank Fig. 5.5, RO credit USD per m³",0.1,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,722.0865565537307
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,626.4826744247463
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,626.4826744247463
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,662.3736739327013
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,662.3736739327013
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,429.7539681400052
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,420.4973165650557
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,449.08449024042324
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,449.08449024042324
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,849.3001543924148
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,849.3001543924148
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,837.4411761655936
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,372.46453,837.4411761655936
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,640.7124698808526
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,640.7124698808526
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,722.0865565537307
+"Running costs other than energy, RO from World Bank Table 5.3, RO credit USD per m³",0.06,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,722.0865565537307
+"UF membrane replacement, USD per m³",0.005,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,623.9662695947333
+"UF membrane replacement, USD per m³",0.005,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,623.9662695947333
+"UF membrane replacement, USD per m³",0.005,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,660.6193365288972
+"UF membrane replacement, USD per m³",0.005,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,660.6193365288972
+"UF membrane replacement, USD per m³",0.005,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,416.88687054215865
+"UF membrane replacement, USD per m³",0.005,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,406.86815154100026
+"UF membrane replacement, USD per m³",0.005,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,438.47718032689215
+"UF membrane replacement, USD per m³",0.005,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,438.47718032689215
+"UF membrane replacement, USD per m³",0.005,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,844.5107545809307
+"UF membrane replacement, USD per m³",0.005,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,844.5107545809307
+"UF membrane replacement, USD per m³",0.005,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,830.3875862374089
+"UF membrane replacement, USD per m³",0.005,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,372.46453,830.3875862374089
+"UF membrane replacement, USD per m³",0.005,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,623.3081871848344
+"UF membrane replacement, USD per m³",0.005,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,623.3081871848344
+"UF membrane replacement, USD per m³",0.005,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,711.4792466401997
+"UF membrane replacement, USD per m³",0.005,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,711.4792466401997
+"UF membrane replacement, USD per m³",0.02,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,287.53815,642.1502294465008
+"UF membrane replacement, USD per m³",0.02,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,287.53815,642.1502294465008
+"UF membrane replacement, USD per m³",0.02,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,288.31334,669.711316454781
+"UF membrane replacement, USD per m³",0.02,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,288.31334,669.711316454781
+"UF membrane replacement, USD per m³",0.02,0.4,With MED,capital,8/2/3/0/4.5,CCGT,189.79332,435.0708303939263
+"UF membrane replacement, USD per m³",0.02,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,210.61813,434.1440913186518
+"UF membrane replacement, USD per m³",0.02,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,470.2991100674855
+"UF membrane replacement, USD per m³",0.02,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,470.2991100674855
+"UF membrane replacement, USD per m³",0.02,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,457.17915,869.5136993771113
+"UF membrane replacement, USD per m³",0.02,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,457.17915,869.5136993771113
+"UF membrane replacement, USD per m³",0.02,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,372.46453,848.5715460891766
+"UF membrane replacement, USD per m³",0.02,0.5,With MED and MSF,lifecycle,8/2/2/1/4.5,CCGT,372.46453,848.5715460891766
+"UF membrane replacement, USD per m³",0.02,0.5,With MED,capital,8/2/5/0/4.5,CCGT,274.7197,641.492147036602
+"UF membrane replacement, USD per m³",0.02,0.5,With MED,lifecycle,8/2/5/0/4.5,CCGT,274.7197,641.492147036602
+"UF membrane replacement, USD per m³",0.02,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,743.301176380793
+"UF membrane replacement, USD per m³",0.02,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,743.301176380793
+"Thermal intake and outfall added to thermal capital, share",0.095,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,314.747271,651.4557457397573
+"Thermal intake and outfall added to thermal capital, share",0.095,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,314.747271,651.4557457397573
+"Thermal intake and outfall added to thermal capital, share",0.095,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,321.3266817,698.2964927234638
+"Thermal intake and outfall added to thermal capital, share",0.095,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,321.3266817,698.2964927234638
+"Thermal intake and outfall added to thermal capital, share",0.095,0.4,With MED,capital,8/2/3/0/4.5,CCGT,207.2059821,432.29661081431294
+"Thermal intake and outfall added to thermal capital, share",0.095,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,222.2265714,412.09021176361216
+"Thermal intake and outfall added to thermal capital, share",0.095,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"Thermal intake and outfall added to thermal capital, share",0.095,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"Thermal intake and outfall added to thermal capital, share",0.095,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,484.388271,869.7272357444839
+"Thermal intake and outfall added to thermal capital, share",0.095,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,484.388271,869.7272357444839
+"Thermal intake and outfall added to thermal capital, share",0.095,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,411.28209239999995,872.1911025309287
+"Thermal intake and outfall added to thermal capital, share",0.095,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,445.6616817,866.7637578893003
+"Thermal intake and outfall added to thermal capital, share",0.095,0.5,With MED,capital,8/2/5/0/4.5,CCGT,303.7408035,653.0319676054845
+"Thermal intake and outfall added to thermal capital, share",0.095,0.5,With MED,lifecycle,11/2/3/0/6.5,CCGT,376.84698210000005,650.5681008190396
+"Thermal intake and outfall added to thermal capital, share",0.095,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Thermal intake and outfall added to thermal capital, share",0.095,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Thermal intake and outfall added to thermal capital, share",0.12,0.4,With MSF,capital,8/2/0/1/4.5,CCGT,321.907566,660.284902607024
+"Thermal intake and outfall added to thermal capital, share",0.12,0.4,With MSF,lifecycle,8/2/0/1/4.5,CCGT,321.907566,660.284902607024
+"Thermal intake and outfall added to thermal capital, share",0.12,0.4,With MED and MSF,capital,4/2/1/1/4.5,CCGT,330.01440320000006,709.009075926059
+"Thermal intake and outfall added to thermal capital, share",0.12,0.4,With MED and MSF,lifecycle,4/2/1/1/4.5,CCGT,330.01440320000006,709.009075926059
+"Thermal intake and outfall added to thermal capital, share",0.12,0.4,With MED,capital,8/2/3/0/4.5,CCGT,211.7882616,437.94688982029805
+"Thermal intake and outfall added to thermal capital, share",0.12,0.4,With MED,lifecycle,12/2/2/0/5,CCGT,225.28142440000002,415.857064434269
+"Thermal intake and outfall added to thermal capital, share",0.12,0.4,No thermal,capital,14/2/0/0/8,-,312.58575,427.86987041336096
+"Thermal intake and outfall added to thermal capital, share",0.12,0.4,No thermal,lifecycle,14/2/0/0/8,-,312.58575,427.86987041336096
+"Thermal intake and outfall added to thermal capital, share",0.12,0.5,With MSF,capital,11/2/0/1/6.5,CCGT,491.548566,878.5563926117507
+"Thermal intake and outfall added to thermal capital, share",0.12,0.5,With MSF,lifecycle,11/2/0/1/6.5,CCGT,491.548566,878.5563926117507
+"Thermal intake and outfall added to thermal capital, share",0.12,0.5,With MED and MSF,capital,8/2/2/1/4.5,CCGT,421.4972404,884.7871120688521
+"Thermal intake and outfall added to thermal capital, share",0.12,0.5,With MED and MSF,lifecycle,9/2/1/1/5.5,CCGT,454.34940320000004,877.4763410918956
+"Thermal intake and outfall added to thermal capital, share",0.12,0.5,With MED,capital,8/2/5/0/4.5,CCGT,311.377936,662.4490992821263
+"Thermal intake and outfall added to thermal capital, share",0.12,0.5,With MED,lifecycle,11/2/3/0/6.5,CCGT,381.4292616,656.2183798250247
+"Thermal intake and outfall added to thermal capital, share",0.12,0.5,No thermal,capital,14/2/0/0/10.5,-,533.98575,700.8719367266684
+"Thermal intake and outfall added to thermal capital, share",0.12,0.5,No thermal,lifecycle,14/2/0/0/10.5,-,533.98575,700.8719367266684

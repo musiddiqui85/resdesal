@@ -7,7 +7,7 @@ Ashdod,2026-10-13,44,0.75,0.85,bloom,0.4,1.0,1.0,True,"about 80%, limited by tur
 Palmachim,2026-09-03,4,0.4,0.5,bloom,0.1143,0.85,0.3333,True,120-150k of 300k m3/d
 Palmachim,2026-09-10,11,0.4,0.5,bloom,0.4,0.85,0.5,True,all plants but Hadera at 40-50%
 Palmachim,2026-10-05,36,0.85,0.85,unstated,0.4,1.0,1.0,True,
-Palmachim,2026-10-13,44,0.75,0.85,unstated,1.0,1.0,1.0,False,about 80%; cause not stated
+Palmachim,2026-10-13,44,0.75,0.85,bloom,1.0,1.0,1.0,False,about 80%; same algal cause as Ashdod
 Sorek B,2026-09-10,11,0.4,0.5,bloom,0.4,0.85,0.5,True,all plants but Hadera at 40-50%
 Sorek B,2026-10-05,36,0.6,0.6,other,0.4,1.0,1.0,True,put down to a pump fault
 Sorek B,2026-10-13,44,0.45,0.55,other,1.0,1.0,1.0,False,"about 50%, pumping malfunction"

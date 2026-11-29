@@ -1,5 +1,5 @@
 dc_share,basis,switching_med_capex,note,switching_msf_capex,msf_note
-0.4,capital,3398.3462706709815,designs with MED are cheaper below this MED capital cost,1387.9805615546957,designs with MSF are cheaper below this MSF capital cost
-0.4,lifecycle,1508.5017427518778,designs with MED are cheaper below this MED capital cost,,designs without MSF are cheaper even with no MSF premium over SWRO
-0.5,capital,3545.1569355372612,designs with MED are cheaper below this MED capital cost,1412.699784017559,designs with MSF are cheaper below this MSF capital cost
-0.5,lifecycle,1688.1755039637483,designs with MED are cheaper below this MED capital cost,,designs without MSF are cheaper even with no MSF premium over SWRO
+0.4,capital,3782.682078973519,designs with MED are cheaper below this MED capital cost,2037.4402807792062,designs with MSF are cheaper below this MSF capital cost
+0.4,lifecycle,2473.8372308908697,designs with MED are cheaper below this MED capital cost,,designs without MSF are cheaper even with no MSF premium over SWRO
+0.5,capital,4329.425244682834,designs with MED are cheaper below this MED capital cost,2037.4402807792062,designs with MSF are cheaper below this MSF capital cost
+0.5,lifecycle,3020.5803966001854,designs with MED are cheaper below this MED capital cost,,designs without MSF are cheaper even with no MSF premium over SWRO

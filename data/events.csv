@@ -14,7 +14,8 @@ label,kind,days_low,days_high,note,level,source,refs,plot
 "Sharjah, UAE, 2001 (tanker Zainab)",oil,0.125,0.25,"precautionary closure, 3-6 h",read,"Gulf News; Business Report, Apr 2001",gn2001;br2001,1
 "Al Layyah, Sharjah, 1997 (barge Safa 255)",oil,2,2,>=2 d without pumping,read,"IPS, 19 Jul 1997",ips1997,1
 "Az-Zour, Kuwait, 2017",oil,2,2,production cut ~2 d (power or water unclear),snippet,"Kuwait Times, 14 Aug 2017",kt2017,1
-"Three Israeli plants, 2017 (pipeline leak)",oil,3,3,shut 3 days,read,"Times of Israel, 19 Mar 2021",toi2021,1
+"Two Israeli plants, Jan 2017 (fuel leak)",oil,1.08,5,"one plant shut 5 d and again 3 d, a second 26 h",read,"State Comptroller of Israel, Nov 2024; Times of Israel, 19 Mar 2021",comptroller2024;toi2021,1
+"One Israeli plant, 2020 (crude oil leak)",oil,0.25,0.25,shut 6 h,read,"State Comptroller of Israel, Nov 2024",comptroller2024,1
 "Fujairah 2 (DAF+SWRO, MED), 2011-14",bloom,0,0,no outage in 6 events; DAF pilot ran through 2008,read,IOC78 Ch. 11 pp. 348-353,ioc78ch11,0
 "Shuwaikh (DAF+UF+SWRO), Kuwait, 2012/14",bloom,0,0,no output loss in ~10-day blooms,read,IOC78 Ch. 11 pp. 384-386,ioc78ch11,0
 "Khafji, Saudi Arabia, 1991",oil,0,0,closed; intakes clogged with oil; duration unknown,read,"CSMonitor, 1 Feb 1991",csm1991,0

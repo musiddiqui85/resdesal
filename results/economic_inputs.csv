@@ -1,0 +1,22 @@
+label,keys,base,low,high,unit,source
+SWRO capital,swro_capex,1449.0,1120.0,1750.0,USD per m³/d,"Eight GCC water-only IWPs closed 2019-2024 (Jubail 3A, 3B, Shuaibah 3, Taweelah, Mirfa 2, Rabigh 4, Hassyan, Shuqaiq 3). Yanbu 4 left out: its cost includes a 39 km pipeline"
+MED capital,med_capex,2062.0,1768.0,3388.0,USD per m³/d,"World Bank 2019, MED-TVC range"
+MSF capital,msf_capex,3093.0,2504.0,4566.0,USD per m³/d,"World Bank 2019, MSF range"
+Storage capital,storage_capex,180.0,130.0,205.0,USD per m³,"Kuwait West Funaitees, DEWA Hatta, Lusaily, Nakhali, Juranah"
+DAF + UF premium,daf_premium,0.08,0.05,0.18,share of SWRO capital,Data sheet E12
+Subsurface intake premium,sub_premium,0.13,0.045,0.2,share of SWRO capital,Data sheet E13
+"Steam penalty, MED",steam_penalty,12.0,8.4,15.5,kWh per m³,"Arunachalam et al. 2026 (steam only, PR 15.8-10.1); Zeitoun et al. 2023"
+"Steam penalty, MSF",msf_steam_penalty,14.0,8.9,17.2,kWh per m³,Arunachalam et al. 2026
+Electricity price,power_price,0.061,0.032,0.064,USD per kWh,Saudi intensive-consumption tariff 12-24 halalas; industrial 23 halalas from 2027
+Value of lost CCGT output,steam_power_price,0.046,0.015,0.061,USD per kWh,"Fuel alone at the regulated gas price; SPPC CCGT IPP tariffs 2024 (0.045-0.046, gas included); industrial tariff"
+Gas price,gas_price,2.15,2.15,9.0,USD per MMBtu,Regulated 2.15 (Platts 2025); KAPSARC equilibrium and LNG shadow prices up to 9
+Discount rate (real),rate,0.07,0.03,0.1,per year,IEA/NEA 2020; KAPSARC 2024 (Saudi 7.19%)
+Economic life,life_years,25,20.0,30.0,years,World Bank 2019; Caldera et al. 2018
+Thermal availability,"a_med, a_msf",0.9,0.88,0.95,share of the year,SWCC Al-Jubail MSF II 0.90; World Bank 2019 0.95
+Boiler efficiency (HHV),boiler_eff,0.85,0.8,0.9,,US EPA 2013; Danish Energy Agency
+Boiler capital,boiler_usd_per_kw,120.0,80.0,170.0,USD per kW of fuel,Danish Energy Agency datasheets (about 86-118); US EPA 2013 escalated (168)
+SWRO energy,ro_energy,3.5,2.8,5.4,kWh per m³,Jubail 3A claim; Al Dur; World Bank 2019
+MED electricity,med_electricity,1.8,1.2,2.5,kWh per m³,World Bank 2019; Arunachalam et al. 2026
+Fixed O&M,fixed_om,0.02,0.015,0.04,share of capital per year,IRENA 2012; Caldera et al. 2018
+Storage O&M,storage_om,0.02,0.005,0.02,share of capital per year,Caldera et al. 2018; SFWMD 2023
+DAF + UF running cost,daf_opex,0.02,0.01,0.06,USD per m³,Kim et al. 2020; IAEA DEEP 5; World Bank

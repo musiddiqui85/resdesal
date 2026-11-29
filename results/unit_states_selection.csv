@@ -1,0 +1,17 @@
+mode,dc_share,family,basis,daf_uf_trains,subsurface_trains,med_units,msf_units,site_b_trains,steam,storage_days,capital_musd,lifecycle_musd
+repair,0.4,With MED and MSF,capital_musd,6,2,1,1,0,CCGT,4.5,297.00734,674.3703215472266
+repair,0.4,With MED and MSF,lifecycle_musd,6,2,1,1,0,CCGT,4.5,297.00734,674.3703215472266
+repair,0.4,With MED,capital_musd,9,2,3,0,0,CCGT,4.5,194.14032,419.21637308838143
+repair,0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+repair,0.4,With MSF,capital_musd,10,2,0,1,0,CCGT,4.5,296.23215,634.686594637768
+repair,0.4,With MSF,lifecycle_musd,10,2,0,1,0,CCGT,4.5,296.23215,634.686594637768
+repair,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+repair,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+repair,0.5,With MED and MSF,capital_musd,9,2,2,1,0,CCGT,4.5,376.81153,832.7170887836318
+repair,0.5,With MED and MSF,lifecycle_musd,9,2,2,1,0,CCGT,4.5,376.81153,832.7170887836318
+repair,0.5,With MED,capital_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+repair,0.5,With MED,lifecycle_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+repair,0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+repair,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+repair,0.5,No thermal,capital_musd,13,2,0,0,0,-,10.5,529.63875,692.4811142298565
+repair,0.5,No thermal,lifecycle_musd,13,2,0,0,0,-,10.5,529.63875,692.4811142298565

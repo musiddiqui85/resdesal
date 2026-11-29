@@ -1,0 +1,11 @@
+product,threshold,months,min_pixels,seasons_scored,rank_2008_09,share_2008_09,highest_other_season,share_highest_other,median_other_seasons
+occci,0.3,all months,1,26,2,0.0475,2009-10,0.0475,0.0105
+occci,0.3,all months,4,20,1,0.0224,2009-10,0.0172,0.0041
+occci,0.3,October to March,1,24,11,0.0086,2004-05,0.0247,0.0072
+occci,0.5,all months,1,26,1,0.0108,2009-10,0.008,0.0
+occci,0.5,all months,4,20,1,0.0042,2002-03,0.0024,0.0
+occci,0.5,October to March,1,24,1,0.0043,2004-05,0.0041,0.0
+modis,0.3,all months,1,22,1,0.0312,2007-08,0.0309,0.0062
+modis,0.3,October to March,1,16,2,0.038,2019-20,0.0393,0.0053
+modis,0.5,all months,1,22,1,0.0089,2004-05,0.0077,0.0
+modis,0.5,October to March,1,16,2,0.0109,2004-05,0.0114,0.0

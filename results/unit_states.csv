@@ -1,0 +1,28 @@
+dc_share,family,design,hazard,cov_derate,cov_repair,cov_whole_event
+0.4,Strengthened RO and storage (no thermal),14/2/0/0/8,severe_bloom,1.0,1.0,0.99999
+0.4,Strengthened RO and storage (no thermal),14/2/0/0/8,short_bloom,0.99152,0.991945,0.99074
+0.4,Strengthened RO and storage (no thermal),14/2/0/0/8,oil,1.0,1.0,1.0
+0.4,With MED,8/2/3/0/4.5,severe_bloom,1.0,1.0,0.998995
+0.4,With MED,8/2/3/0/4.5,short_bloom,0.990125,0.98907,0.98339
+0.4,With MED,8/2/3/0/4.5,oil,0.998825,0.99764,0.99759
+0.4,With MED,12/2/2/0/5,severe_bloom,1.0,1.0,0.99999
+0.4,With MED,12/2/2/0/5,short_bloom,0.99163,0.991485,0.988195
+0.4,With MED,12/2/2/0/5,oil,1.0,0.99971,0.99971
+0.4,With MSF,8/2/0/1/4.5,severe_bloom,1.0,0.999855,0.99289
+0.4,With MSF,8/2/0/1/4.5,short_bloom,0.992405,0.98566,0.9779
+0.4,With MSF,8/2/0/1/4.5,oil,0.998825,0.997605,0.997585
+0.4,With MED and MSF,4/2/1/1/4.5,severe_bloom,0.9981,0.98793,0.929505
+0.4,With MED and MSF,4/2/1/1/4.5,short_bloom,0.99466,0.98034,0.96631
+0.4,With MED and MSF,4/2/1/1/4.5,oil,0.998815,0.997615,0.99758
+0.5,Strengthened RO and storage (no thermal),14/2/0/0/10.5,severe_bloom,1.0,1.0,0.99948
+0.5,Strengthened RO and storage (no thermal),14/2/0/0/10.5,short_bloom,0.991105,0.99148,0.990525
+0.5,Strengthened RO and storage (no thermal),14/2/0/0/10.5,oil,1.0,1.0,1.0
+0.5,With MED,8/2/5/0/4.5,severe_bloom,1.0,0.999995,0.996915
+0.5,With MED,8/2/5/0/4.5,short_bloom,0.99078,0.990125,0.984015
+0.5,With MED,8/2/5/0/4.5,oil,0.99351,0.993165,0.993125
+0.5,With MSF,11/2/0/1/6.5,severe_bloom,1.0,0.99998,0.996105
+0.5,With MSF,11/2/0/1/6.5,short_bloom,0.991675,0.9897,0.98553
+0.5,With MSF,11/2/0/1/6.5,oil,1.0,1.0,1.0
+0.5,With MED and MSF,8/2/2/1/4.5,severe_bloom,1.0,0.99975,0.988875
+0.5,With MED and MSF,8/2/2/1/4.5,short_bloom,0.992565,0.98742,0.979565
+0.5,With MED and MSF,8/2/2/1/4.5,oil,0.99351,0.993015,0.992935

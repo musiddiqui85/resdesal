@@ -1,287 +1,677 @@
 case,dc_share,family,basis,daf_uf_trains,subsurface_trains,med_units,msf_units,site_b_trains,steam,storage_days,capital_musd,lifecycle_musd
-Base case,0.4,With MSF,capital_musd,7,2,0,1,0,CCGT,4.5,212.825,552.0550550425958
-Base case,0.4,With MSF,lifecycle_musd,7,2,0,1,0,boiler,4.5,249.34420438957477,537.8990675716378
-Base case,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,211.814,606.2427737360111
-Base case,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,boiler,4.5,260.30801920438955,601.8668804454929
-Base case,0.4,With MED,capital_musd,4,2,4,0,0,CCGT,4.5,145.881,440.04100767235803
-Base case,0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,176.103,369.9823371821487
-Base case,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-Base case,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-Base case,0.5,With MSF,capital_musd,4,2,0,2,0,CCGT,4.5,344.125,977.6823974014826
-Base case,0.5,With MSF,lifecycle_musd,9,2,0,1,0,boiler,7.0,439.54420438957476,757.0946392170305
-Base case,0.5,With MED and MSF,capital_musd,7,2,2,1,0,CCGT,4.5,279.203,757.2929126444141
-Base case,0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,boiler,5.0,355.7080192043896,728.8757681186089
-Base case,0.5,With MED,capital_musd,5,2,6,0,0,CCGT,4.5,215.559,652.3786617392357
-Base case,0.5,With MED,lifecycle_musd,9,2,4,0,0,CCGT,5.5,264.981,590.0965663385432
-Base case,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-Base case,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-Tanks full at onset,0.4,With MSF,capital_musd,10,2,0,1,0,CCGT,2.5,136.325,476.8857485717626
-Tanks full at onset,0.4,With MSF,lifecycle_musd,10,2,0,1,0,boiler,2.5,172.84420438957477,462.72976110080475
-Tanks full at onset,0.4,With MED and MSF,capital_musd,5,2,1,1,0,CCGT,2.5,128.714,516.8738743350593
-Tanks full at onset,0.4,With MED and MSF,lifecycle_musd,5,2,1,1,0,boiler,2.5,177.2080192043896,512.4979810445412
-Tanks full at onset,0.4,With MED,capital_musd,5,2,4,0,0,CCGT,2.5,62.781,350.67210827140616
-Tanks full at onset,0.4,With MED,lifecycle_musd,12,2,1,0,0,CCGT,4.5,145.614,270.3780551270524
-Tanks full at onset,0.4,No thermal,capital_musd,13,2,0,0,0,-,5.5,183.225,250.22509143652385
-Tanks full at onset,0.4,No thermal,lifecycle_musd,13,2,0,0,0,-,5.5,183.225,250.22509143652385
-Tanks full at onset,0.5,With MSF,capital_musd,5,2,0,2,0,CCGT,3.0,266.425,894.3427914921564
-Tanks full at onset,0.5,With MSF,lifecycle_musd,10,2,0,1,0,boiler,4.5,307.84420438957477,613.4620983914473
-Tanks full at onset,0.5,With MED and MSF,capital_musd,7,2,2,1,0,CCGT,3.0,198.203,666.8535102700286
-Tanks full at onset,0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,boiler,3.5,274.7080192043896,638.4363657442235
-Tanks full at onset,0.5,With MED,capital_musd,5,2,6,0,0,CCGT,3.0,134.559,561.9392593648502
-Tanks full at onset,0.5,With MED,lifecycle_musd,13,2,1,0,0,CCGT,6.0,278.514,422.18089539112856
-Tanks full at onset,0.5,No thermal,capital_musd,13,2,0,0,0,-,7.0,323.625,406.98672221879207
-Tanks full at onset,0.5,No thermal,lifecycle_musd,13,2,0,0,0,-,7.0,323.625,406.98672221879207
-Tanks half full at onset,0.4,With MSF,capital_musd,10,2,0,1,0,CCGT,5.0,244.325,597.4716184042766
-Tanks half full at onset,0.4,With MSF,lifecycle_musd,10,2,0,1,0,boiler,5.0,280.84420438957477,583.3156309333189
-Tanks half full at onset,0.4,With MED and MSF,capital_musd,5,2,1,1,0,CCGT,5.0,236.714,637.4597441675733
-Tanks half full at onset,0.4,With MED and MSF,lifecycle_musd,5,2,1,1,0,boiler,5.0,285.2080192043896,633.0838508770552
-Tanks half full at onset,0.4,With MED,capital_musd,5,2,4,0,0,CCGT,5.0,170.781,471.25797810392015
-Tanks half full at onset,0.4,With MED,lifecycle_musd,11,2,3,0,0,CCGT,5.0,181.692,438.3696488056828
-Tanks half full at onset,0.4,No thermal,capital_musd,14,2,0,0,0,-,10.5,402.525,498.4966275666112
-Tanks half full at onset,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,402.525,498.4966275666112
-Tanks half full at onset,0.5,With MSF,capital_musd,5,2,0,2,0,CCGT,5.5,401.425,1045.075128782799
-Tanks half full at onset,0.5,With MSF,lifecycle_musd,8,2,0,1,0,boiler,10.0,598.2442043895747,930.8736475007422
-Tanks half full at onset,0.5,With MED and MSF,capital_musd,5,2,3,1,0,CCGT,5.5,335.492,878.8733627191459
-Tanks half full at onset,0.5,With MED and MSF,lifecycle_musd,8,2,2,1,0,CCGT,5.5,336.503,824.6856440257304
-Tanks half full at onset,0.5,With MED,capital_musd,5,2,6,0,0,CCGT,5.5,269.559,712.6715966554926
-Tanks half full at onset,0.5,With MED,lifecycle_musd,9,2,5,0,0,CCGT,5.5,273.87,665.5836744271367
-DAF + UF online 1 d after onset,0.4,With MSF,capital_musd,8,2,0,1,0,CCGT,4.5,216.125,559.1548515076552
-DAF + UF online 1 d after onset,0.4,With MSF,lifecycle_musd,8,2,0,1,0,boiler,4.5,252.64420438957475,544.9988640366972
-DAF + UF online 1 d after onset,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,211.814,606.2427737360111
-DAF + UF online 1 d after onset,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,boiler,4.5,260.30801920438955,601.8668804454929
-DAF + UF online 1 d after onset,0.4,With MED,capital_musd,4,2,4,0,0,CCGT,4.5,145.881,440.04100767235803
-DAF + UF online 1 d after onset,0.4,With MED,lifecycle_musd,11,2,2,0,0,CCGT,5.5,194.403,386.99971468359206
-DAF + UF online 1 d after onset,0.4,No thermal,capital_musd,10,2,0,0,0,-,10.0,367.725,445.980267739871
-DAF + UF online 1 d after onset,0.4,No thermal,lifecycle_musd,10,2,0,0,0,-,10.0,367.725,445.980267739871
-DAF + UF online 1 d after onset,0.5,With MSF,capital_musd,5,2,0,2,0,CCGT,4.5,347.425,984.782193866542
-DAF + UF online 1 d after onset,0.5,With MSF,lifecycle_musd,10,2,0,1,0,boiler,7.0,442.84420438957477,764.1944356820898
-DAF + UF online 1 d after onset,0.5,With MED and MSF,capital_musd,5,2,3,1,0,CCGT,4.5,281.492,818.5804278028888
-DAF + UF online 1 d after onset,0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,boiler,5.5,382.7080192043896,759.0222355767376
-DAF + UF online 1 d after onset,0.5,With MED,capital_musd,5,2,6,0,0,CCGT,4.5,215.559,652.3786617392357
-DAF + UF online 1 d after onset,0.5,With MED,lifecycle_musd,10,2,4,0,0,CCGT,5.5,268.281,597.1963628036025
-DAF + UF online 1 d after onset,0.5,No thermal,capital_musd,13,2,0,0,0,-,11.0,539.625,648.1584618838201
-DAF + UF online 1 d after onset,0.5,No thermal,lifecycle_musd,13,2,0,0,0,-,11.0,539.625,648.1584618838201
-DAF + UF online 2 d after onset,0.4,With MSF,capital_musd,9,2,0,1,0,CCGT,4.5,219.425,566.2546479727145
-DAF + UF online 2 d after onset,0.4,With MSF,lifecycle_musd,9,2,0,1,0,boiler,4.5,255.94420438957476,552.0986605017566
-DAF + UF online 2 d after onset,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,211.814,606.2427737360111
-DAF + UF online 2 d after onset,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,boiler,4.5,260.30801920438955,601.8668804454929
-DAF + UF online 2 d after onset,0.4,With MED,capital_musd,4,2,4,0,0,CCGT,4.5,145.881,440.04100767235803
-DAF + UF online 2 d after onset,0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.5,197.703,394.09951114865146
-DAF + UF online 2 d after onset,0.4,No thermal,capital_musd,11,2,0,0,0,-,10.0,371.025,453.08006420493035
-DAF + UF online 2 d after onset,0.4,No thermal,lifecycle_musd,11,2,0,0,0,-,10.0,371.025,453.08006420493035
-DAF + UF online 2 d after onset,0.5,With MSF,capital_musd,5,2,0,2,0,CCGT,4.5,347.425,984.782193866542
-DAF + UF online 2 d after onset,0.5,With MSF,lifecycle_musd,11,2,0,1,0,boiler,7.0,446.1442043895748,771.294232147149
-DAF + UF online 2 d after onset,0.5,With MED and MSF,capital_musd,5,2,3,1,0,CCGT,4.5,281.492,818.5804278028888
-DAF + UF online 2 d after onset,0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,boiler,5.5,382.7080192043896,759.0222355767376
-DAF + UF online 2 d after onset,0.5,With MED,capital_musd,5,2,6,0,0,CCGT,4.5,215.559,652.3786617392357
-DAF + UF online 2 d after onset,0.5,With MED,lifecycle_musd,9,2,5,0,0,CCGT,4.5,219.87,605.2907395108795
-DAF + UF online 2 d after onset,0.5,No thermal,capital_musd,12,2,0,0,0,-,12.0,590.325,701.3516003350178
-DAF + UF online 2 d after onset,0.5,No thermal,lifecycle_musd,12,2,0,0,0,-,12.0,590.325,701.3516003350178
-No subsurface intake,0.4,With MSF,capital_musd,5,0,0,2,0,CCGT,5.5,331.3,965.5282067831808
-No subsurface intake,0.4,With MSF,lifecycle_musd,12,0,0,1,0,boiler,8.0,406.3192043895748,728.9935740707189
-No subsurface intake,0.4,With MED and MSF,capital_musd,5,0,3,1,0,CCGT,5.5,265.367,799.3264407195277
-No subsurface intake,0.4,With MED and MSF,lifecycle_musd,12,0,1,1,0,boiler,6.0,340.7830192043896,717.7920804737408
-No subsurface intake,0.4,With MED,capital_musd,5,0,6,0,0,CCGT,5.5,199.434,633.1246746558745
-No subsurface intake,0.4,With MED,lifecycle_musd,13,0,3,0,0,CCGT,8.0,307.167,584.0475919430829
-No subsurface intake,0.5,With MSF,capital_musd,10,0,0,2,0,CCGT,6.0,434.2,1097.4958849744887
-No subsurface intake,0.5,With MSF,lifecycle_musd,13,0,0,1,0,boiler,10.0,604.0192043895747,953.1479362343035
-No subsurface intake,0.5,With MED and MSF,capital_musd,7,0,4,1,0,CCGT,6.0,367.256,985.4818376042512
-No subsurface intake,0.5,With MED and MSF,lifecycle_musd,11,0,3,1,0,CCGT,6.0,371.567,938.3939153758951
-No subsurface intake,0.5,With MED,capital_musd,7,0,7,0,0,CCGT,6.0,301.323,819.2800715405979
-No subsurface intake,0.5,With MED,lifecycle_musd,10,0,5,0,0,CCGT,8.0,401.445,810.1911145911031
-Subsurface intake cap 6.25% (one train),0.4,With MSF,capital_musd,12,1,0,1,0,CCGT,5.5,267.1625,629.1760385050304
-Subsurface intake cap 6.25% (one train),0.4,With MSF,lifecycle_musd,12,1,0,1,0,boiler,5.5,303.68170438957475,615.0200510340726
-Subsurface intake cap 6.25% (one train),0.4,With MED and MSF,capital_musd,5,1,2,1,0,CCGT,5.0,240.2405,706.3345054602992
-Subsurface intake cap 6.25% (one train),0.4,With MED and MSF,lifecycle_musd,8,1,1,1,0,boiler,5.0,289.74551920438955,647.7708934763656
-Subsurface intake cap 6.25% (one train),0.4,With MED,capital_musd,5,1,5,0,0,CCGT,5.0,174.3075,540.132739396646
-Subsurface intake cap 6.25% (one train),0.4,With MED,lifecycle_musd,12,1,3,0,0,CCGT,5.5,201.2295,462.9742724413773
-Subsurface intake cap 6.25% (one train),0.4,No thermal,capital_musd,14,1,0,0,0,-,10.5,397.1625,491.88428077074354
-Subsurface intake cap 6.25% (one train),0.4,No thermal,lifecycle_musd,14,1,0,0,0,-,10.5,397.1625,491.88428077074354
-Subsurface intake cap 6.25% (one train),0.5,With MSF,capital_musd,7,1,0,2,0,CCGT,5.0,375.6625,1022.5159074589214
-Subsurface intake cap 6.25% (one train),0.5,With MSF,lifecycle_musd,9,1,0,1,0,boiler,10.0,596.1817043895747,931.3610971699338
-Subsurface intake cap 6.25% (one train),0.5,With MED and MSF,capital_musd,5,1,4,1,0,CCGT,5.0,312.0185,917.6016565537432
-Subsurface intake cap 6.25% (one train),0.5,With MED and MSF,lifecycle_musd,11,1,1,1,0,boiler,7.0,461.6455192043896,849.9490876203146
-Subsurface intake cap 6.25% (one train),0.5,With MED,capital_musd,5,1,7,0,0,CCGT,5.0,246.0855,751.3998904900899
-Subsurface intake cap 6.25% (one train),0.5,With MED,lifecycle_musd,11,1,5,0,0,CCGT,5.5,275.1075,673.1709205613876
-Subsurface intake cap 25% (beyond demonstrated),0.4,With MSF,capital_musd,2,4,0,1,0,CCGT,3.0,142.25,457.429244409526
-Subsurface intake cap 25% (beyond demonstrated),0.4,With MSF,lifecycle_musd,2,4,0,1,0,boiler,3.0,178.76920438957475,443.2732569385681
-Subsurface intake cap 25% (beyond demonstrated),0.4,With MED and MSF,capital_musd,1,4,1,1,0,CCGT,3.0,147.839,525.8165560330601
-Subsurface intake cap 25% (beyond demonstrated),0.4,With MED and MSF,lifecycle_musd,1,4,1,1,0,boiler,3.0,196.3330192043896,521.440662742542
-Subsurface intake cap 25% (beyond demonstrated),0.4,With MED,capital_musd,4,4,2,0,0,CCGT,3.0,74.028,229.93996318739804
-Subsurface intake cap 25% (beyond demonstrated),0.4,With MED,lifecycle_musd,8,4,1,0,0,CCGT,3.0,78.339,182.85204095904194
-Subsurface intake cap 25% (beyond demonstrated),0.4,No thermal,capital_musd,12,4,0,0,0,-,3.5,104.25,159.8812926971887
-Subsurface intake cap 25% (beyond demonstrated),0.4,No thermal,lifecycle_musd,12,4,0,0,0,-,3.5,104.25,159.8812926971887
-Subsurface intake cap 25% (beyond demonstrated),0.5,With MSF,capital_musd,6,4,0,1,0,CCGT,3.5,214.85,552.1506586776461
-Subsurface intake cap 25% (beyond demonstrated),0.5,With MSF,lifecycle_musd,6,4,0,1,0,boiler,3.5,251.36920438957478,537.9946712066883
-Subsurface intake cap 25% (beyond demonstrated),0.5,With MED and MSF,capital_musd,4,4,1,1,0,CCGT,3.5,217.139,613.4381738361209
-Subsurface intake cap 25% (beyond demonstrated),0.5,With MED and MSF,lifecycle_musd,4,4,1,1,0,boiler,3.5,265.6330192043896,609.0622805456028
-Subsurface intake cap 25% (beyond demonstrated),0.5,With MED,capital_musd,4,4,4,0,0,CCGT,3.5,151.206,447.2364077724677
-Subsurface intake cap 25% (beyond demonstrated),0.5,With MED,lifecycle_musd,10,4,2,0,0,CCGT,4.0,180.228,369.0074378437654
-Subsurface intake cap 25% (beyond demonstrated),0.5,No thermal,capital_musd,11,4,0,0,0,-,7.0,327.75,406.0118228804088
-Subsurface intake cap 25% (beyond demonstrated),0.5,No thermal,lifecycle_musd,11,4,0,0,0,-,7.0,327.75,406.0118228804088
-"Second site allowed, base escape probabilities",0.4,With MSF,capital_musd,8,2,0,1,2,CCGT,4.0,206.9,550.2969393777701
-"Second site allowed, base escape probabilities",0.4,With MSF,lifecycle_musd,8,2,0,1,2,boiler,4.0,243.41920438957476,536.1409519068122
-"Second site allowed, base escape probabilities",0.4,With MED and MSF,capital_musd,4,2,1,1,2,CCGT,4.0,202.589,597.3848616061262
-"Second site allowed, base escape probabilities",0.4,With MED and MSF,lifecycle_musd,4,2,1,1,2,boiler,4.0,251.0830192043896,593.0089683156082
-"Second site allowed, base escape probabilities",0.4,With MED,capital_musd,4,2,4,0,2,CCGT,4.0,136.656,431.183095542473
-"Second site allowed, base escape probabilities",0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,176.103,369.9823371821487
-"Second site allowed, base escape probabilities",0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-"Second site allowed, base escape probabilities",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-"Second site allowed, base escape probabilities",0.5,With MSF,capital_musd,4,2,0,2,0,CCGT,4.5,344.125,977.6823974014826
-"Second site allowed, base escape probabilities",0.5,With MSF,lifecycle_musd,9,2,0,1,0,boiler,7.0,439.54420438957476,757.0946392170305
-"Second site allowed, base escape probabilities",0.5,With MED and MSF,capital_musd,7,2,2,1,0,CCGT,4.5,279.203,757.2929126444141
-"Second site allowed, base escape probabilities",0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,boiler,5.0,355.7080192043896,728.8757681186089
-"Second site allowed, base escape probabilities",0.5,With MED,capital_musd,5,2,6,0,0,CCGT,4.5,215.559,652.3786617392357
-"Second site allowed, base escape probabilities",0.5,With MED,lifecycle_musd,9,2,4,0,0,CCGT,5.5,264.981,590.0965663385432
-"Second site allowed, base escape probabilities",0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-"Second site allowed, base escape probabilities",0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-"Second site allowed, escape probability 0.8",0.4,With MSF,capital_musd,6,2,0,1,2,CCGT,3.5,178.7,511.98017248114854
-"Second site allowed, escape probability 0.8",0.4,With MSF,lifecycle_musd,6,2,0,1,2,boiler,3.5,215.21920438957477,497.8241850101907
-"Second site allowed, escape probability 0.8",0.4,With MED and MSF,capital_musd,4,2,1,1,2,CCGT,3.5,180.989,573.2676876396233
-"Second site allowed, escape probability 0.8",0.4,With MED and MSF,lifecycle_musd,4,2,1,1,2,boiler,3.5,229.48301920438956,568.8917943491052
-"Second site allowed, escape probability 0.8",0.4,With MED,capital_musd,4,2,4,0,2,CCGT,3.5,115.056,407.06592157597015
-"Second site allowed, escape probability 0.8",0.4,With MED,lifecycle_musd,11,2,1,0,2,CCGT,5.0,176.289,302.6546944651136
-"Second site allowed, escape probability 0.8",0.4,No thermal,capital_musd,12,2,0,0,2,-,6.0,213.9,282.50173077458504
-"Second site allowed, escape probability 0.8",0.4,No thermal,lifecycle_musd,12,2,0,0,2,-,6.0,213.9,282.50173077458504
-"Second site allowed, escape probability 0.8",0.5,With MSF,capital_musd,9,2,0,1,2,CCGT,5.0,307.4,665.9240186920921
-"Second site allowed, escape probability 0.8",0.5,With MSF,lifecycle_musd,9,2,0,1,2,boiler,5.0,343.91920438957476,651.7680312211343
-"Second site allowed, escape probability 0.8",0.5,With MED and MSF,capital_musd,5,2,2,1,2,CCGT,4.0,257.978,728.2061140927847
-"Second site allowed, escape probability 0.8",0.5,With MED and MSF,lifecycle_musd,8,2,1,1,2,boiler,4.0,307.48301920438956,669.6425021088511
-"Second site allowed, escape probability 0.8",0.5,With MED,capital_musd,5,2,5,0,2,CCGT,4.0,192.045,562.0043480291315
-"Second site allowed, escape probability 0.8",0.5,With MED,lifecycle_musd,11,2,1,0,2,CCGT,7.0,338.289,483.5334992138846
-"Second site allowed, escape probability 0.8",0.5,No thermal,capital_musd,10,2,0,0,2,-,10.0,488.1,581.8253994090029
-"Second site allowed, escape probability 0.8",0.5,No thermal,lifecycle_musd,10,2,0,0,2,-,10.0,488.1,581.8253994090029
-"Triangular weighting, peak at base values",0.4,With MSF,capital_musd,6,2,0,1,0,CCGT,4.0,187.925,520.8380846110335
-"Triangular weighting, peak at base values",0.4,With MSF,lifecycle_musd,6,2,0,1,0,boiler,4.0,224.44420438957476,506.68209714007577
-"Triangular weighting, peak at base values",0.4,With MED and MSF,capital_musd,3,2,1,1,0,CCGT,4.0,186.914,575.0258033044489
-"Triangular weighting, peak at base values",0.4,With MED and MSF,lifecycle_musd,3,2,1,1,0,boiler,4.0,235.40801920438957,570.6499100139309
-"Triangular weighting, peak at base values",0.4,With MED,capital_musd,4,2,4,0,0,CCGT,4.0,124.281,415.9238337058552
-"Triangular weighting, peak at base values",0.4,With MED,lifecycle_musd,13,2,1,0,0,CCGT,5.0,170.514,301.5950255586145
-"Triangular weighting, peak at base values",0.4,No thermal,capital_musd,13,2,0,0,0,-,7.0,248.025,322.57661333603227
-"Triangular weighting, peak at base values",0.4,No thermal,lifecycle_musd,13,2,0,0,0,-,7.0,248.025,322.57661333603227
-"Triangular weighting, peak at base values",0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,5.0,301.625,664.864349785593
-"Triangular weighting, peak at base values",0.5,With MSF,lifecycle_musd,11,2,0,1,0,boiler,5.0,338.1442043895748,650.7083623146351
-"Triangular weighting, peak at base values",0.5,With MED and MSF,capital_musd,6,2,2,1,0,CCGT,4.0,248.903,720.0466487212262
-"Triangular weighting, peak at base values",0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,boiler,4.0,301.7080192043896,668.582833202352
-"Triangular weighting, peak at base values",0.5,With MED,capital_musd,4,2,6,0,0,CCGT,4.0,185.259,615.132397816048
-"Triangular weighting, peak at base values",0.5,With MED,lifecycle_musd,10,2,4,0,0,CCGT,4.0,187.281,506.7569604292169
-"Triangular weighting, peak at base values",0.5,No thermal,capital_musd,12,2,0,0,0,-,10.0,482.325,580.7657305025037
-"Triangular weighting, peak at base values",0.5,No thermal,lifecycle_musd,12,2,0,0,0,-,10.0,482.325,580.7657305025037
-"Triangular weighting, peak at adverse ends",0.4,With MSF,capital_musd,11,2,0,1,0,CCGT,4.5,226.025,580.4542409028332
-"Triangular weighting, peak at adverse ends",0.4,With MSF,lifecycle_musd,11,2,0,1,0,boiler,4.5,262.54420438957476,566.2982534318753
-"Triangular weighting, peak at adverse ends",0.4,With MED and MSF,capital_musd,3,2,2,1,0,CCGT,4.5,217.403,674.6300853595452
-"Triangular weighting, peak at adverse ends",0.4,With MED and MSF,lifecycle_musd,6,2,1,1,0,boiler,4.5,266.9080192043896,616.0664733756117
-"Triangular weighting, peak at adverse ends",0.4,With MED,capital_musd,3,2,5,0,0,CCGT,4.5,151.47,508.4283192958921
-"Triangular weighting, peak at adverse ends",0.4,With MED,lifecycle_musd,10,2,3,0,0,CCGT,5.0,178.392,431.2698523406235
-"Triangular weighting, peak at adverse ends",0.4,No thermal,capital_musd,14,2,0,0,0,-,10.0,380.925,474.37945360010843
-"Triangular weighting, peak at adverse ends",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,10.0,380.925,474.37945360010843
-"Triangular weighting, peak at adverse ends",0.5,With MSF,capital_musd,5,2,0,2,0,CCGT,5.0,374.425,1014.9286613246704
-"Triangular weighting, peak at adverse ends",0.5,With MSF,lifecycle_musd,11,2,0,1,0,boiler,8.0,500.1442043895748,831.5871670634062
-"Triangular weighting, peak at adverse ends",0.5,With MED and MSF,capital_musd,5,2,3,1,0,CCGT,5.0,308.492,848.7268952610174
-"Triangular weighting, peak at adverse ends",0.5,With MED and MSF,lifecycle_musd,8,2,2,1,0,CCGT,5.5,336.503,824.6856440257304
-"Triangular weighting, peak at adverse ends",0.5,With MED,capital_musd,5,2,6,0,0,CCGT,5.0,242.559,682.5251291973642
-"Triangular weighting, peak at adverse ends",0.5,With MED,lifecycle_musd,10,2,5,0,0,CCGT,5.0,250.17,642.5370034340675
-Severe-bloom durations uniform (more long events),0.4,With MSF,capital_musd,7,2,0,1,0,CCGT,4.5,212.825,552.0550550425958
-Severe-bloom durations uniform (more long events),0.4,With MSF,lifecycle_musd,7,2,0,1,0,boiler,4.5,249.34420438957477,537.8990675716378
-Severe-bloom durations uniform (more long events),0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,211.814,606.2427737360111
-Severe-bloom durations uniform (more long events),0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,boiler,4.5,260.30801920438955,601.8668804454929
-Severe-bloom durations uniform (more long events),0.4,With MED,capital_musd,4,2,4,0,0,CCGT,4.5,145.881,440.04100767235803
-Severe-bloom durations uniform (more long events),0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,176.103,369.9823371821487
-Severe-bloom durations uniform (more long events),0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-Severe-bloom durations uniform (more long events),0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-Severe-bloom durations uniform (more long events),0.5,With MSF,capital_musd,5,2,0,2,0,CCGT,4.5,347.425,984.782193866542
-Severe-bloom durations uniform (more long events),0.5,With MSF,lifecycle_musd,9,2,0,1,0,boiler,7.0,439.54420438957476,757.0946392170305
-Severe-bloom durations uniform (more long events),0.5,With MED and MSF,capital_musd,7,2,2,1,0,CCGT,4.5,279.203,757.2929126444141
-Severe-bloom durations uniform (more long events),0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,boiler,5.0,355.7080192043896,728.8757681186089
-Severe-bloom durations uniform (more long events),0.5,With MED,capital_musd,5,2,6,0,0,CCGT,4.5,215.559,652.3786617392357
-Severe-bloom durations uniform (more long events),0.5,With MED,lifecycle_musd,9,2,4,0,0,CCGT,5.5,264.981,590.0965663385432
-Severe-bloom durations uniform (more long events),0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-Severe-bloom durations uniform (more long events),0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-MED and MSF responses drawn independently,0.4,With MSF,capital_musd,7,2,0,1,0,CCGT,4.5,212.825,552.0550550425958
-MED and MSF responses drawn independently,0.4,With MSF,lifecycle_musd,7,2,0,1,0,boiler,4.5,249.34420438957477,537.8990675716378
-MED and MSF responses drawn independently,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,211.814,606.2427737360111
-MED and MSF responses drawn independently,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,boiler,4.5,260.30801920438955,601.8668804454929
-MED and MSF responses drawn independently,0.4,With MED,capital_musd,4,2,4,0,0,CCGT,4.5,145.881,440.04100767235803
-MED and MSF responses drawn independently,0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,176.103,369.9823371821487
-MED and MSF responses drawn independently,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-MED and MSF responses drawn independently,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-MED and MSF responses drawn independently,0.5,With MSF,capital_musd,4,2,0,2,0,CCGT,4.5,344.125,977.6823974014826
-MED and MSF responses drawn independently,0.5,With MSF,lifecycle_musd,9,2,0,1,0,boiler,7.0,439.54420438957476,757.0946392170305
-MED and MSF responses drawn independently,0.5,With MED and MSF,capital_musd,4,2,3,1,0,CCGT,4.5,278.192,811.4806313378294
-MED and MSF responses drawn independently,0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,boiler,5.0,355.7080192043896,728.8757681186089
-MED and MSF responses drawn independently,0.5,With MED,capital_musd,5,2,6,0,0,CCGT,4.5,215.559,652.3786617392357
-MED and MSF responses drawn independently,0.5,With MED,lifecycle_musd,9,2,4,0,0,CCGT,5.5,264.981,590.0965663385432
-MED and MSF responses drawn independently,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-MED and MSF responses drawn independently,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-No MSF in the design space (before 3 Nov 2026),0.4,With MED,capital_musd,4,2,4,0,0,CCGT,4.5,145.881,440.04100767235803
-No MSF in the design space (before 3 Nov 2026),0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,176.103,369.9823371821487
-No MSF in the design space (before 3 Nov 2026),0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-No MSF in the design space (before 3 Nov 2026),0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-No MSF in the design space (before 3 Nov 2026),0.5,With MED,capital_musd,5,2,6,0,0,CCGT,4.5,215.559,652.3786617392357
-No MSF in the design space (before 3 Nov 2026),0.5,With MED,lifecycle_musd,9,2,4,0,0,CCGT,5.5,264.981,590.0965663385432
-No MSF in the design space (before 3 Nov 2026),0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-No MSF in the design space (before 3 Nov 2026),0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-MED capped at 12 units (draft v0.5),0.4,With MSF,capital_musd,7,2,0,1,0,CCGT,4.5,212.825,552.0550550425958
-MED capped at 12 units (draft v0.5),0.4,With MSF,lifecycle_musd,7,2,0,1,0,boiler,4.5,249.34420438957477,537.8990675716378
-MED capped at 12 units (draft v0.5),0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,211.814,606.2427737360111
-MED capped at 12 units (draft v0.5),0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,boiler,4.5,260.30801920438955,601.8668804454929
-MED capped at 12 units (draft v0.5),0.4,With MED,capital_musd,4,2,4,0,0,CCGT,4.5,145.881,440.04100767235803
-MED capped at 12 units (draft v0.5),0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,176.103,369.9823371821487
-MED capped at 12 units (draft v0.5),0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-MED capped at 12 units (draft v0.5),0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-MED capped at 12 units (draft v0.5),0.5,With MSF,capital_musd,4,2,0,2,0,CCGT,4.5,344.125,977.6823974014826
-MED capped at 12 units (draft v0.5),0.5,With MSF,lifecycle_musd,9,2,0,1,0,boiler,7.0,439.54420438957476,757.0946392170305
-MED capped at 12 units (draft v0.5),0.5,With MED and MSF,capital_musd,7,2,2,1,0,CCGT,4.5,279.203,757.2929126444141
-MED capped at 12 units (draft v0.5),0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,boiler,5.0,355.7080192043896,728.8757681186089
-MED capped at 12 units (draft v0.5),0.5,With MED,capital_musd,5,2,6,0,0,CCGT,4.5,215.559,652.3786617392357
-MED capped at 12 units (draft v0.5),0.5,With MED,lifecycle_musd,9,2,4,0,0,CCGT,5.5,264.981,590.0965663385432
-MED capped at 12 units (draft v0.5),0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-MED capped at 12 units (draft v0.5),0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-Protected intake keeps no output in oil closures,0.4,With MSF,capital_musd,5,2,0,1,0,CCGT,5.5,249.425,586.0898100454826
-Protected intake keeps no output in oil closures,0.4,With MSF,lifecycle_musd,5,2,0,1,0,boiler,5.5,285.9442043895748,571.9338225745249
-Protected intake keeps no output in oil closures,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,5.5,255.014,654.4771216690168
-Protected intake keeps no output in oil closures,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,boiler,5.5,303.5080192043896,650.1012283784987
-Protected intake keeps no output in oil closures,0.4,With MED,capital_musd,6,2,3,0,0,CCGT,5.5,186.792,426.98784044688887
-Protected intake keeps no output in oil closures,0.4,With MED,lifecycle_musd,10,2,2,0,0,CCGT,5.5,191.103,379.8999182185328
-Protected intake keeps no output in oil closures,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-Protected intake keeps no output in oil closures,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-Protected intake keeps no output in oil closures,0.5,With MSF,capital_musd,9,2,0,1,0,CCGT,7.0,403.025,771.2506266879883
-Protected intake keeps no output in oil closures,0.5,With MSF,lifecycle_musd,9,2,0,1,0,boiler,7.0,439.54420438957476,757.0946392170305
-Protected intake keeps no output in oil closures,0.5,With MED and MSF,capital_musd,7,2,1,1,0,CCGT,6.0,351.314,772.2452069302061
-Protected intake keeps no output in oil closures,0.5,With MED and MSF,lifecycle_musd,7,2,1,1,0,boiler,6.0,399.80801920438955,767.869313639688
-Protected intake keeps no output in oil closures,0.5,With MED,capital_musd,8,2,4,0,0,CCGT,6.0,288.681,613.1432373316122
-Protected intake keeps no output in oil closures,0.5,With MED,lifecycle_musd,11,2,2,0,0,CCGT,8.0,388.803,604.0542803821173
-Protected intake keeps no output in oil closures,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-Protected intake keeps no output in oil closures,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-Protected intake keeps half its output in oil closures,0.4,With MSF,capital_musd,6,2,0,1,0,CCGT,5.0,231.125,569.0724325440392
-Protected intake keeps half its output in oil closures,0.4,With MSF,lifecycle_musd,6,2,0,1,0,boiler,5.0,267.6442043895748,554.9164450730814
-Protected intake keeps half its output in oil closures,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,5.0,233.414,630.359947702514
-Protected intake keeps half its output in oil closures,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,boiler,5.0,281.9080192043896,625.9840544119959
-Protected intake keeps half its output in oil closures,0.4,With MED,capital_musd,4,2,4,0,0,CCGT,5.0,167.481,464.1581816388608
-Protected intake keeps half its output in oil closures,0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,176.103,369.9823371821487
-Protected intake keeps half its output in oil closures,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-Protected intake keeps half its output in oil closures,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-Protected intake keeps half its output in oil closures,0.5,With MSF,capital_musd,4,2,0,2,0,CCGT,5.0,371.125,1007.828864859611
-Protected intake keeps half its output in oil closures,0.5,With MSF,lifecycle_musd,9,2,0,1,0,boiler,7.0,439.54420438957476,757.0946392170305
-Protected intake keeps half its output in oil closures,0.5,With MED and MSF,capital_musd,6,2,2,1,0,CCGT,5.0,302.903,780.3395836374831
-Protected intake keeps half its output in oil closures,0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,boiler,5.0,355.7080192043896,728.8757681186089
-Protected intake keeps half its output in oil closures,0.5,With MED,capital_musd,6,2,5,0,0,CCGT,5.0,236.97,614.13781757383
-Protected intake keeps half its output in oil closures,0.5,With MED,lifecycle_musd,9,2,4,0,0,CCGT,5.5,264.981,590.0965663385432
-Protected intake keeps half its output in oil closures,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-Protected intake keeps half its output in oil closures,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-Rising recovery to the same full-return date,0.4,With MSF,capital_musd,7,2,0,1,0,CCGT,4.5,212.825,552.0550550425958
-Rising recovery to the same full-return date,0.4,With MSF,lifecycle_musd,7,2,0,1,0,boiler,4.5,249.34420438957477,537.8990675716378
-Rising recovery to the same full-return date,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,211.814,606.2427737360111
-Rising recovery to the same full-return date,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,boiler,4.5,260.30801920438955,601.8668804454929
-Rising recovery to the same full-return date,0.4,With MED,capital_musd,4,2,4,0,0,CCGT,4.5,145.881,440.04100767235803
-Rising recovery to the same full-return date,0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,176.103,369.9823371821487
-Rising recovery to the same full-return date,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-Rising recovery to the same full-return date,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,294.525,377.9107577340972
-Rising recovery to the same full-return date,0.5,With MSF,capital_musd,4,2,0,2,0,CCGT,4.5,344.125,977.6823974014826
-Rising recovery to the same full-return date,0.5,With MSF,lifecycle_musd,9,2,0,1,0,boiler,7.0,439.54420438957476,757.0946392170305
-Rising recovery to the same full-return date,0.5,With MED and MSF,capital_musd,7,2,2,1,0,CCGT,4.5,279.203,757.2929126444141
-Rising recovery to the same full-return date,0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,boiler,5.0,355.7080192043896,728.8757681186089
-Rising recovery to the same full-return date,0.5,With MED,capital_musd,5,2,6,0,0,CCGT,4.5,215.559,652.3786617392357
-Rising recovery to the same full-return date,0.5,With MED,lifecycle_musd,9,2,4,0,0,CCGT,5.5,264.981,590.0965663385432
-Rising recovery to the same full-return date,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
-Rising recovery to the same full-return date,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,515.925,625.111790890751
+Base case,0.4,With MSF,capital_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+Base case,0.4,With MSF,lifecycle_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+Base case,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Base case,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Base case,0.4,With MED,capital_musd,8,2,3,0,0,CCGT,4.5,189.79332,410.8255505915694
+Base case,0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+Base case,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Base case,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Base case,0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+Base case,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+Base case,0.5,With MED and MSF,capital_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+Base case,0.5,With MED and MSF,lifecycle_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+Base case,0.5,With MED,capital_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+Base case,0.5,With MED,lifecycle_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+Base case,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Base case,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Tanks full at onset,0.4,With MSF,capital_musd,10,2,0,1,0,CCGT,2.5,209.83215,528.1492029057455
+Tanks full at onset,0.4,With MSF,lifecycle_musd,10,2,0,1,0,CCGT,2.5,209.83215,528.1492029057455
+Tanks full at onset,0.4,With MED and MSF,capital_musd,5,2,1,1,0,CCGT,2.5,206.26034,559.4421073183921
+Tanks full at onset,0.4,With MED and MSF,lifecycle_musd,5,2,1,1,0,CCGT,2.5,206.26034,559.4421073183921
+Tanks full at onset,0.4,With MED,capital_musd,6,2,4,0,0,CCGT,2.5,112.86251,360.7535307626296
+Tanks full at onset,0.4,With MED,lifecycle_musd,12,2,1,0,0,CCGT,4.5,170.85494,297.89480678540434
+Tanks full at onset,0.4,No thermal,capital_musd,13,2,0,0,0,-,5.5,200.23875,286.30730825152096
+Tanks full at onset,0.4,No thermal,lifecycle_musd,13,2,0,0,0,-,5.5,200.23875,286.30730825152096
+Tanks full at onset,0.5,With MSF,capital_musd,10,2,0,1,0,CCGT,4.5,344.83215,694.6138774870305
+Tanks full at onset,0.5,With MSF,lifecycle_musd,10,2,0,1,0,CCGT,4.5,344.83215,694.6138774870305
+Tanks full at onset,0.5,With MED and MSF,capital_musd,8,2,2,1,0,CCGT,3.0,291.46453,724.4474615380487
+Tanks full at onset,0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,CCGT,3.5,308.99534,701.275024551223
+Tanks full at onset,0.5,With MED,capital_musd,8,2,5,0,0,CCGT,3.0,193.7197,517.3680624854742
+Tanks full at onset,0.5,With MED,lifecycle_musd,13,2,1,0,0,CCGT,6.0,304.80194,466.09171688025
+Tanks full at onset,0.5,No thermal,capital_musd,13,2,0,0,0,-,7.0,340.63875,459.43056981605747
+Tanks full at onset,0.5,No thermal,lifecycle_musd,13,2,0,0,0,-,7.0,340.63875,459.43056981605747
+Tanks half full at onset,0.4,With MSF,capital_musd,10,2,0,1,0,CCGT,5.0,317.83215,661.3209425707736
+Tanks half full at onset,0.4,With MSF,lifecycle_musd,10,2,0,1,0,CCGT,5.0,317.83215,661.3209425707736
+Tanks half full at onset,0.4,With MED and MSF,capital_musd,5,2,1,1,0,CCGT,5.0,314.26034,692.6138469834201
+Tanks half full at onset,0.4,With MED and MSF,lifecycle_musd,5,2,1,1,0,CCGT,5.0,314.26034,692.6138469834201
+Tanks half full at onset,0.4,With MED,capital_musd,6,2,4,0,0,CCGT,5.0,220.86251,493.9252704276576
+Tanks half full at onset,0.4,With MED,lifecycle_musd,11,2,3,0,0,CCGT,5.0,224.43432,462.63236601501103
+Tanks half full at onset,0.4,No thermal,capital_musd,14,2,0,0,0,-,10.5,420.58575,561.041610078389
+Tanks half full at onset,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,420.58575,561.041610078389
+Tanks half full at onset,0.5,With MSF,capital_musd,5,2,0,2,0,CCGT,5.5,529.33155,1146.0660845781788
+Tanks half full at onset,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,8.5,565.17915,969.3481793138986
+Tanks half full at onset,0.5,With MED and MSF,capital_musd,9,2,2,1,0,CCGT,5.5,430.81153,899.3029586161457
+Tanks half full at onset,0.5,With MED and MSF,lifecycle_musd,9,2,2,1,0,CCGT,5.5,430.81153,899.3029586161457
+Tanks half full at onset,0.5,With MED,capital_musd,5,2,6,0,0,CCGT,5.5,333.84189,731.9072864730298
+Tanks half full at onset,0.5,With MED,lifecycle_musd,10,2,5,0,0,CCGT,5.5,337.4137,700.6143820603832
+DAF + UF online 1 d after onset,0.4,With MSF,capital_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+DAF + UF online 1 d after onset,0.4,With MSF,lifecycle_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+DAF + UF online 1 d after onset,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+DAF + UF online 1 d after onset,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+DAF + UF online 1 d after onset,0.4,With MED,capital_musd,4,2,4,0,0,CCGT,4.5,190.56851,450.50927750102807
+DAF + UF online 1 d after onset,0.4,With MED,lifecycle_musd,9,2,3,0,0,CCGT,4.5,194.14032,419.21637308838143
+DAF + UF online 1 d after onset,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.5,334.18575,454.5042183463666
+DAF + UF online 1 d after onset,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.5,334.18575,454.5042183463666
+DAF + UF online 1 d after onset,0.5,With MSF,capital_musd,5,2,0,2,0,CCGT,4.5,475.33155,1079.4802147456649
+DAF + UF online 1 d after onset,0.5,With MSF,lifecycle_musd,10,2,0,1,0,CCGT,7.0,479.83215,861.0785520683156
+DAF + UF online 1 d after onset,0.5,With MED and MSF,capital_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+DAF + UF online 1 d after onset,0.5,With MED and MSF,lifecycle_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+DAF + UF online 1 d after onset,0.5,With MED,capital_musd,9,2,5,0,0,CCGT,4.5,279.0667,625.6376897310572
+DAF + UF online 1 d after onset,0.5,With MED,lifecycle_musd,9,2,5,0,0,CCGT,4.5,279.0667,625.6376897310572
+DAF + UF online 1 d after onset,0.5,No thermal,capital_musd,13,2,0,0,0,-,11.0,556.63875,725.7740491461135
+DAF + UF online 1 d after onset,0.5,No thermal,lifecycle_musd,13,2,0,0,0,-,11.0,556.63875,725.7740491461135
+DAF + UF online 2 d after onset,0.4,With MSF,capital_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+DAF + UF online 2 d after onset,0.4,With MSF,lifecycle_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+DAF + UF online 2 d after onset,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+DAF + UF online 2 d after onset,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+DAF + UF online 2 d after onset,0.4,With MED,capital_musd,5,2,4,0,0,CCGT,4.5,194.91551,458.9000999978401
+DAF + UF online 2 d after onset,0.4,With MED,lifecycle_musd,10,2,3,0,0,CCGT,4.5,198.48732,427.6071955851934
+DAF + UF online 2 d after onset,0.4,No thermal,capital_musd,13,2,0,0,0,-,9.0,351.43875,472.74774378256024
+DAF + UF online 2 d after onset,0.4,No thermal,lifecycle_musd,13,2,0,0,0,-,9.0,351.43875,472.74774378256024
+DAF + UF online 2 d after onset,0.5,With MSF,capital_musd,5,2,0,2,0,CCGT,4.5,475.33155,1079.4802147456649
+DAF + UF online 2 d after onset,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,7.0,484.17915,869.4693745651276
+DAF + UF online 2 d after onset,0.5,With MED and MSF,capital_musd,9,2,2,1,0,CCGT,4.5,376.81153,832.7170887836318
+DAF + UF online 2 d after onset,0.5,With MED and MSF,lifecycle_musd,9,2,2,1,0,CCGT,4.5,376.81153,832.7170887836318
+DAF + UF online 2 d after onset,0.5,With MED,capital_musd,5,2,6,0,0,CCGT,4.5,279.84189,665.3214166405158
+DAF + UF online 2 d after onset,0.5,With MED,lifecycle_musd,10,2,5,0,0,CCGT,4.5,283.4137,634.0285122278691
+DAF + UF online 2 d after onset,0.5,No thermal,capital_musd,13,2,0,0,0,-,11.5,583.63875,759.0669840623706
+DAF + UF online 2 d after onset,0.5,No thermal,lifecycle_musd,13,2,0,0,0,-,11.5,583.63875,759.0669840623706
+No subsurface intake,0.4,With MSF,capital_musd,12,0,0,1,0,CCGT,8.0,441.9984,820.4881469674997
+No subsurface intake,0.4,With MSF,lifecycle_musd,12,0,0,1,0,CCGT,8.0,441.9984,820.4881469674997
+No subsurface intake,0.4,With MED and MSF,capital_musd,9,0,2,1,0,CCGT,5.5,357.28378,808.6379736054488
+No subsurface intake,0.4,With MED and MSF,lifecycle_musd,11,0,1,1,0,CCGT,6.5,391.01459,805.4412975683774
+No subsurface intake,0.4,With MED,capital_musd,5,0,6,0,0,CCGT,5.5,260.31414,641.242301462333
+No subsurface intake,0.4,With MED,lifecycle_musd,12,0,4,0,0,CCGT,6.5,297.61676,606.752721012615
+No subsurface intake,0.5,With MSF,capital_musd,11,0,0,2,0,CCGT,6.0,568.2858,1212.2834262803765
+No subsurface intake,0.5,With MSF,lifecycle_musd,12,0,0,1,0,CCGT,10.5,663.3984,1093.4902132808072
+No subsurface intake,0.5,With MED and MSF,capital_musd,7,0,4,1,0,CCGT,6.0,471.31616,1044.8877541372603
+No subsurface intake,0.5,With MED and MSF,lifecycle_musd,10,0,3,1,0,CCGT,6.5,493.19397,1030.1061396472467
+No subsurface intake,0.5,With MED,capital_musd,8,0,7,0,0,CCGT,6.0,377.91833,846.1991775814979
+No subsurface intake,0.5,With MED,lifecycle_musd,11,0,6,0,0,CCGT,6.5,399.79614,831.4175630914843
+Subsurface intake cap 6.25% (one train),0.4,With MSF,capital_musd,12,1,0,1,0,CCGT,5.5,341.062275,696.0266713999374
+Subsurface intake cap 6.25% (one train),0.4,With MSF,lifecycle_musd,12,1,0,1,0,CCGT,5.5,341.062275,696.0266713999374
+Subsurface intake cap 6.25% (one train),0.4,With MED and MSF,capital_musd,9,1,1,1,0,CCGT,5.0,324.584465,717.4668728732023
+Subsurface intake cap 6.25% (one train),0.4,With MED and MSF,lifecycle_musd,9,1,1,1,0,CCGT,5.0,324.584465,717.4668728732023
+Subsurface intake cap 6.25% (one train),0.4,With MED,capital_musd,9,1,4,0,0,CCGT,5.0,226.839635,510.38747382062786
+Subsurface intake cap 6.25% (one train),0.4,With MED,lifecycle_musd,11,1,3,0,0,CCGT,6.0,260.570445,507.19079778355643
+Subsurface intake cap 6.25% (one train),0.4,No thermal,capital_musd,14,1,0,0,0,-,10.5,413.521875,552.3313459809233
+Subsurface intake cap 6.25% (one train),0.4,No thermal,lifecycle_musd,14,1,0,0,0,-,10.5,413.521875,552.3313459809233
+Subsurface intake cap 6.25% (one train),0.5,With MSF,capital_musd,8,1,0,2,0,CCGT,5.0,508.308675,1129.2353530548921
+Subsurface intake cap 6.25% (one train),0.5,With MSF,lifecycle_musd,11,1,0,1,0,CCGT,8.5,558.115275,960.6379152164329
+Subsurface intake cap 6.25% (one train),0.5,With MED and MSF,capital_musd,8,1,3,1,0,CCGT,5.0,410.563845,922.1559540023175
+Subsurface intake cap 6.25% (one train),0.5,With MED and MSF,lifecycle_musd,8,1,3,1,0,CCGT,5.0,410.563845,922.1559540023175
+Subsurface intake cap 6.25% (one train),0.5,With MED,capital_musd,9,1,6,0,0,CCGT,5.0,317.166015,723.4673774465549
+Subsurface intake cap 6.25% (one train),0.5,With MED,lifecycle_musd,9,1,6,0,0,CCGT,5.0,317.166015,723.4673774465549
+Subsurface intake cap 25% (beyond demonstrated),0.4,With MSF,capital_musd,2,4,0,1,0,CCGT,3.0,210.7839,505.0774990591867
+Subsurface intake cap 25% (beyond demonstrated),0.4,With MSF,lifecycle_musd,2,4,0,1,0,CCGT,3.0,210.7839,505.0774990591867
+Subsurface intake cap 25% (beyond demonstrated),0.4,With MED and MSF,capital_musd,1,4,1,1,0,CCGT,3.0,224.60009,569.9336934590813
+Subsurface intake cap 25% (beyond demonstrated),0.4,With MED and MSF,lifecycle_musd,1,4,1,1,0,CCGT,3.0,224.60009,569.9336934590813
+Subsurface intake cap 25% (beyond demonstrated),0.4,With MED,capital_musd,4,4,2,0,0,CCGT,3.0,103.56988,241.5327281035296
+Subsurface intake cap 25% (beyond demonstrated),0.4,With MED,lifecycle_musd,9,4,1,0,0,CCGT,3.0,107.14169,210.239823690883
+Subsurface intake cap 25% (beyond demonstrated),0.4,No thermal,capital_musd,12,4,0,0,0,-,3.5,123.6195,188.799622217618
+Subsurface intake cap 25% (beyond demonstrated),0.4,No thermal,lifecycle_musd,12,4,0,0,0,-,3.5,123.6195,188.799622217618
+Subsurface intake cap 25% (beyond demonstrated),0.5,With MSF,capital_musd,7,4,0,1,0,CCGT,3.5,291.9189,620.2760683590121
+Subsurface intake cap 25% (beyond demonstrated),0.5,With MSF,lifecycle_musd,7,4,0,1,0,CCGT,3.5,291.9189,620.2760683590121
+Subsurface intake cap 25% (beyond demonstrated),0.5,With MED and MSF,capital_musd,4,4,1,1,0,CCGT,3.5,297.04109,668.3506177652827
+Subsurface intake cap 25% (beyond demonstrated),0.5,With MED and MSF,lifecycle_musd,4,4,1,1,0,CCGT,3.5,297.04109,668.3506177652827
+Subsurface intake cap 25% (beyond demonstrated),0.5,With MED,capital_musd,7,4,3,0,0,CCGT,3.5,194.17407,413.19666930643757
+Subsurface intake cap 25% (beyond demonstrated),0.5,With MED,lifecycle_musd,7,4,3,0,0,CCGT,3.5,194.17407,413.19666930643757
+Subsurface intake cap 25% (beyond demonstrated),0.5,No thermal,capital_musd,12,4,0,0,0,-,6.5,323.4195,435.16734059791986
+Subsurface intake cap 25% (beyond demonstrated),0.5,No thermal,lifecycle_musd,12,4,0,0,0,-,6.5,323.4195,435.16734059791986
+"Second site allowed, base escape probabilities",0.4,With MSF,capital_musd,9,2,0,1,2,CCGT,4.0,286.5864,619.7620336636405
+"Second site allowed, base escape probabilities",0.4,With MSF,lifecycle_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+"Second site allowed, base escape probabilities",0.4,With MED and MSF,capital_musd,5,2,1,1,2,CCGT,3.5,265.76159,632.8114126400935
+"Second site allowed, base escape probabilities",0.4,With MED and MSF,lifecycle_musd,5,2,1,1,2,CCGT,3.5,265.76159,632.8114126400935
+"Second site allowed, base escape probabilities",0.4,With MED,capital_musd,6,2,4,0,2,CCGT,3.5,172.36376,434.1228360843309
+"Second site allowed, base escape probabilities",0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+"Second site allowed, base escape probabilities",0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Second site allowed, base escape probabilities",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Second site allowed, base escape probabilities",0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+"Second site allowed, base escape probabilities",0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+"Second site allowed, base escape probabilities",0.5,With MED and MSF,capital_musd,5,2,3,1,2,CCGT,4.0,366.88797,859.2084902325234
+"Second site allowed, base escape probabilities",0.5,With MED and MSF,lifecycle_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+"Second site allowed, base escape probabilities",0.5,With MED,capital_musd,5,2,6,0,2,CCGT,4.0,269.14314,652.1290911799489
+"Second site allowed, base escape probabilities",0.5,With MED,lifecycle_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+"Second site allowed, base escape probabilities",0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Second site allowed, base escape probabilities",0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Second site allowed, escape probability 0.8",0.4,With MSF,capital_musd,7,2,0,1,2,CCGT,3.5,256.2924,576.346040737011
+"Second site allowed, escape probability 0.8",0.4,With MSF,lifecycle_musd,7,2,0,1,2,CCGT,3.5,256.2924,576.346040737011
+"Second site allowed, escape probability 0.8",0.4,With MED and MSF,capital_musd,4,2,1,1,2,CCGT,3.5,261.41459,624.4205901432815
+"Second site allowed, escape probability 0.8",0.4,With MED and MSF,lifecycle_musd,4,2,1,1,2,CCGT,3.5,261.41459,624.4205901432815
+"Second site allowed, escape probability 0.8",0.4,With MED,capital_musd,7,2,3,0,2,CCGT,3.5,158.54757,369.26664168443637
+"Second site allowed, escape probability 0.8",0.4,With MED,lifecycle_musd,11,2,1,0,2,CCGT,5.0,204.40919,336.23894167728804
+"Second site allowed, escape probability 0.8",0.4,No thermal,capital_musd,12,2,0,0,2,-,6.0,233.793,324.6514431434047
+"Second site allowed, escape probability 0.8",0.4,No thermal,lifecycle_musd,12,2,0,0,2,-,6.0,233.793,324.6514431434047
+"Second site allowed, escape probability 0.8",0.5,With MSF,capital_musd,9,2,0,1,2,CCGT,5.0,383.7864,739.6165993621657
+"Second site allowed, escape probability 0.8",0.5,With MSF,lifecycle_musd,9,2,0,1,2,CCGT,5.0,383.7864,739.6165993621657
+"Second site allowed, escape probability 0.8",0.5,With MED and MSF,capital_musd,5,2,2,1,2,CCGT,4.0,348.72478,785.9614733358169
+"Second site allowed, escape probability 0.8",0.5,With MED and MSF,lifecycle_musd,7,2,1,1,2,CCGT,4.5,366.25559,762.7890363489913
+"Second site allowed, escape probability 0.8",0.5,With MED,capital_musd,5,2,5,0,2,CCGT,4.0,250.97995,578.8820742832423
+"Second site allowed, escape probability 0.8",0.5,With MED,lifecycle_musd,8,2,3,0,2,CCGT,5.5,308.69457,557.4393127290363
+"Second site allowed, escape probability 0.8",0.5,No thermal,capital_musd,11,2,0,0,2,-,8.5,429.246,562.6283390268945
+"Second site allowed, escape probability 0.8",0.5,No thermal,lifecycle_musd,11,2,0,0,2,-,8.5,429.246,562.6283390268945
+"Second site allowed, never escapes",0.4,With MSF,capital_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+"Second site allowed, never escapes",0.4,With MSF,lifecycle_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+"Second site allowed, never escapes",0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+"Second site allowed, never escapes",0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+"Second site allowed, never escapes",0.4,With MED,capital_musd,8,2,3,0,0,CCGT,4.5,189.79332,410.8255505915694
+"Second site allowed, never escapes",0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+"Second site allowed, never escapes",0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Second site allowed, never escapes",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Second site allowed, never escapes",0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+"Second site allowed, never escapes",0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+"Second site allowed, never escapes",0.5,With MED and MSF,capital_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+"Second site allowed, never escapes",0.5,With MED and MSF,lifecycle_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+"Second site allowed, never escapes",0.5,With MED,capital_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+"Second site allowed, never escapes",0.5,With MED,lifecycle_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+"Second site allowed, never escapes",0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Second site allowed, never escapes",0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Second site allowed, escape probability 0.6 (satellite record)",0.4,With MSF,capital_musd,7,2,0,1,2,CCGT,4.0,277.8924,602.9803886700165
+"Second site allowed, escape probability 0.6 (satellite record)",0.4,With MSF,lifecycle_musd,7,2,0,1,2,CCGT,4.0,277.8924,602.9803886700165
+"Second site allowed, escape probability 0.6 (satellite record)",0.4,With MED and MSF,capital_musd,4,2,1,1,2,CCGT,4.0,283.01459,651.054938076287
+"Second site allowed, escape probability 0.6 (satellite record)",0.4,With MED and MSF,lifecycle_musd,4,2,1,1,2,CCGT,4.0,283.01459,651.054938076287
+"Second site allowed, escape probability 0.6 (satellite record)",0.4,With MED,capital_musd,8,2,3,0,2,CCGT,4.0,184.49457,404.291812114254
+"Second site allowed, escape probability 0.6 (satellite record)",0.4,With MED,lifecycle_musd,11,2,1,0,2,CCGT,6.0,247.60919,389.5076375432993
+"Second site allowed, escape probability 0.6 (satellite record)",0.4,No thermal,capital_musd,12,2,0,0,2,-,7.5,298.593,404.55448694242153
+"Second site allowed, escape probability 0.6 (satellite record)",0.4,No thermal,lifecycle_musd,12,2,0,0,2,-,7.5,298.593,404.55448694242153
+"Second site allowed, escape probability 0.6 (satellite record)",0.5,With MSF,capital_musd,9,2,0,1,2,CCGT,6.0,437.7864,806.2024691946798
+"Second site allowed, escape probability 0.6 (satellite record)",0.5,With MSF,lifecycle_musd,9,2,0,1,2,CCGT,6.0,437.7864,806.2024691946798
+"Second site allowed, escape probability 0.6 (satellite record)",0.5,With MED and MSF,capital_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+"Second site allowed, escape probability 0.6 (satellite record)",0.5,With MED and MSF,lifecycle_musd,8,2,1,1,2,CCGT,5.0,397.60259,804.4727937620602
+"Second site allowed, escape probability 0.6 (satellite record)",0.5,With MED,capital_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+"Second site allowed, escape probability 0.6 (satellite record)",0.5,With MED,lifecycle_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+"Second site allowed, escape probability 0.6 (satellite record)",0.5,No thermal,capital_musd,12,2,0,0,2,-,9.5,487.593,637.6050313562206
+"Second site allowed, escape probability 0.6 (satellite record)",0.5,No thermal,lifecycle_musd,12,2,0,0,2,-,9.5,487.593,637.6050313562206
+"Triangular weighting, peak at base values",0.4,With MSF,capital_musd,7,2,0,1,0,CCGT,4.0,261.59115,582.8797792143264
+"Triangular weighting, peak at base values",0.4,With MSF,lifecycle_musd,7,2,0,1,0,CCGT,4.0,261.59115,582.8797792143264
+"Triangular weighting, peak at base values",0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.0,266.71334,630.9543286205969
+"Triangular weighting, peak at base values",0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.0,266.71334,630.9543286205969
+"Triangular weighting, peak at base values",0.4,With MED,capital_musd,11,2,2,0,0,CCGT,4.0,163.07113,336.11665325229325
+"Triangular weighting, peak at base values",0.4,With MED,lifecycle_musd,13,2,1,0,0,CCGT,5.0,196.80194,332.9199772152219
+"Triangular weighting, peak at base values",0.4,No thermal,capital_musd,14,2,0,0,0,-,6.5,247.78575,347.9668266143442
+"Triangular weighting, peak at base values",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,6.5,247.78575,347.9668266143442
+"Triangular weighting, peak at base values",0.5,With MSF,capital_musd,10,2,0,1,0,CCGT,5.5,398.83215,761.1997473195446
+"Triangular weighting, peak at base values",0.5,With MSF,lifecycle_musd,10,2,0,1,0,CCGT,5.5,398.83215,761.1997473195446
+"Triangular weighting, peak at base values",0.5,With MED and MSF,capital_musd,10,2,1,1,0,CCGT,4.0,335.99534,734.56795946748
+"Triangular weighting, peak at base values",0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,CCGT,4.0,335.99534,734.56795946748
+"Triangular weighting, peak at base values",0.5,With MED,capital_musd,7,2,5,0,0,CCGT,4.0,243.3727,575.5631098211763
+"Triangular weighting, peak at base values",0.5,With MED,lifecycle_musd,9,2,4,0,0,CCGT,4.5,260.90351,552.3906728343505
+"Triangular weighting, peak at base values",0.5,No thermal,capital_musd,14,2,0,0,0,-,9.0,452.98575,600.9931319778974
+"Triangular weighting, peak at base values",0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,9.0,452.98575,600.9931319778974
+"Triangular weighting, peak at adverse ends",0.4,With MSF,capital_musd,11,2,0,1,0,CCGT,4.5,300.57915,643.07741713458
+"Triangular weighting, peak at adverse ends",0.4,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,4.5,300.57915,643.07741713458
+"Triangular weighting, peak at adverse ends",0.4,With MED and MSF,capital_musd,6,2,1,1,0,CCGT,4.5,297.00734,674.3703215472266
+"Triangular weighting, peak at adverse ends",0.4,With MED and MSF,lifecycle_musd,6,2,1,1,0,CCGT,4.5,297.00734,674.3703215472266
+"Triangular weighting, peak at adverse ends",0.4,With MED,capital_musd,7,2,4,0,0,CCGT,4.5,203.60951,475.68174499146403
+"Triangular weighting, peak at adverse ends",0.4,With MED,lifecycle_musd,11,2,3,0,0,CCGT,5.0,224.43432,462.63236601501103
+"Triangular weighting, peak at adverse ends",0.4,No thermal,capital_musd,14,2,0,0,0,-,10.0,398.98575,534.4072621453835
+"Triangular weighting, peak at adverse ends",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,10.0,398.98575,534.4072621453835
+"Triangular weighting, peak at adverse ends",0.5,With MSF,capital_musd,5,2,0,2,0,CCGT,5.0,502.33155,1112.773149661922
+"Triangular weighting, peak at adverse ends",0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,8.0,538.17915,936.0552443976417
+"Triangular weighting, peak at adverse ends",0.5,With MED and MSF,capital_musd,5,2,3,1,0,CCGT,5.0,404.58672,905.6937506093473
+"Triangular weighting, peak at adverse ends",0.5,With MED and MSF,lifecycle_musd,9,2,2,1,0,CCGT,5.5,430.81153,899.3029586161457
+"Triangular weighting, peak at adverse ends",0.5,With MED,capital_musd,6,2,6,0,0,CCGT,5.0,311.18889,707.0051740535848
+"Triangular weighting, peak at adverse ends",0.5,With MED,lifecycle_musd,9,2,5,0,0,CCGT,5.5,333.0667,692.2235595635713
+Severe-bloom durations uniform (more long events),0.4,With MSF,capital_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+Severe-bloom durations uniform (more long events),0.4,With MSF,lifecycle_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+Severe-bloom durations uniform (more long events),0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Severe-bloom durations uniform (more long events),0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Severe-bloom durations uniform (more long events),0.4,With MED,capital_musd,8,2,3,0,0,CCGT,4.5,189.79332,410.8255505915694
+Severe-bloom durations uniform (more long events),0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+Severe-bloom durations uniform (more long events),0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Severe-bloom durations uniform (more long events),0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Severe-bloom durations uniform (more long events),0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+Severe-bloom durations uniform (more long events),0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+Severe-bloom durations uniform (more long events),0.5,With MED and MSF,capital_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+Severe-bloom durations uniform (more long events),0.5,With MED and MSF,lifecycle_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+Severe-bloom durations uniform (more long events),0.5,With MED,capital_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+Severe-bloom durations uniform (more long events),0.5,With MED,lifecycle_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+Severe-bloom durations uniform (more long events),0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Severe-bloom durations uniform (more long events),0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+MED and MSF responses drawn independently,0.4,With MSF,capital_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+MED and MSF responses drawn independently,0.4,With MSF,lifecycle_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+MED and MSF responses drawn independently,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+MED and MSF responses drawn independently,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+MED and MSF responses drawn independently,0.4,With MED,capital_musd,8,2,3,0,0,CCGT,4.5,189.79332,410.8255505915694
+MED and MSF responses drawn independently,0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+MED and MSF responses drawn independently,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+MED and MSF responses drawn independently,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+MED and MSF responses drawn independently,0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+MED and MSF responses drawn independently,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+MED and MSF responses drawn independently,0.5,With MED and MSF,capital_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+MED and MSF responses drawn independently,0.5,With MED and MSF,lifecycle_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+MED and MSF responses drawn independently,0.5,With MED,capital_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+MED and MSF responses drawn independently,0.5,With MED,lifecycle_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+MED and MSF responses drawn independently,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+MED and MSF responses drawn independently,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+No MSF in the design space (before 3 Nov 2026),0.4,With MED,capital_musd,8,2,3,0,0,CCGT,4.5,189.79332,410.8255505915694
+No MSF in the design space (before 3 Nov 2026),0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+No MSF in the design space (before 3 Nov 2026),0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+No MSF in the design space (before 3 Nov 2026),0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+No MSF in the design space (before 3 Nov 2026),0.5,With MED,capital_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+No MSF in the design space (before 3 Nov 2026),0.5,With MED,lifecycle_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+No MSF in the design space (before 3 Nov 2026),0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+No MSF in the design space (before 3 Nov 2026),0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+MED capped at 12 units (draft v0.5),0.4,With MSF,capital_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+MED capped at 12 units (draft v0.5),0.4,With MSF,lifecycle_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+MED capped at 12 units (draft v0.5),0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+MED capped at 12 units (draft v0.5),0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+MED capped at 12 units (draft v0.5),0.4,With MED,capital_musd,8,2,3,0,0,CCGT,4.5,189.79332,410.8255505915694
+MED capped at 12 units (draft v0.5),0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+MED capped at 12 units (draft v0.5),0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+MED capped at 12 units (draft v0.5),0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+MED capped at 12 units (draft v0.5),0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+MED capped at 12 units (draft v0.5),0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+MED capped at 12 units (draft v0.5),0.5,With MED and MSF,capital_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+MED capped at 12 units (draft v0.5),0.5,With MED and MSF,lifecycle_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+MED capped at 12 units (draft v0.5),0.5,With MED,capital_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+MED capped at 12 units (draft v0.5),0.5,With MED,lifecycle_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+MED capped at 12 units (draft v0.5),0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+MED capped at 12 units (draft v0.5),0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Protected intake keeps no output in oil closures,0.4,With MSF,capital_musd,5,2,0,1,0,CCGT,5.5,317.69715,646.0011780197192
+Protected intake keeps no output in oil closures,0.4,With MSF,lifecycle_musd,5,2,0,1,0,CCGT,5.5,317.69715,646.0011780197192
+Protected intake keeps no output in oil closures,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,5.5,331.51334,710.8573724196139
+Protected intake keeps no output in oil closures,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,5.5,331.51334,710.8573724196139
+Protected intake keeps no output in oil closures,0.4,With MED,capital_musd,6,2,3,0,0,CCGT,5.5,224.29932,447.3126014639567
+Protected intake keeps no output in oil closures,0.4,With MED,lifecycle_musd,13,2,1,0,0,CCGT,6.5,261.60194,412.8230210142387
+Protected intake keeps no output in oil closures,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Protected intake keeps no output in oil closures,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Protected intake keeps no output in oil closures,0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+Protected intake keeps no output in oil closures,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+Protected intake keeps no output in oil closures,0.5,With MED and MSF,capital_musd,8,2,1,1,0,CCGT,6.0,435.30134,850.9580541388841
+Protected intake keeps no output in oil closures,0.5,With MED and MSF,lifecycle_musd,8,2,1,1,0,CCGT,6.0,435.30134,850.9580541388841
+Protected intake keeps no output in oil closures,0.5,With MED,capital_musd,8,2,4,0,0,CCGT,6.0,337.55651,643.8786550863097
+Protected intake keeps no output in oil closures,0.5,With MED,lifecycle_musd,11,2,3,0,0,CCGT,6.5,359.43432,629.0970405962961
+Protected intake keeps no output in oil closures,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Protected intake keeps no output in oil closures,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Protected intake keeps half its output in oil closures,0.4,With MSF,capital_musd,7,2,0,1,0,CCGT,5.0,304.79115,636.1484750803376
+Protected intake keeps half its output in oil closures,0.4,With MSF,lifecycle_musd,7,2,0,1,0,CCGT,5.0,304.79115,636.1484750803376
+Protected intake keeps half its output in oil closures,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,5.0,309.91334,684.2230244866082
+Protected intake keeps half its output in oil closures,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,5.0,309.91334,684.2230244866082
+Protected intake keeps half its output in oil closures,0.4,With MED,capital_musd,7,2,3,0,0,CCGT,5.0,207.04632,429.06907602776306
+Protected intake keeps half its output in oil closures,0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+Protected intake keeps half its output in oil closures,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Protected intake keeps half its output in oil closures,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Protected intake keeps half its output in oil closures,0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+Protected intake keeps half its output in oil closures,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+Protected intake keeps half its output in oil closures,0.5,With MED and MSF,capital_musd,6,2,2,1,0,CCGT,5.0,390.77053,840.8375562094527
+Protected intake keeps half its output in oil closures,0.5,With MED and MSF,lifecycle_musd,9,2,1,1,0,CCGT,5.5,412.64834,826.055941719439
+Protected intake keeps half its output in oil closures,0.5,With MED,capital_musd,7,2,5,0,0,CCGT,5.0,297.3727,642.1489796536902
+Protected intake keeps half its output in oil closures,0.5,With MED,lifecycle_musd,10,2,4,0,0,CCGT,5.5,319.25051,627.3673651636766
+Protected intake keeps half its output in oil closures,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Protected intake keeps half its output in oil closures,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Rising recovery to the same full-return date,0.4,With MSF,capital_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+Rising recovery to the same full-return date,0.4,With MSF,lifecycle_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+Rising recovery to the same full-return date,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Rising recovery to the same full-return date,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Rising recovery to the same full-return date,0.4,With MED,capital_musd,8,2,3,0,0,CCGT,4.5,189.79332,410.8255505915694
+Rising recovery to the same full-return date,0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+Rising recovery to the same full-return date,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Rising recovery to the same full-return date,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Rising recovery to the same full-return date,0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+Rising recovery to the same full-return date,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+Rising recovery to the same full-return date,0.5,With MED and MSF,capital_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+Rising recovery to the same full-return date,0.5,With MED and MSF,lifecycle_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+Rising recovery to the same full-return date,0.5,With MED,capital_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+Rising recovery to the same full-return date,0.5,With MED,lifecycle_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+Rising recovery to the same full-return date,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Rising recovery to the same full-return date,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Precautionary oil closures up to 5 days,0.4,With MSF,capital_musd,5,2,0,1,0,CCGT,7.0,382.49715,725.9042218187361
+Precautionary oil closures up to 5 days,0.4,With MSF,lifecycle_musd,5,2,0,1,0,CCGT,7.0,382.49715,725.9042218187361
+Precautionary oil closures up to 5 days,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,7.0,396.31334,790.7604162186306
+Precautionary oil closures up to 5 days,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,7.0,396.31334,790.7604162186306
+Precautionary oil closures up to 5 days,0.4,With MED,capital_musd,7,2,2,0,0,CCGT,7.0,275.28313,462.35945086307896
+Precautionary oil closures up to 5 days,0.4,With MED,lifecycle_musd,12,2,1,0,0,CCGT,7.0,278.85494,431.0665464504324
+Precautionary oil closures up to 5 days,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Precautionary oil closures up to 5 days,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Precautionary oil closures up to 5 days,0.5,With MSF,capital_musd,8,2,0,1,0,CCGT,7.5,498.13815,877.5898419909487
+Precautionary oil closures up to 5 days,0.5,With MSF,lifecycle_musd,8,2,0,1,0,CCGT,7.5,498.13815,877.5898419909487
+Precautionary oil closures up to 5 days,0.5,With MED and MSF,capital_musd,7,2,1,1,0,CCGT,7.5,511.95434,942.4460363908431
+Precautionary oil closures up to 5 days,0.5,With MED and MSF,lifecycle_musd,7,2,1,1,0,CCGT,7.5,511.95434,942.4460363908431
+Precautionary oil closures up to 5 days,0.5,With MED,capital_musd,8,2,3,0,0,CCGT,7.5,400.39332,670.510442938374
+Precautionary oil closures up to 5 days,0.5,With MED,lifecycle_musd,12,2,2,0,0,CCGT,8.0,426.61813,664.1196509451726
+Precautionary oil closures up to 5 days,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Precautionary oil closures up to 5 days,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"DAF + UF and thermal responses correlated, 0.5",0.4,With MSF,capital_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+"DAF + UF and thermal responses correlated, 0.5",0.4,With MSF,lifecycle_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+"DAF + UF and thermal responses correlated, 0.5",0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+"DAF + UF and thermal responses correlated, 0.5",0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+"DAF + UF and thermal responses correlated, 0.5",0.4,With MED,capital_musd,9,2,3,0,0,CCGT,4.5,194.14032,419.21637308838143
+"DAF + UF and thermal responses correlated, 0.5",0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+"DAF + UF and thermal responses correlated, 0.5",0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"DAF + UF and thermal responses correlated, 0.5",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"DAF + UF and thermal responses correlated, 0.5",0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+"DAF + UF and thermal responses correlated, 0.5",0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+"DAF + UF and thermal responses correlated, 0.5",0.5,With MED and MSF,capital_musd,9,2,2,1,0,CCGT,4.5,376.81153,832.7170887836318
+"DAF + UF and thermal responses correlated, 0.5",0.5,With MED and MSF,lifecycle_musd,9,2,2,1,0,CCGT,4.5,376.81153,832.7170887836318
+"DAF + UF and thermal responses correlated, 0.5",0.5,With MED,capital_musd,9,2,5,0,0,CCGT,4.5,279.0667,625.6376897310572
+"DAF + UF and thermal responses correlated, 0.5",0.5,With MED,lifecycle_musd,9,2,5,0,0,CCGT,4.5,279.0667,625.6376897310572
+"DAF + UF and thermal responses correlated, 0.5",0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"DAF + UF and thermal responses correlated, 0.5",0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"DAF + UF and thermal responses correlated, 0.8",0.4,With MSF,capital_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+"DAF + UF and thermal responses correlated, 0.8",0.4,With MSF,lifecycle_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+"DAF + UF and thermal responses correlated, 0.8",0.4,With MED and MSF,capital_musd,5,2,1,1,0,CCGT,4.5,292.66034,665.9794990504146
+"DAF + UF and thermal responses correlated, 0.8",0.4,With MED and MSF,lifecycle_musd,5,2,1,1,0,CCGT,4.5,292.66034,665.9794990504146
+"DAF + UF and thermal responses correlated, 0.8",0.4,With MED,capital_musd,9,2,3,0,0,CCGT,4.5,194.14032,419.21637308838143
+"DAF + UF and thermal responses correlated, 0.8",0.4,With MED,lifecycle_musd,13,2,1,0,0,CCGT,6.5,261.60194,412.8230210142387
+"DAF + UF and thermal responses correlated, 0.8",0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"DAF + UF and thermal responses correlated, 0.8",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"DAF + UF and thermal responses correlated, 0.8",0.5,With MSF,capital_musd,5,2,0,2,0,CCGT,4.5,475.33155,1079.4802147456649
+"DAF + UF and thermal responses correlated, 0.8",0.5,With MSF,lifecycle_musd,10,2,0,1,0,CCGT,7.0,479.83215,861.0785520683156
+"DAF + UF and thermal responses correlated, 0.8",0.5,With MED and MSF,capital_musd,9,2,2,1,0,CCGT,4.5,376.81153,832.7170887836318
+"DAF + UF and thermal responses correlated, 0.8",0.5,With MED and MSF,lifecycle_musd,9,2,2,1,0,CCGT,4.5,376.81153,832.7170887836318
+"DAF + UF and thermal responses correlated, 0.8",0.5,With MED,capital_musd,10,2,5,0,0,CCGT,4.5,283.4137,634.0285122278691
+"DAF + UF and thermal responses correlated, 0.8",0.5,With MED,lifecycle_musd,10,2,5,0,0,CCGT,4.5,283.4137,634.0285122278691
+"DAF + UF and thermal responses correlated, 0.8",0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"DAF + UF and thermal responses correlated, 0.8",0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+DAF + UF and thermal responses fully correlated,0.4,With MSF,capital_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+DAF + UF and thermal responses fully correlated,0.4,With MSF,lifecycle_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+DAF + UF and thermal responses fully correlated,0.4,With MED and MSF,capital_musd,5,2,1,1,0,CCGT,4.5,292.66034,665.9794990504146
+DAF + UF and thermal responses fully correlated,0.4,With MED and MSF,lifecycle_musd,5,2,1,1,0,CCGT,4.5,292.66034,665.9794990504146
+DAF + UF and thermal responses fully correlated,0.4,With MED,capital_musd,5,2,4,0,0,CCGT,4.5,194.91551,458.9000999978401
+DAF + UF and thermal responses fully correlated,0.4,With MED,lifecycle_musd,13,2,1,0,0,CCGT,6.5,261.60194,412.8230210142387
+DAF + UF and thermal responses fully correlated,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+DAF + UF and thermal responses fully correlated,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+DAF + UF and thermal responses fully correlated,0.5,With MSF,capital_musd,5,2,0,2,0,CCGT,4.5,475.33155,1079.4802147456649
+DAF + UF and thermal responses fully correlated,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,7.0,484.17915,869.4693745651276
+DAF + UF and thermal responses fully correlated,0.5,With MED and MSF,capital_musd,6,2,3,1,0,CCGT,4.5,381.93372,880.7916381899023
+DAF + UF and thermal responses fully correlated,0.5,With MED and MSF,lifecycle_musd,8,2,2,1,0,CCGT,5.0,399.46453,857.6192012030767
+DAF + UF and thermal responses fully correlated,0.5,With MED,capital_musd,10,2,5,0,0,CCGT,4.5,283.4137,634.0285122278691
+DAF + UF and thermal responses fully correlated,0.5,With MED,lifecycle_musd,10,2,5,0,0,CCGT,4.5,283.4137,634.0285122278691
+DAF + UF and thermal responses fully correlated,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+DAF + UF and thermal responses fully correlated,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Thermal units keep 30-100% of output in blooms,0.4,With MED and MSF,capital_musd,9,2,2,1,0,CCGT,4.5,328.21153,772.789805934369
+Thermal units keep 30-100% of output in blooms,0.4,With MED and MSF,lifecycle_musd,9,2,1,1,0,CCGT,5.0,331.64834,726.1771369706681
+Thermal units keep 30-100% of output in blooms,0.4,With MED,capital_musd,9,2,5,0,0,CCGT,4.5,230.4667,565.7104068817946
+Thermal units keep 30-100% of output in blooms,0.4,With MED,lifecycle_musd,13,2,1,0,0,CCGT,7.0,283.20194,439.45736894724433
+Thermal units keep 30-100% of output in blooms,0.4,With MSF,capital_musd,10,2,0,1,0,CCGT,5.5,339.43215,687.9552905037792
+Thermal units keep 30-100% of output in blooms,0.4,With MSF,lifecycle_musd,10,2,0,1,0,CCGT,5.5,339.43215,687.9552905037792
+Thermal units keep 30-100% of output in blooms,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Thermal units keep 30-100% of output in blooms,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Thermal units keep 30-100% of output in blooms,0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,8.0,538.17915,936.0552443976417
+Thermal units keep 30-100% of output in blooms,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,8.0,538.17915,936.0552443976417
+Thermal units keep 30-100% of output in blooms,0.5,With MED and MSF,capital_musd,8,2,4,1,0,CCGT,6.0,489.79091,1070.6991048290038
+Thermal units keep 30-100% of output in blooms,0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,CCGT,7.5,524.99534,967.6185038812791
+Thermal units keep 30-100% of output in blooms,0.5,With MED,capital_musd,6,2,10,0,0,CCGT,5.0,383.84165,999.993241640411
+Thermal units keep 30-100% of output in blooms,0.5,With MED,lifecycle_musd,13,2,1,0,0,CCGT,9.5,493.80194,699.142261294049
+Thermal units keep 30-100% of output in blooms,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Thermal units keep 30-100% of output in blooms,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.4,With MED and MSF,capital_musd,8,2,4,1,0,CCGT,4.5,360.19091,910.8930172309703
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.4,With MED and MSF,lifecycle_musd,9,2,1,1,0,CCGT,6.0,374.84834,779.4458328366792
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.4,With MED,capital_musd,10,2,5,0,0,CCGT,5.0,256.4137,600.7355773116121
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.4,With MED,lifecycle_musd,12,2,1,0,0,CCGT,7.5,300.45494,457.70089438343797
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.4,With MSF,capital_musd,11,2,0,1,0,CCGT,6.0,365.37915,722.9804609335969
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.4,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.0,365.37915,722.9804609335969
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.5,With MED and MSF,capital_musd,8,2,4,1,0,CCGT,7.0,543.79091,1137.284974661518
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,CCGT,8.5,578.99534,1034.204373713793
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,9.0,592.17915,1002.6411142301557
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,9.0,592.17915,1002.6411142301557
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.5,With MED,capital_musd,9,2,6,0,0,CCGT,7.5,459.22989,898.6423161253058
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.5,With MED,lifecycle_musd,13,2,1,0,0,CCGT,10.0,520.80194,732.435196210306
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Thermal units keep 30-100%, correlated with DAF + UF, 0.5",0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.4,With MED and MSF,capital_musd,6,2,6,1,0,CCGT,4.5,387.82329,1040.6054060307592
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.4,With MED and MSF,lifecycle_musd,10,2,1,1,0,CCGT,6.5,400.79534,814.471003266497
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.4,With MED,capital_musd,9,2,6,0,0,CCGT,5.5,291.82989,692.2261196445123
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.4,With MED,lifecycle_musd,13,2,1,0,0,CCGT,7.5,304.80194,466.09171688025
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.4,With MSF,capital_musd,11,2,0,1,0,CCGT,7.0,408.57915,776.249156799608
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.4,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,7.0,408.57915,776.249156799608
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.5,With MED and MSF,capital_musd,9,2,3,1,0,CCGT,8.5,610.97472,1172.3075850103942
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,CCGT,9.5,632.99534,1100.790243546307
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,9.5,619.17915,1035.9340491464127
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,9.5,619.17915,1035.9340491464127
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.5,With MED,capital_musd,9,2,6,0,0,CCGT,8.5,513.22989,965.2281859578197
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.5,With MED,lifecycle_musd,13,2,1,0,0,CCGT,10.0,520.80194,732.435196210306
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Thermal units keep 30-100%, fully correlated with DAF + UF",0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Short-bloom DAF + UF output at least 20%,0.4,With MSF,capital_musd,5,2,0,1,0,CCGT,4.5,274.49715,592.732482153708
+Short-bloom DAF + UF output at least 20%,0.4,With MSF,lifecycle_musd,5,2,0,1,0,CCGT,4.5,274.49715,592.732482153708
+Short-bloom DAF + UF output at least 20%,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Short-bloom DAF + UF output at least 20%,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Short-bloom DAF + UF output at least 20%,0.4,With MED,capital_musd,11,2,1,0,0,CCGT,4.5,166.50794,289.50398428859233
+Short-bloom DAF + UF output at least 20%,0.4,With MED,lifecycle_musd,11,2,1,0,0,CCGT,4.5,166.50794,289.50398428859233
+Short-bloom DAF + UF output at least 20%,0.4,No thermal,capital_musd,14,2,0,0,0,-,4.5,161.38575,241.42943488232171
+Short-bloom DAF + UF output at least 20%,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,4.5,161.38575,241.42943488232171
+Short-bloom DAF + UF output at least 20%,0.5,With MSF,capital_musd,10,2,0,1,0,CCGT,4.5,344.83215,694.6138774870305
+Short-bloom DAF + UF output at least 20%,0.5,With MSF,lifecycle_musd,10,2,0,1,0,CCGT,4.5,344.83215,694.6138774870305
+Short-bloom DAF + UF output at least 20%,0.5,With MED and MSF,capital_musd,8,2,1,1,0,CCGT,4.5,354.30134,751.0792493901131
+Short-bloom DAF + UF output at least 20%,0.5,With MED and MSF,lifecycle_musd,8,2,1,1,0,CCGT,4.5,354.30134,751.0792493901131
+Short-bloom DAF + UF output at least 20%,0.5,With MED,capital_musd,11,2,3,0,0,CCGT,4.5,251.43432,495.92530093126805
+Short-bloom DAF + UF output at least 20%,0.5,With MED,lifecycle_musd,11,2,3,0,0,CCGT,4.5,251.43432,495.92530093126805
+Short-bloom DAF + UF output at least 20%,0.5,No thermal,capital_musd,14,2,0,0,0,-,7.5,371.98575,501.1143272291264
+Short-bloom DAF + UF output at least 20%,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,7.5,371.98575,501.1143272291264
+Short-bloom DAF + UF output at least 30%,0.4,With MSF,capital_musd,5,2,0,1,0,CCGT,4.5,274.49715,592.732482153708
+Short-bloom DAF + UF output at least 30%,0.4,With MSF,lifecycle_musd,5,2,0,1,0,CCGT,4.5,274.49715,592.732482153708
+Short-bloom DAF + UF output at least 30%,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Short-bloom DAF + UF output at least 30%,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Short-bloom DAF + UF output at least 30%,0.4,With MED,capital_musd,8,2,1,0,0,CCGT,4.5,153.46694,264.3315167981564
+Short-bloom DAF + UF output at least 30%,0.4,With MED,lifecycle_musd,8,2,1,0,0,CCGT,4.5,153.46694,264.3315167981564
+Short-bloom DAF + UF output at least 30%,0.4,No thermal,capital_musd,10,2,0,0,0,-,4.5,143.99775,207.86614489507377
+Short-bloom DAF + UF output at least 30%,0.4,No thermal,lifecycle_musd,10,2,0,0,0,-,4.5,143.99775,207.86614489507377
+Short-bloom DAF + UF output at least 30%,0.5,With MSF,capital_musd,8,2,0,1,0,CCGT,4.5,336.13815,677.8322324934065
+Short-bloom DAF + UF output at least 30%,0.5,With MSF,lifecycle_musd,8,2,0,1,0,CCGT,4.5,336.13815,677.8322324934065
+Short-bloom DAF + UF output at least 30%,0.5,With MED and MSF,capital_musd,7,2,1,1,0,CCGT,4.5,349.95434,742.6884268933011
+Short-bloom DAF + UF output at least 30%,0.5,With MED and MSF,lifecycle_musd,7,2,1,1,0,CCGT,4.5,349.95434,742.6884268933011
+Short-bloom DAF + UF output at least 30%,0.5,With MED,capital_musd,12,2,1,0,0,CCGT,4.5,219.45494,357.8220896346669
+Short-bloom DAF + UF output at least 30%,0.5,With MED,lifecycle_musd,12,2,1,0,0,CCGT,4.5,219.45494,357.8220896346669
+Short-bloom DAF + UF output at least 30%,0.5,No thermal,capital_musd,14,2,0,0,0,-,4.5,209.98575,301.35671773158435
+Short-bloom DAF + UF output at least 30%,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,4.5,209.98575,301.35671773158435
+Short-bloom DAF + UF output at least 40%,0.4,With MSF,capital_musd,5,2,0,1,0,CCGT,4.5,274.49715,592.732482153708
+Short-bloom DAF + UF output at least 40%,0.4,With MSF,lifecycle_musd,5,2,0,1,0,CCGT,4.5,274.49715,592.732482153708
+Short-bloom DAF + UF output at least 40%,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Short-bloom DAF + UF output at least 40%,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Short-bloom DAF + UF output at least 40%,0.4,With MED,capital_musd,8,2,1,0,0,CCGT,4.5,153.46694,264.3315167981564
+Short-bloom DAF + UF output at least 40%,0.4,With MED,lifecycle_musd,8,2,1,0,0,CCGT,4.5,153.46694,264.3315167981564
+Short-bloom DAF + UF output at least 40%,0.4,No thermal,capital_musd,9,2,0,0,0,-,4.5,139.65075,199.4753223982618
+Short-bloom DAF + UF output at least 40%,0.4,No thermal,lifecycle_musd,9,2,0,0,0,-,4.5,139.65075,199.4753223982618
+Short-bloom DAF + UF output at least 40%,0.5,With MSF,capital_musd,8,2,0,1,0,CCGT,4.5,336.13815,677.8322324934065
+Short-bloom DAF + UF output at least 40%,0.5,With MSF,lifecycle_musd,8,2,0,1,0,CCGT,4.5,336.13815,677.8322324934065
+Short-bloom DAF + UF output at least 40%,0.5,With MED and MSF,capital_musd,7,2,1,1,0,CCGT,4.5,349.95434,742.6884268933011
+Short-bloom DAF + UF output at least 40%,0.5,With MED and MSF,lifecycle_musd,7,2,1,1,0,CCGT,4.5,349.95434,742.6884268933011
+Short-bloom DAF + UF output at least 40%,0.5,With MED,capital_musd,11,2,1,0,0,CCGT,4.5,215.10794,349.43126713785495
+Short-bloom DAF + UF output at least 40%,0.5,With MED,lifecycle_musd,11,2,1,0,0,CCGT,4.5,215.10794,349.43126713785495
+Short-bloom DAF + UF output at least 40%,0.5,No thermal,capital_musd,12,2,0,0,0,-,4.5,201.29175,284.5750727379604
+Short-bloom DAF + UF output at least 40%,0.5,No thermal,lifecycle_musd,12,2,0,0,0,-,4.5,201.29175,284.5750727379604
+Tanks at least 70% full at onset,0.4,With MSF,capital_musd,8,2,0,1,0,CCGT,3.5,244.33815,564.6362537781326
+Tanks at least 70% full at onset,0.4,With MSF,lifecycle_musd,8,2,0,1,0,CCGT,3.5,244.33815,564.6362537781326
+Tanks at least 70% full at onset,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,3.5,245.11334,604.3199806875913
+Tanks at least 70% full at onset,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,3.5,245.11334,604.3199806875913
+Tanks at least 70% full at onset,0.4,With MED,capital_musd,4,2,4,0,0,CCGT,3.5,147.36851,397.2405816350168
+Tanks at least 70% full at onset,0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,4.0,167.41813,344.5074757491052
+Tanks at least 70% full at onset,0.4,No thermal,capital_musd,14,2,0,0,0,-,6.5,247.78575,347.9668266143442
+Tanks at least 70% full at onset,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,6.5,247.78575,347.9668266143442
+Tanks at least 70% full at onset,0.5,With MSF,capital_musd,10,2,0,1,0,CCGT,5.5,398.83215,761.1997473195446
+Tanks at least 70% full at onset,0.5,With MSF,lifecycle_musd,10,2,0,1,0,CCGT,5.5,398.83215,761.1997473195446
+Tanks at least 70% full at onset,0.5,With MED and MSF,capital_musd,8,2,2,1,0,CCGT,3.5,318.46453,757.7403964543056
+Tanks at least 70% full at onset,0.5,With MED and MSF,lifecycle_musd,8,2,2,1,0,CCGT,3.5,318.46453,757.7403964543056
+Tanks at least 70% full at onset,0.5,With MED,capital_musd,9,2,5,0,0,CCGT,3.5,225.0667,559.0518198985432
+Tanks at least 70% full at onset,0.5,With MED,lifecycle_musd,10,2,3,0,0,CCGT,5.5,301.08732,554.12034826697
+Tanks at least 70% full at onset,0.5,No thermal,capital_musd,14,2,0,0,0,-,8.5,425.98575,567.7001970616406
+Tanks at least 70% full at onset,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,8.5,425.98575,567.7001970616406
+Tanks at least 90% full at onset,0.4,With MSF,capital_musd,9,2,0,1,0,CCGT,3.0,227.08515,546.3927283419392
+Tanks at least 90% full at onset,0.4,With MSF,lifecycle_musd,9,2,0,1,0,CCGT,3.0,227.08515,546.3927283419392
+Tanks at least 90% full at onset,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,3.0,223.51334,577.6856327545858
+Tanks at least 90% full at onset,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,3.0,223.51334,577.6856327545858
+Tanks at least 90% full at onset,0.4,With MED,capital_musd,4,2,4,0,0,CCGT,3.0,125.76851,370.60623370201125
+Tanks at least 90% full at onset,0.4,With MED,lifecycle_musd,13,2,1,0,0,CCGT,4.5,175.20194,306.2856292822163
+Tanks at least 90% full at onset,0.4,No thermal,capital_musd,12,2,0,0,0,-,6.0,217.49175,304.5508336877146
+Tanks at least 90% full at onset,0.4,No thermal,lifecycle_musd,12,2,0,0,0,-,6.0,217.49175,304.5508336877146
+Tanks at least 90% full at onset,0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,4.5,349.17915,703.0046999838426
+Tanks at least 90% full at onset,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,4.5,349.17915,703.0046999838426
+Tanks at least 90% full at onset,0.5,With MED and MSF,capital_musd,9,2,2,1,0,CCGT,3.0,295.81153,732.8382840348606
+Tanks at least 90% full at onset,0.5,With MED and MSF,lifecycle_musd,9,2,1,1,0,CCGT,4.0,331.64834,726.1771369706681
+Tanks at least 90% full at onset,0.5,With MED,capital_musd,9,2,5,0,0,CCGT,3.0,198.0667,525.7588849822862
+Tanks at least 90% full at onset,0.5,With MED,lifecycle_musd,12,2,1,0,0,CCGT,6.5,327.45494,490.99382929969494
+Tanks at least 90% full at onset,0.5,No thermal,capital_musd,13,2,0,0,0,-,7.5,367.63875,492.7235047323144
+Tanks at least 90% full at onset,0.5,No thermal,lifecycle_musd,13,2,0,0,0,-,7.5,367.63875,492.7235047323144
+Short blooms up to 16 days,0.4,With MSF,capital_musd,11,2,0,1,0,CCGT,4.5,300.57915,643.07741713458
+Short blooms up to 16 days,0.4,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,4.5,300.57915,643.07741713458
+Short blooms up to 16 days,0.4,With MED and MSF,capital_musd,6,2,1,1,0,CCGT,4.5,297.00734,674.3703215472266
+Short blooms up to 16 days,0.4,With MED and MSF,lifecycle_musd,6,2,1,1,0,CCGT,4.5,297.00734,674.3703215472266
+Short blooms up to 16 days,0.4,With MED,capital_musd,11,2,3,0,0,CCGT,4.5,202.83432,435.9980180820054
+Short blooms up to 16 days,0.4,With MED,lifecycle_musd,11,2,3,0,0,CCGT,4.5,202.83432,435.9980180820054
+Short blooms up to 16 days,0.4,No thermal,capital_musd,14,2,0,0,0,-,10.0,398.98575,534.4072621453835
+Short blooms up to 16 days,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,10.0,398.98575,534.4072621453835
+Short blooms up to 16 days,0.5,With MSF,capital_musd,6,2,0,2,0,CCGT,4.5,479.67855,1087.8710372424769
+Short blooms up to 16 days,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,8.5,565.17915,969.3481793138986
+Short blooms up to 16 days,0.5,With MED and MSF,capital_musd,6,2,3,1,0,CCGT,4.5,381.93372,880.7916381899023
+Short blooms up to 16 days,0.5,With MED and MSF,lifecycle_musd,6,2,3,1,0,CCGT,4.5,381.93372,880.7916381899023
+Short blooms up to 16 days,0.5,With MED,capital_musd,7,2,6,0,0,CCGT,4.5,288.53589,682.1030616341397
+Short blooms up to 16 days,0.5,With MED,lifecycle_musd,10,2,5,0,0,CCGT,5.0,310.4137,667.3214471441262
+Short blooms up to 20 days,0.4,With MSF,capital_musd,11,2,0,1,0,CCGT,5.5,343.77915,696.3461130005911
+Short blooms up to 20 days,0.4,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,5.5,343.77915,696.3461130005911
+Short blooms up to 20 days,0.4,With MED and MSF,capital_musd,3,2,2,1,0,CCGT,4.5,302.12953,722.4448709534971
+Short blooms up to 20 days,0.4,With MED and MSF,lifecycle_musd,8,2,1,1,0,CCGT,4.5,305.70134,691.1519665408505
+Short blooms up to 20 days,0.4,With MED,capital_musd,8,2,4,0,0,CCGT,4.5,207.95651,484.072567488276
+Short blooms up to 20 days,0.4,With MED,lifecycle_musd,8,2,4,0,0,CCGT,4.5,207.95651,484.072567488276
+Short blooms up to 20 days,0.5,With MSF,capital_musd,8,2,0,2,0,CCGT,4.5,488.37255,1104.6526822361006
+Short blooms up to 20 days,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,10.0,646.17915,1069.2269840626698
+Short blooms up to 20 days,0.5,With MED and MSF,capital_musd,4,2,4,1,0,CCGT,4.5,391.40291,937.257010092985
+Short blooms up to 20 days,0.5,With MED and MSF,lifecycle_musd,9,2,3,1,0,CCGT,4.5,394.97472,905.9641056803381
+Short blooms up to 20 days,0.5,With MED,capital_musd,9,2,6,0,0,CCGT,4.5,297.22989,698.8847066277638
+Short blooms up to 20 days,0.5,With MED,lifecycle_musd,9,2,6,0,0,CCGT,4.5,297.22989,698.8847066277638
+"Thermal units stop for a whole severe bloom, probability 0.1",0.4,With MSF,capital_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+"Thermal units stop for a whole severe bloom, probability 0.1",0.4,With MSF,lifecycle_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+"Thermal units stop for a whole severe bloom, probability 0.1",0.4,With MED,capital_musd,8,2,3,0,0,CCGT,4.5,189.79332,410.8255505915694
+"Thermal units stop for a whole severe bloom, probability 0.1",0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+"Thermal units stop for a whole severe bloom, probability 0.1",0.4,With MED and MSF,capital_musd,8,2,1,1,0,CCGT,4.5,305.70134,691.1519665408505
+"Thermal units stop for a whole severe bloom, probability 0.1",0.4,With MED and MSF,lifecycle_musd,8,2,1,1,0,CCGT,4.5,305.70134,691.1519665408505
+"Thermal units stop for a whole severe bloom, probability 0.1",0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Thermal units stop for a whole severe bloom, probability 0.1",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Thermal units stop for a whole severe bloom, probability 0.1",0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+"Thermal units stop for a whole severe bloom, probability 0.1",0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+"Thermal units stop for a whole severe bloom, probability 0.1",0.5,With MED and MSF,capital_musd,10,2,1,1,0,CCGT,5.5,416.99534,834.4467642162512
+"Thermal units stop for a whole severe bloom, probability 0.1",0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,CCGT,5.5,416.99534,834.4467642162512
+"Thermal units stop for a whole severe bloom, probability 0.1",0.5,With MED,capital_musd,10,2,4,0,0,CCGT,5.5,319.25051,627.3673651636766
+"Thermal units stop for a whole severe bloom, probability 0.1",0.5,With MED,lifecycle_musd,10,2,4,0,0,CCGT,5.5,319.25051,627.3673651636766
+"Thermal units stop for a whole severe bloom, probability 0.1",0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Thermal units stop for a whole severe bloom, probability 0.1",0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Thermal units stop for a whole severe bloom, probability 0.2",0.4,With MSF,capital_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+"Thermal units stop for a whole severe bloom, probability 0.2",0.4,With MSF,lifecycle_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+"Thermal units stop for a whole severe bloom, probability 0.2",0.4,With MED and MSF,capital_musd,9,2,1,1,0,CCGT,4.5,310.04834,699.5427890376625
+"Thermal units stop for a whole severe bloom, probability 0.2",0.4,With MED and MSF,lifecycle_musd,9,2,1,1,0,CCGT,4.5,310.04834,699.5427890376625
+"Thermal units stop for a whole severe bloom, probability 0.2",0.4,With MED,capital_musd,9,2,3,0,0,CCGT,4.5,194.14032,419.21637308838143
+"Thermal units stop for a whole severe bloom, probability 0.2",0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+"Thermal units stop for a whole severe bloom, probability 0.2",0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Thermal units stop for a whole severe bloom, probability 0.2",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Thermal units stop for a whole severe bloom, probability 0.2",0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+"Thermal units stop for a whole severe bloom, probability 0.2",0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+"Thermal units stop for a whole severe bloom, probability 0.2",0.5,With MED,capital_musd,11,2,3,0,0,CCGT,6.5,359.43432,629.0970405962961
+"Thermal units stop for a whole severe bloom, probability 0.2",0.5,With MED,lifecycle_musd,11,2,3,0,0,CCGT,6.5,359.43432,629.0970405962961
+"Thermal units stop for a whole severe bloom, probability 0.2",0.5,With MED and MSF,capital_musd,10,2,1,1,0,CCGT,9.5,632.99534,1100.790243546307
+"Thermal units stop for a whole severe bloom, probability 0.2",0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,CCGT,9.5,632.99534,1100.790243546307
+"Thermal units stop for a whole severe bloom, probability 0.2",0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Thermal units stop for a whole severe bloom, probability 0.2",0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Thermal units stop for a whole severe bloom, probability 0.3",0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Thermal units stop for a whole severe bloom, probability 0.3",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+"Thermal units stop for a whole severe bloom, probability 0.3",0.4,With MSF,capital_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+"Thermal units stop for a whole severe bloom, probability 0.3",0.4,With MSF,lifecycle_musd,9,2,0,1,0,CCGT,4.5,291.88515,626.2957721409559
+"Thermal units stop for a whole severe bloom, probability 0.3",0.4,With MED,capital_musd,9,2,3,0,0,CCGT,4.5,194.14032,419.21637308838143
+"Thermal units stop for a whole severe bloom, probability 0.3",0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+"Thermal units stop for a whole severe bloom, probability 0.3",0.4,With MED and MSF,capital_musd,9,2,1,1,0,CCGT,4.5,310.04834,699.5427890376625
+"Thermal units stop for a whole severe bloom, probability 0.3",0.4,With MED and MSF,lifecycle_musd,9,2,1,1,0,CCGT,4.5,310.04834,699.5427890376625
+"Thermal units stop for a whole severe bloom, probability 0.3",0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+"Thermal units stop for a whole severe bloom, probability 0.3",0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+"Thermal units stop for a whole severe bloom, probability 0.3",0.5,With MED and MSF,capital_musd,10,2,1,1,0,CCGT,12.0,767.99534,1267.2549181275922
+"Thermal units stop for a whole severe bloom, probability 0.3",0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,CCGT,12.0,767.99534,1267.2549181275922
+"Thermal units stop for a whole severe bloom, probability 0.3",0.5,With MED,capital_musd,11,2,3,0,0,CCGT,6.5,359.43432,629.0970405962961
+"Thermal units stop for a whole severe bloom, probability 0.3",0.5,With MED,lifecycle_musd,11,2,3,0,0,CCGT,6.5,359.43432,629.0970405962961
+"Thermal units stop for a whole severe bloom, probability 0.3",0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Thermal units stop for a whole severe bloom, probability 0.3",0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+"Joint severity, one-factor copula 0.3",0.4,With MSF,capital_musd,11,2,0,1,0,CCGT,4.5,300.57915,643.07741713458
+"Joint severity, one-factor copula 0.3",0.4,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,4.5,300.57915,643.07741713458
+"Joint severity, one-factor copula 0.3",0.4,With MED and MSF,capital_musd,6,2,1,1,0,CCGT,4.5,297.00734,674.3703215472266
+"Joint severity, one-factor copula 0.3",0.4,With MED and MSF,lifecycle_musd,6,2,1,1,0,CCGT,4.5,297.00734,674.3703215472266
+"Joint severity, one-factor copula 0.3",0.4,With MED,capital_musd,6,2,4,0,0,CCGT,4.5,199.26251,467.290922494652
+"Joint severity, one-factor copula 0.3",0.4,With MED,lifecycle_musd,11,2,3,0,0,CCGT,4.5,202.83432,435.9980180820054
+"Joint severity, one-factor copula 0.3",0.4,No thermal,capital_musd,14,2,0,0,0,-,9.5,377.38575,507.77291421237777
+"Joint severity, one-factor copula 0.3",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,9.5,377.38575,507.77291421237777
+"Joint severity, one-factor copula 0.3",0.5,With MSF,capital_musd,6,2,0,2,0,CCGT,4.5,479.67855,1087.8710372424769
+"Joint severity, one-factor copula 0.3",0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,8.0,538.17915,936.0552443976417
+"Joint severity, one-factor copula 0.3",0.5,With MED and MSF,capital_musd,7,2,3,1,0,CCGT,4.5,386.28072,889.1824606867142
+"Joint severity, one-factor copula 0.3",0.5,With MED and MSF,lifecycle_musd,7,2,3,1,0,CCGT,4.5,386.28072,889.1824606867142
+"Joint severity, one-factor copula 0.3",0.5,With MED,capital_musd,7,2,6,0,0,CCGT,4.5,288.53589,682.1030616341397
+"Joint severity, one-factor copula 0.3",0.5,With MED,lifecycle_musd,10,2,5,0,0,CCGT,5.0,310.4137,667.3214471441262
+"Joint severity, one-factor copula 0.6",0.4,With MSF,capital_musd,11,2,0,1,0,CCGT,5.0,322.17915,669.7117650675855
+"Joint severity, one-factor copula 0.6",0.4,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,5.0,322.17915,669.7117650675855
+"Joint severity, one-factor copula 0.6",0.4,With MED and MSF,capital_musd,8,2,1,1,0,CCGT,4.5,305.70134,691.1519665408505
+"Joint severity, one-factor copula 0.6",0.4,With MED and MSF,lifecycle_musd,8,2,1,1,0,CCGT,4.5,305.70134,691.1519665408505
+"Joint severity, one-factor copula 0.6",0.4,With MED,capital_musd,8,2,4,0,0,CCGT,4.5,207.95651,484.072567488276
+"Joint severity, one-factor copula 0.6",0.4,With MED,lifecycle_musd,8,2,4,0,0,CCGT,4.5,207.95651,484.072567488276
+"Joint severity, one-factor copula 0.6",0.4,No thermal,capital_musd,14,2,0,0,0,-,10.5,420.58575,561.041610078389
+"Joint severity, one-factor copula 0.6",0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,420.58575,561.041610078389
+"Joint severity, one-factor copula 0.6",0.5,With MSF,capital_musd,7,2,0,2,0,CCGT,5.0,511.02555,1129.5547946555457
+"Joint severity, one-factor copula 0.6",0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,9.0,592.17915,1002.6411142301557
+"Joint severity, one-factor copula 0.6",0.5,With MED and MSF,capital_musd,7,2,3,1,0,CCGT,5.0,413.28072,922.4753956029712
+"Joint severity, one-factor copula 0.6",0.5,With MED and MSF,lifecycle_musd,7,2,3,1,0,CCGT,5.0,413.28072,922.4753956029712
+"Joint severity, one-factor copula 0.6",0.5,With MED,capital_musd,8,2,6,0,0,CCGT,5.0,319.88289,723.7868190472088
+"Joint severity, one-factor copula 0.6",0.5,With MED,lifecycle_musd,8,2,6,0,0,CCGT,5.0,319.88289,723.7868190472088
+UF area 25% above design,0.4,With MSF,capital_musd,6,2,0,1,0,CCGT,4.5,282.1044,605.1434265416581
+UF area 25% above design,0.4,With MSF,lifecycle_musd,6,2,0,1,0,CCGT,4.5,282.1044,605.1434265416581
+UF area 25% above design,0.4,With MED and MSF,capital_musd,3,2,1,1,0,CCGT,4.5,285.596465,651.2079150023596
+UF area 25% above design,0.4,With MED and MSF,lifecycle_musd,3,2,1,1,0,CCGT,4.5,285.596465,651.2079150023596
+UF area 25% above design,0.4,With MED,capital_musd,7,2,3,0,0,CCGT,4.5,189.249945,407.1248703010852
+UF area 25% above design,0.4,With MED,lifecycle_musd,13,2,1,0,0,CCGT,5.5,225.465815,368.26458924569323
+UF area 25% above design,0.4,No thermal,capital_musd,14,2,0,0,0,-,6.5,255.393,357.3471110269996
+UF area 25% above design,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,6.5,255.393,357.3471110269996
+UF area 25% above design,0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,5.5,409.156275,776.960793283443
+UF area 25% above design,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,5.5,409.156275,776.960793283443
+UF area 25% above design,0.5,With MED and MSF,capital_musd,6,2,2,1,0,CCGT,4.5,367.03078,811.5647431843338
+UF area 25% above design,0.5,With MED and MSF,lifecycle_musd,10,2,1,1,0,CCGT,4.5,368.42909,774.5610975356338
+UF area 25% above design,0.5,With MED,capital_musd,7,2,5,0,0,CCGT,4.5,274.176325,613.5461869437609
+UF area 25% above design,0.5,With MED,lifecycle_musd,9,2,4,0,0,CCGT,5.0,292.793885,591.7137905873146
+UF area 25% above design,0.5,No thermal,capital_musd,13,2,0,0,0,-,9.5,482.702625,634.6055084948082
+UF area 25% above design,0.5,No thermal,lifecycle_musd,13,2,0,0,0,-,9.5,482.702625,634.6055084948082
+UF area 50% above design,0.4,With MSF,capital_musd,5,2,0,1,0,CCGT,4.5,279.9309,599.4326853056047
+UF area 50% above design,0.4,With MSF,lifecycle_musd,5,2,0,1,0,CCGT,4.5,279.9309,599.4326853056047
+UF area 50% above design,0.4,With MED and MSF,capital_musd,3,2,1,1,0,CCGT,4.5,287.22659,653.2179759479287
+UF area 50% above design,0.4,With MED and MSF,lifecycle_musd,3,2,1,1,0,CCGT,4.5,287.22659,653.2179759479287
+UF area 50% above design,0.4,With MED,capital_musd,9,2,2,0,0,CCGT,4.5,185.75788,358.029721865089
+UF area 50% above design,0.4,With MED,lifecycle_musd,13,2,1,0,0,CCGT,4.5,189.32969,323.7061574771478
+UF area 50% above design,0.4,No thermal,capital_musd,14,2,0,0,0,-,5.5,219.80025,313.4586995736438
+UF area 50% above design,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,5.5,219.80025,313.4586995736438
+UF area 50% above design,0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,5.0,388.1334,751.0380818342724
+UF area 50% above design,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,5.0,388.1334,751.0380818342724
+UF area 50% above design,0.5,With MED and MSF,capital_musd,8,2,1,1,0,CCGT,4.5,362.99534,761.7995744331479
+UF area 50% above design,0.5,With MED and MSF,lifecycle_musd,8,2,1,1,0,CCGT,4.5,362.99534,761.7995744331479
+UF area 50% above design,0.5,With MED,capital_musd,9,2,4,0,0,CCGT,4.5,270.68426,564.4510385077647
+UF area 50% above design,0.5,With MED,lifecycle_musd,11,2,3,0,0,CCGT,5.0,290.38857,543.9586827816979
+UF area 50% above design,0.5,No thermal,capital_musd,14,2,0,0,0,-,8.0,414.20025,553.1678309706944
+UF area 50% above design,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,414.20025,553.1678309706944
+UF area doubled,0.4,With MSF,capital_musd,4,2,0,1,0,CCGT,4.5,278.84415,595.0619846999308
+UF area doubled,0.4,With MSF,lifecycle_musd,4,2,0,1,0,CCGT,4.5,278.84415,595.0619846999308
+UF area doubled,0.4,With MED and MSF,capital_musd,3,2,1,1,0,CCGT,4.5,290.48684,657.2380978390668
+UF area doubled,0.4,With MED and MSF,lifecycle_musd,3,2,1,1,0,CCGT,4.5,290.48684,657.2380978390668
+UF area doubled,0.4,With MED,capital_musd,4,2,3,0,0,CCGT,4.5,181.09932,387.98258564735625
+UF area doubled,0.4,With MED,lifecycle_musd,10,2,1,0,0,CCGT,4.5,183.89594,307.9139743993672
+UF area doubled,0.4,No thermal,capital_musd,12,2,0,0,0,-,4.5,178.77375,256.80876501780205
+UF area doubled,0.4,No thermal,lifecycle_musd,12,2,0,0,0,-,4.5,178.77375,256.80876501780205
+UF area doubled,0.5,With MSF,capital_musd,9,2,0,1,0,CCGT,4.5,360.04665,710.3437863370468
+UF area doubled,0.5,With MSF,lifecycle_musd,9,2,0,1,0,CCGT,4.5,360.04665,710.3437863370468
+UF area doubled,0.5,With MED and MSF,capital_musd,6,2,1,1,0,CCGT,4.5,358.64834,750.3780919610413
+UF area doubled,0.5,With MED and MSF,lifecycle_musd,6,2,1,1,0,CCGT,4.5,358.64834,750.3780919610413
+UF area doubled,0.5,With MED,capital_musd,9,2,3,0,0,CCGT,4.5,262.30182,503.2643872844722
+UF area doubled,0.5,With MED,lifecycle_musd,12,2,2,0,0,CCGT,4.5,263.70013,463.23008166047777
+UF area doubled,0.5,No thermal,capital_musd,14,2,0,0,0,-,6.0,321.41475,438.756660130977
+UF area doubled,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,6.0,321.41475,438.756660130977
+Normal demand 85% of capacity,0.4,With MSF,capital_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+Normal demand 85% of capacity,0.4,With MSF,lifecycle_musd,8,2,0,1,0,CCGT,4.5,287.53815,617.904949644144
+Normal demand 85% of capacity,0.4,With MED and MSF,capital_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Normal demand 85% of capacity,0.4,With MED and MSF,lifecycle_musd,4,2,1,1,0,CCGT,4.5,288.31334,657.5886765536026
+Normal demand 85% of capacity,0.4,With MED,capital_musd,8,2,3,0,0,CCGT,4.5,189.79332,410.8255505915694
+Normal demand 85% of capacity,0.4,With MED,lifecycle_musd,12,2,2,0,0,CCGT,5.0,210.61813,397.7761716151165
+Normal demand 85% of capacity,0.4,No thermal,capital_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Normal demand 85% of capacity,0.4,No thermal,lifecycle_musd,14,2,0,0,0,-,8.0,312.58575,427.86987041336096
+Normal demand 85% of capacity,0.5,With MSF,capital_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+Normal demand 85% of capacity,0.5,With MSF,lifecycle_musd,11,2,0,1,0,CCGT,6.5,457.17915,836.1764396488705
+Normal demand 85% of capacity,0.5,With MED and MSF,capital_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+Normal demand 85% of capacity,0.5,With MED and MSF,lifecycle_musd,8,2,2,1,0,CCGT,4.5,372.46453,824.3262662868196
+Normal demand 85% of capacity,0.5,With MED,capital_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+Normal demand 85% of capacity,0.5,With MED,lifecycle_musd,8,2,5,0,0,CCGT,4.5,274.7197,617.2468672342452
+Normal demand 85% of capacity,0.5,No thermal,capital_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684
+Normal demand 85% of capacity,0.5,No thermal,lifecycle_musd,14,2,0,0,0,-,10.5,533.98575,700.8719367266684

@@ -1,0 +1,17 @@
+product,threshold,months,min_pixels,seasons_scored,rank_2008_09,share_2008_09,highest_other_season,share_highest_other,median_other_seasons
+occci,0.3,all months,1,28,2,0.2607,2018-19,0.2643,0.0864
+occci,0.3,all months,4,28,1,0.2759,2018-19,0.2179,0.0718
+occci,0.3,October to March,1,28,1,0.2792,2018-19,0.201,0.0905
+occci,0.3,October to March,4,24,1,0.3083,2004-05,0.2058,0.0765
+occci,0.5,all months,1,28,1,0.1763,2018-19,0.081,0.0224
+occci,0.5,all months,4,28,1,0.1804,2018-19,0.0596,0.0159
+occci,0.5,October to March,1,28,1,0.1972,2013-14,0.0371,0.0182
+occci,0.5,October to March,4,24,1,0.2071,2013-14,0.045,0.0193
+modis,0.3,all months,1,21,4,0.2934,2018-19,0.3628,0.2111
+modis,0.3,all months,4,20,4,0.2923,2018-19,0.3583,0.1986
+modis,0.3,October to March,1,20,4,0.3215,2004-05,0.3838,0.2122
+modis,0.3,October to March,4,20,5,0.2934,2004-05,0.386,0.2182
+modis,0.5,all months,1,21,4,0.1914,2018-19,0.2525,0.1187
+modis,0.5,all months,4,20,4,0.1921,2018-19,0.2466,0.1094
+modis,0.5,October to March,1,20,4,0.2121,2016-17,0.2644,0.1252
+modis,0.5,October to March,4,20,4,0.2036,2016-17,0.246,0.1249

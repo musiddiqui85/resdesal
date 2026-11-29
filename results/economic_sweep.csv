@@ -1,0 +1,1833 @@
+input,value,dc_share,basis,margin_musd,cheapest_family
+SWRO capital,1120.0,0.4,capital,-87.62562,With MED
+SWRO capital,1120.0,0.4,lifecycle,-3.6189843228039535,With MED
+SWRO capital,1120.0,0.5,capital,-204.60270000000003,With MED
+SWRO capital,1120.0,0.5,lifecycle,-32.06282441721169,With MED
+SWRO capital,1151.5,0.4,capital,-90.99265500000001,With MED
+SWRO capital,1151.5,0.4,lifecycle,-6.1537974108781555,With MED
+SWRO capital,1151.5,0.5,capital,-209.83642499999996,With MED
+SWRO capital,1151.5,0.5,lifecycle,-35.86504404932282,With MED
+SWRO capital,1183.0,0.4,capital,-94.35969,With MED
+SWRO capital,1183.0,0.4,lifecycle,-8.688610498952244,With MED
+SWRO capital,1183.0,0.5,capital,-215.07014999999996,With MED
+SWRO capital,1183.0,0.5,lifecycle,-39.66726368143395,With MED
+SWRO capital,1214.5,0.4,capital,-97.72672500000002,With MED
+SWRO capital,1214.5,0.4,lifecycle,-11.223423587026332,With MED
+SWRO capital,1214.5,0.5,capital,-220.303875,With MED
+SWRO capital,1214.5,0.5,lifecycle,-43.46948331354531,With MED
+SWRO capital,1246.0,0.4,capital,-101.09375999999997,With MED
+SWRO capital,1246.0,0.4,lifecycle,-13.758236675100363,With MED
+SWRO capital,1246.0,0.5,capital,-225.5376,With MED
+SWRO capital,1246.0,0.5,lifecycle,-47.2717029456561,With MED
+SWRO capital,1277.5,0.4,capital,-104.46079499999999,With MED
+SWRO capital,1277.5,0.4,lifecycle,-16.29304976317451,With MED
+SWRO capital,1277.5,0.5,capital,-230.77132500000005,With MED
+SWRO capital,1277.5,0.5,lifecycle,-51.073922577767235,With MED
+SWRO capital,1309.0,0.4,capital,-107.82783,With MED
+SWRO capital,1309.0,0.4,lifecycle,-18.82786285124854,With MED
+SWRO capital,1309.0,0.5,capital,-236.00505000000004,With MED
+SWRO capital,1309.0,0.5,lifecycle,-54.942589526236134,With MED
+SWRO capital,1340.5,0.4,capital,-111.19486499999996,With MED
+SWRO capital,1340.5,0.4,lifecycle,-21.362675939322685,With MED
+SWRO capital,1340.5,0.5,capital,-241.23877499999998,With MED
+SWRO capital,1340.5,0.5,lifecycle,-61.396147518628254,With MED
+SWRO capital,1372.0,0.4,capital,-114.56190000000001,With MED
+SWRO capital,1372.0,0.4,lifecycle,-23.897489027396773,With MED
+SWRO capital,1372.0,0.5,capital,-246.47249999999997,With MED
+SWRO capital,1372.0,0.5,lifecycle,-67.84970551102026,With MED
+SWRO capital,1403.5,0.4,capital,-117.92893500000002,With MED
+SWRO capital,1403.5,0.4,lifecycle,-26.43230211547086,With MED
+SWRO capital,1403.5,0.5,capital,-251.70622500000002,With MED
+SWRO capital,1403.5,0.5,lifecycle,-74.30326350341238,With MED
+SWRO capital,1435.0,0.4,capital,-121.29596999999998,With MED
+SWRO capital,1435.0,0.4,lifecycle,-28.967115203544893,With MED
+SWRO capital,1435.0,0.5,capital,-256.93995,With MED
+SWRO capital,1435.0,0.5,lifecycle,-80.7568214958045,With MED
+SWRO capital,1449.0,0.4,capital,-122.79243000000002,With MED
+SWRO capital,1449.0,0.4,lifecycle,-30.093698798244475,With MED
+SWRO capital,1449.0,0.5,capital,-259.26605000000006,With MED
+SWRO capital,1449.0,0.5,lifecycle,-83.62506949242322,With MED
+SWRO capital,1466.5,0.4,capital,-124.663005,With MED
+SWRO capital,1466.5,0.4,lifecycle,-31.50192829161898,With MED
+SWRO capital,1466.5,0.5,capital,-262.17367500000006,With MED
+SWRO capital,1466.5,0.5,lifecycle,-87.21037948819662,With MED
+SWRO capital,1498.0,0.4,capital,-129.29472,With MED
+SWRO capital,1498.0,0.4,lifecycle,-34.03674137969307,With MED
+SWRO capital,1498.0,0.5,capital,-267.40739999999994,With MED
+SWRO capital,1498.0,0.5,lifecycle,-93.66393748058874,With MED
+SWRO capital,1529.5,0.4,capital,-133.9731,With MED
+SWRO capital,1529.5,0.4,lifecycle,-36.57155446776727,With MED
+SWRO capital,1529.5,0.5,capital,-272.641125,With MED
+SWRO capital,1529.5,0.5,lifecycle,-100.11749547298098,With MED
+SWRO capital,1561.0,0.4,capital,-138.65148000000002,With MED
+SWRO capital,1561.0,0.4,lifecycle,-39.1063675558413,With MED
+SWRO capital,1561.0,0.5,capital,-277.87485,With MED
+SWRO capital,1561.0,0.5,lifecycle,-106.57105346537298,With MED
+SWRO capital,1592.5,0.4,capital,-143.32985999999997,With MED
+SWRO capital,1592.5,0.4,lifecycle,-41.641180643915334,With MED
+SWRO capital,1592.5,0.5,capital,-283.52979,With MED
+SWRO capital,1592.5,0.5,lifecycle,-113.0246114577651,With MED
+SWRO capital,1624.0,0.4,capital,-148.00824,With MED
+SWRO capital,1624.0,0.4,lifecycle,-44.17599373198942,With MED
+SWRO capital,1624.0,0.5,capital,-289.98036,With MED
+SWRO capital,1624.0,0.5,lifecycle,-119.47816945015734,With MED
+SWRO capital,1655.5,0.4,capital,-152.68662,With MED
+SWRO capital,1655.5,0.4,lifecycle,-46.71080682006357,With MED
+SWRO capital,1655.5,0.5,capital,-296.43093000000005,With MED
+SWRO capital,1655.5,0.5,lifecycle,-125.93172744254935,With MED
+SWRO capital,1687.0,0.4,capital,-157.36499999999998,With MED
+SWRO capital,1687.0,0.4,lifecycle,-49.2456199081376,With MED
+SWRO capital,1687.0,0.5,capital,-302.88149999999996,With MED
+SWRO capital,1687.0,0.5,lifecycle,-132.38528543494158,With MED
+SWRO capital,1718.5,0.4,capital,-162.04338,With MED
+SWRO capital,1718.5,0.4,lifecycle,-52.56523643871935,With MED
+SWRO capital,1718.5,0.5,capital,-309.33207,With MED
+SWRO capital,1718.5,0.5,lifecycle,-138.8388434273336,With MED
+SWRO capital,1750.0,0.4,capital,-166.72176000000002,With MED
+SWRO capital,1750.0,0.4,lifecycle,-56.71703188745124,With MED
+SWRO capital,1750.0,0.5,capital,-315.78264,With MED
+SWRO capital,1750.0,0.5,lifecycle,-145.2924014197256,With MED
+MED capital,1768.0,0.4,capital,-156.86212,With MED
+MED capital,1768.0,0.4,lifecycle,-51.576815872407224,With MED
+MED capital,1768.0,0.5,capital,-306.41118000000006,With MED
+MED capital,1768.0,0.5,lifecycle,-137.33286217783007,With MED
+MED capital,1849.0,0.4,capital,-147.26200000000003,With MED
+MED capital,1849.0,0.4,lifecycle,-45.65799790299502,With MED
+MED capital,1849.0,0.5,capital,-292.0110000000001,With MED
+MED capital,1849.0,0.5,lifecycle,-122.53581725429945,With MED
+MED capital,1930.0,0.4,capital,-137.66188000000002,With MED
+MED capital,1930.0,0.4,lifecycle,-39.73917993358282,With MED
+MED capital,1930.0,0.5,capital,-278.82185000000004,With MED
+MED capital,1930.0,0.5,lifecycle,-107.73877233076917,With MED
+MED capital,2011.0,0.4,capital,-128.06176000000002,With MED
+MED capital,2011.0,0.4,lifecycle,-33.82036196417067,With MED
+MED capital,2011.0,0.5,capital,-266.8217000000001,With MED
+MED capital,2011.0,0.5,lifecycle,-92.94172740723866,With MED
+MED capital,2062.0,0.4,capital,-122.79243000000002,With MED
+MED capital,2062.0,0.4,lifecycle,-30.093698798244475,With MED
+MED capital,2062.0,0.5,capital,-259.26605000000006,With MED
+MED capital,2062.0,0.5,lifecycle,-83.62506949242322,With MED
+MED capital,2092.0,0.4,capital,-120.12573000000003,With MED
+MED capital,2092.0,0.4,lifecycle,-27.90154399475847,With MED
+MED capital,2092.0,0.5,capital,-254.82155000000006,With MED
+MED capital,2092.0,0.5,lifecycle,-78.14468248370815,With MED
+MED capital,2173.0,0.4,capital,-112.92564000000002,With MED
+MED capital,2173.0,0.4,lifecycle,-21.982726025346324,With MED
+MED capital,2173.0,0.5,capital,-242.82140000000004,With MED
+MED capital,2173.0,0.5,lifecycle,-63.34763756017787,With MED
+MED capital,2254.0,0.4,capital,-105.72555000000003,With MED
+MED capital,2254.0,0.4,lifecycle,-16.063908055934178,With MED
+MED capital,2254.0,0.5,capital,-230.82125000000008,With MED
+MED capital,2254.0,0.5,lifecycle,-50.73021001690677,With MED
+MED capital,2335.0,0.4,capital,-98.52546000000001,With MED
+MED capital,2335.0,0.4,lifecycle,-10.145090086521975,With MED
+MED capital,2335.0,0.5,capital,-218.82110000000006,With MED
+MED capital,2335.0,0.5,lifecycle,-41.85198306278858,With MED
+MED capital,2416.0,0.4,capital,-91.32537000000002,With MED
+MED capital,2416.0,0.4,lifecycle,-4.226272117109772,With MED
+MED capital,2416.0,0.5,capital,-206.82095000000004,With MED
+MED capital,2416.0,0.5,lifecycle,-32.97375610867027,With MED
+MED capital,2497.0,0.4,capital,-84.12528000000003,With MED
+MED capital,2497.0,0.4,lifecycle,0.8462729261511299,No thermal
+MED capital,2497.0,0.5,capital,-194.82080000000008,With MED
+MED capital,2497.0,0.5,lifecycle,-24.095529154552082,With MED
+MED capital,2578.0,0.4,capital,-76.92519000000001,With MED
+MED capital,2578.0,0.4,lifecycle,3.805681910857288,No thermal
+MED capital,2578.0,0.5,capital,-182.82065000000006,With MED
+MED capital,2578.0,0.5,lifecycle,-16.170079038896915,With MED
+MED capital,2659.0,0.4,capital,-69.72510000000003,With MED
+MED capital,2659.0,0.4,lifecycle,6.765090895563333,No thermal
+MED capital,2659.0,0.5,capital,-170.82050000000004,With MED
+MED capital,2659.0,0.5,lifecycle,-13.210670054190814,With MED
+MED capital,2740.0,0.4,capital,-62.52501000000001,With MED
+MED capital,2740.0,0.4,lifecycle,9.72449988026949,No thermal
+MED capital,2740.0,0.5,capital,-158.82035000000008,With MED
+MED capital,2740.0,0.5,lifecycle,-10.251261069484826,With MED
+MED capital,2821.0,0.4,capital,-56.98928000000001,With MED
+MED capital,2821.0,0.4,lifecycle,12.683908864975535,No thermal
+MED capital,2821.0,0.5,capital,-146.82020000000006,With MED
+MED capital,2821.0,0.5,lifecycle,-7.291852084778611,With MED
+MED capital,2902.0,0.4,capital,-52.189220000000034,With MED
+MED capital,2902.0,0.4,lifecycle,15.643317849681637,No thermal
+MED capital,2902.0,0.5,capital,-134.82005000000004,With MED
+MED capital,2902.0,0.5,lifecycle,-4.332443100072624,With MED
+MED capital,2983.0,0.4,capital,-47.389160000000004,With MED
+MED capital,2983.0,0.4,lifecycle,18.602726834387738,No thermal
+MED capital,2983.0,0.5,capital,-122.81990000000008,With MED
+MED capital,2983.0,0.5,lifecycle,-1.3730341153665222,With MED
+MED capital,3064.0,0.4,capital,-42.58910000000003,With MED
+MED capital,3064.0,0.4,lifecycle,21.56213581909384,No thermal
+MED capital,3064.0,0.5,capital,-110.81975000000006,With MED
+MED capital,3064.0,0.5,lifecycle,1.5863748693396929,No thermal
+MED capital,3145.0,0.4,capital,-37.78904,With MED
+MED capital,3145.0,0.4,lifecycle,24.521544803799884,No thermal
+MED capital,3145.0,0.5,capital,-98.81960000000004,With MED
+MED capital,3145.0,0.5,lifecycle,4.5457838540456805,No thermal
+MED capital,3226.0,0.4,capital,-32.988980000000026,With MED
+MED capital,3226.0,0.4,lifecycle,27.48095378850593,No thermal
+MED capital,3226.0,0.5,capital,-86.81945000000007,With MED and MSF
+MED capital,3226.0,0.5,lifecycle,7.505192838751782,No thermal
+MED capital,3307.0,0.4,capital,-28.188919999999996,With MED
+MED capital,3307.0,0.4,lifecycle,30.440362773212087,No thermal
+MED capital,3307.0,0.5,capital,-74.81930000000006,With MED and MSF
+MED capital,3307.0,0.5,lifecycle,10.464601823457883,No thermal
+MED capital,3388.0,0.4,capital,-23.388860000000022,With MSF
+MED capital,3388.0,0.4,lifecycle,33.39977175791813,No thermal
+MED capital,3388.0,0.5,capital,-62.819150000000036,With MED and MSF
+MED capital,3388.0,0.5,lifecycle,13.424010808163985,No thermal
+MSF capital,2504.0,0.4,capital,-122.79243000000002,With MED
+MSF capital,2504.0,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,2504.0,0.5,capital,-259.26605000000006,With MED
+MSF capital,2504.0,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,2607.1,0.4,capital,-122.79243000000002,With MED
+MSF capital,2607.1,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,2607.1,0.5,capital,-259.26605000000006,With MED
+MSF capital,2607.1,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,2710.2,0.4,capital,-122.79243000000002,With MED
+MSF capital,2710.2,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,2710.2,0.5,capital,-259.26605000000006,With MED
+MSF capital,2710.2,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,2813.3,0.4,capital,-122.79243000000002,With MED
+MSF capital,2813.3,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,2813.3,0.5,capital,-259.26605000000006,With MED
+MSF capital,2813.3,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,2916.4,0.4,capital,-122.79243000000002,With MED
+MSF capital,2916.4,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,2916.4,0.5,capital,-259.26605000000006,With MED
+MSF capital,2916.4,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,3019.5,0.4,capital,-122.79243000000002,With MED
+MSF capital,3019.5,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,3019.5,0.5,capital,-259.26605000000006,With MED
+MSF capital,3019.5,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,3093.0,0.4,capital,-122.79243000000002,With MED
+MSF capital,3093.0,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,3093.0,0.5,capital,-259.26605000000006,With MED
+MSF capital,3093.0,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,3122.6,0.4,capital,-122.79243000000002,With MED
+MSF capital,3122.6,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,3122.6,0.5,capital,-259.26605000000006,With MED
+MSF capital,3122.6,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,3225.7,0.4,capital,-122.79243000000002,With MED
+MSF capital,3225.7,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,3225.7,0.5,capital,-259.26605000000006,With MED
+MSF capital,3225.7,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,3328.8,0.4,capital,-122.79243000000002,With MED
+MSF capital,3328.8,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,3328.8,0.5,capital,-259.26605000000006,With MED
+MSF capital,3328.8,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,3431.9,0.4,capital,-122.79243000000002,With MED
+MSF capital,3431.9,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,3431.9,0.5,capital,-259.26605000000006,With MED
+MSF capital,3431.9,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,3535.0,0.4,capital,-122.79243000000002,With MED
+MSF capital,3535.0,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,3535.0,0.5,capital,-259.26605000000006,With MED
+MSF capital,3535.0,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,3638.1,0.4,capital,-122.79243000000002,With MED
+MSF capital,3638.1,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,3638.1,0.5,capital,-259.26605000000006,With MED
+MSF capital,3638.1,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,3741.2,0.4,capital,-122.79243000000002,With MED
+MSF capital,3741.2,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,3741.2,0.5,capital,-259.26605000000006,With MED
+MSF capital,3741.2,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,3844.3,0.4,capital,-122.79243000000002,With MED
+MSF capital,3844.3,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,3844.3,0.5,capital,-259.26605000000006,With MED
+MSF capital,3844.3,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,3947.3999999999996,0.4,capital,-122.79243000000002,With MED
+MSF capital,3947.3999999999996,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,3947.3999999999996,0.5,capital,-259.26605000000006,With MED
+MSF capital,3947.3999999999996,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,4050.5,0.4,capital,-122.79243000000002,With MED
+MSF capital,4050.5,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,4050.5,0.5,capital,-259.26605000000006,With MED
+MSF capital,4050.5,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,4153.6,0.4,capital,-122.79243000000002,With MED
+MSF capital,4153.6,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,4153.6,0.5,capital,-259.26605000000006,With MED
+MSF capital,4153.6,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,4256.7,0.4,capital,-122.79243000000002,With MED
+MSF capital,4256.7,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,4256.7,0.5,capital,-259.26605000000006,With MED
+MSF capital,4256.7,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,4359.8,0.4,capital,-122.79243000000002,With MED
+MSF capital,4359.8,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,4359.8,0.5,capital,-259.26605000000006,With MED
+MSF capital,4359.8,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,4462.9,0.4,capital,-122.79243000000002,With MED
+MSF capital,4462.9,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,4462.9,0.5,capital,-259.26605000000006,With MED
+MSF capital,4462.9,0.5,lifecycle,-83.62506949242322,With MED
+MSF capital,4566.0,0.4,capital,-122.79243000000002,With MED
+MSF capital,4566.0,0.4,lifecycle,-30.093698798244475,With MED
+MSF capital,4566.0,0.5,capital,-259.26605000000006,With MED
+MSF capital,4566.0,0.5,lifecycle,-83.62506949242322,With MED
+Storage capital,130.0,0.4,capital,-80.79243,With MED
+Storage capital,130.0,0.4,lifecycle,7.148440545049084,No thermal
+Storage capital,130.0,0.5,capital,-169.26605,With MED
+Storage capital,130.0,0.5,lifecycle,-7.27849791866231,With MED
+Storage capital,133.75,0.4,capital,-83.94243,With MED
+Storage capital,133.75,0.4,lifecycle,5.483793799236139,No thermal
+Storage capital,133.75,0.5,capital,-176.01605,With MED
+Storage capital,133.75,0.5,lifecycle,-9.359306350928364,With MED
+Storage capital,137.5,0.4,capital,-87.09243000000001,With MED
+Storage capital,137.5,0.4,lifecycle,3.8191470534233645,No thermal
+Storage capital,137.5,0.5,capital,-182.76605,With MED
+Storage capital,137.5,0.5,lifecycle,-11.440114783194417,With MED
+Storage capital,141.25,0.4,capital,-90.24242999999998,With MED
+Storage capital,141.25,0.4,lifecycle,2.1545003076104763,No thermal
+Storage capital,141.25,0.5,capital,-189.51605,With MED
+Storage capital,141.25,0.5,lifecycle,-14.437063774596481,With MED
+Storage capital,145.0,0.4,capital,-93.39242999999996,With MED
+Storage capital,145.0,0.4,lifecycle,0.48985356179764494,No thermal
+Storage capital,145.0,0.5,capital,-196.26605,With MED
+Storage capital,145.0,0.5,lifecycle,-19.98588626063929,With MED
+Storage capital,148.75,0.4,capital,-96.54243000000002,With MED
+Storage capital,148.75,0.4,lifecycle,-2.349586368030373,With MED
+Storage capital,148.75,0.5,capital,-203.01605,With MED
+Storage capital,148.75,0.5,lifecycle,-25.5347087466821,With MED
+Storage capital,152.5,0.4,capital,-99.69243,With MED
+Storage capital,152.5,0.4,lifecycle,-5.6788798596560355,With MED
+Storage capital,152.5,0.5,capital,-209.76605,With MED
+Storage capital,152.5,0.5,lifecycle,-31.08353123272491,With MED
+Storage capital,156.25,0.4,capital,-102.84243000000001,With MED
+Storage capital,156.25,0.4,lifecycle,-9.008173351281755,With MED
+Storage capital,156.25,0.5,capital,-216.51605,With MED
+Storage capital,156.25,0.5,lifecycle,-36.632353718767604,With MED
+Storage capital,160.0,0.4,capital,-105.99242999999998,With MED
+Storage capital,160.0,0.4,lifecycle,-12.337466842907475,With MED
+Storage capital,160.0,0.5,capital,-223.26605,With MED
+Storage capital,160.0,0.5,lifecycle,-42.18117620481064,With MED
+Storage capital,163.75,0.4,capital,-109.14242999999996,With MED
+Storage capital,163.75,0.4,lifecycle,-15.666760334533137,With MED
+Storage capital,163.75,0.5,capital,-230.01605,With MED
+Storage capital,163.75,0.5,lifecycle,-47.72999869085345,With MED
+Storage capital,167.5,0.4,capital,-112.29243000000002,With MED
+Storage capital,167.5,0.4,lifecycle,-18.996053826158857,With MED
+Storage capital,167.5,0.5,capital,-236.76605,With MED
+Storage capital,167.5,0.5,lifecycle,-55.88095706220906,With MED
+Storage capital,171.25,0.4,capital,-115.44243,With MED
+Storage capital,171.25,0.4,lifecycle,-22.325347317784576,With MED
+Storage capital,171.25,0.5,capital,-243.51605,With MED
+Storage capital,171.25,0.5,lifecycle,-64.20419079127339,With MED
+Storage capital,175.0,0.4,capital,-118.59243000000001,With MED
+Storage capital,175.0,0.4,lifecycle,-25.65464080941024,With MED
+Storage capital,175.0,0.5,capital,-250.26605000000006,With MED
+Storage capital,175.0,0.5,lifecycle,-72.5274245203376,With MED
+Storage capital,178.75,0.4,capital,-121.74242999999998,With MED
+Storage capital,178.75,0.4,lifecycle,-28.98393430103596,With MED
+Storage capital,178.75,0.5,capital,-257.01605000000006,With MED
+Storage capital,178.75,0.5,lifecycle,-80.85065824940193,With MED
+Storage capital,180.0,0.4,capital,-122.79243000000002,With MED
+Storage capital,180.0,0.4,lifecycle,-30.093698798244475,With MED
+Storage capital,180.0,0.5,capital,-259.26605000000006,With MED
+Storage capital,180.0,0.5,lifecycle,-83.62506949242322,With MED
+Storage capital,182.5,0.4,capital,-124.89242999999996,With MED
+Storage capital,182.5,0.4,lifecycle,-32.31322779266162,With MED
+Storage capital,182.5,0.5,capital,-263.76605000000006,With MED
+Storage capital,182.5,0.5,lifecycle,-89.17389197846603,With MED
+Storage capital,186.25,0.4,capital,-128.04243000000002,With MED
+Storage capital,186.25,0.4,lifecycle,-35.6425212842874,With MED
+Storage capital,186.25,0.5,capital,-270.51605000000006,With MED
+Storage capital,186.25,0.5,lifecycle,-97.49712570753024,With MED
+Storage capital,190.0,0.4,capital,-131.19243,With MED
+Storage capital,190.0,0.4,lifecycle,-38.97181477591306,With MED
+Storage capital,190.0,0.5,capital,-277.26605000000006,With MED
+Storage capital,190.0,0.5,lifecycle,-105.82035943659457,With MED
+Storage capital,193.75,0.4,capital,-134.34243,With MED
+Storage capital,193.75,0.4,lifecycle,-42.30110826753878,With MED
+Storage capital,193.75,0.5,capital,-284.01605000000006,With MED
+Storage capital,193.75,0.5,lifecycle,-114.1435931656589,With MED
+Storage capital,197.5,0.4,capital,-137.49242999999998,With MED
+Storage capital,197.5,0.4,lifecycle,-45.63040175916444,With MED
+Storage capital,197.5,0.5,capital,-290.76605000000006,With MED
+Storage capital,197.5,0.5,lifecycle,-122.46682689472311,With MED
+Storage capital,201.25,0.4,capital,-140.64242999999996,With MED
+Storage capital,201.25,0.4,lifecycle,-48.959695250790105,With MED
+Storage capital,201.25,0.5,capital,-297.51605000000006,With MED
+Storage capital,201.25,0.5,lifecycle,-130.79006062378744,With MED
+Storage capital,205.0,0.4,capital,-143.79243000000002,With MED
+Storage capital,205.0,0.4,lifecycle,-52.28898874241588,With MED
+Storage capital,205.0,0.5,capital,-304.26605000000006,With MED
+Storage capital,205.0,0.5,lifecycle,-139.11329435285165,With MED
+DAF + UF premium,0.05,0.4,capital,-113.01168000000001,With MED
+DAF + UF premium,0.05,0.4,lifecycle,-26.073576907106542,With MED
+DAF + UF premium,0.05,0.5,capital,-249.4853,With MED
+DAF + UF premium,0.05,0.5,lifecycle,-71.56470381900931,With MED
+DAF + UF premium,0.0565,0.4,capital,-115.1308425,With MED
+DAF + UF premium,0.0565,0.4,lifecycle,-26.94460331685309,With MED
+DAF + UF premium,0.0565,0.5,capital,-251.6044625,With MED
+DAF + UF premium,0.0565,0.5,lifecycle,-74.1777830482489,With MED
+DAF + UF premium,0.063,0.4,capital,-117.25000500000002,With MED
+DAF + UF premium,0.063,0.4,lifecycle,-27.81562972659958,With MED
+DAF + UF premium,0.063,0.5,capital,-253.72362499999997,With MED
+DAF + UF premium,0.063,0.5,lifecycle,-76.79086227748849,With MED
+DAF + UF premium,0.0695,0.4,capital,-119.3691675,With MED
+DAF + UF premium,0.0695,0.4,lifecycle,-28.686656136346244,With MED
+DAF + UF premium,0.0695,0.5,capital,-255.8427875,With MED
+DAF + UF premium,0.0695,0.5,lifecycle,-79.4039415067283,With MED
+DAF + UF premium,0.07600000000000001,0.4,capital,-121.48832999999999,With MED
+DAF + UF premium,0.07600000000000001,0.4,lifecycle,-29.55768254609285,With MED
+DAF + UF premium,0.07600000000000001,0.5,capital,-257.96195,With MED
+DAF + UF premium,0.07600000000000001,0.5,lifecycle,-82.017020735968,With MED
+DAF + UF premium,0.08,0.4,capital,-122.79243000000002,With MED
+DAF + UF premium,0.08,0.4,lifecycle,-30.093698798244475,With MED
+DAF + UF premium,0.08,0.5,capital,-259.26605000000006,With MED
+DAF + UF premium,0.08,0.5,lifecycle,-83.62506949242322,With MED
+DAF + UF premium,0.0825,0.4,capital,-123.60749250000003,With MED
+DAF + UF premium,0.0825,0.4,lifecycle,-30.42870895583934,With MED
+DAF + UF premium,0.0825,0.5,capital,-260.08111249999996,With MED
+DAF + UF premium,0.0825,0.5,lifecycle,-84.63009996520782,With MED
+DAF + UF premium,0.08900000000000001,0.4,capital,-126.90761499999999,With MED
+DAF + UF premium,0.08900000000000001,0.4,lifecycle,-31.299735365585946,With MED
+DAF + UF premium,0.08900000000000001,0.5,capital,-262.200275,With MED
+DAF + UF premium,0.08900000000000001,0.5,lifecycle,-87.24317919444752,With MED
+DAF + UF premium,0.0955,0.4,capital,-130.4395525,With MED
+DAF + UF premium,0.0955,0.4,lifecycle,-32.17076177533261,With MED
+DAF + UF premium,0.0955,0.5,capital,-264.3194375,With MED
+DAF + UF premium,0.0955,0.5,lifecycle,-89.85625842368722,With MED
+DAF + UF premium,0.10200000000000001,0.4,capital,-133.97149000000002,With MED
+DAF + UF premium,0.10200000000000001,0.4,lifecycle,-33.04178818507904,With MED
+DAF + UF premium,0.10200000000000001,0.5,capital,-266.43860000000006,With MED
+DAF + UF premium,0.10200000000000001,0.5,lifecycle,-92.46933765292692,With MED
+DAF + UF premium,0.10850000000000001,0.4,capital,-137.50342750000002,With MED
+DAF + UF premium,0.10850000000000001,0.4,lifecycle,-33.912814594825704,With MED
+DAF + UF premium,0.10850000000000001,0.5,capital,-268.55776249999997,With MED
+DAF + UF premium,0.10850000000000001,0.5,lifecycle,-95.08241688216674,With MED
+DAF + UF premium,0.115,0.4,capital,-141.03536499999998,With MED
+DAF + UF premium,0.115,0.4,lifecycle,-34.78384100457231,With MED
+DAF + UF premium,0.115,0.5,capital,-271.2601725,With MED
+DAF + UF premium,0.115,0.5,lifecycle,-97.69549611140644,With MED
+DAF + UF premium,0.12150000000000001,0.4,capital,-144.5673025,With MED
+DAF + UF premium,0.12150000000000001,0.4,lifecycle,-35.6548674143188,With MED
+DAF + UF premium,0.12150000000000001,0.5,capital,-274.43891625000003,With MED
+DAF + UF premium,0.12150000000000001,0.5,lifecycle,-100.30857534064603,With MED
+DAF + UF premium,0.128,0.4,capital,-148.09924,With MED
+DAF + UF premium,0.128,0.4,lifecycle,-36.525893824065406,With MED
+DAF + UF premium,0.128,0.5,capital,-277.61766,With MED
+DAF + UF premium,0.128,0.5,lifecycle,-102.92165456988573,With MED
+DAF + UF premium,0.1345,0.4,capital,-151.63117749999998,With MED
+DAF + UF premium,0.1345,0.4,lifecycle,-38.9539841284938,With MED
+DAF + UF premium,0.1345,0.5,capital,-280.79640375,With MED
+DAF + UF premium,0.1345,0.5,lifecycle,-105.53473379912555,With MED
+DAF + UF premium,0.14100000000000001,0.4,capital,-155.163115,With MED
+DAF + UF premium,0.14100000000000001,0.4,lifecycle,-41.56706335773356,With MED
+DAF + UF premium,0.14100000000000001,0.5,capital,-283.97514750000005,With MED
+DAF + UF premium,0.14100000000000001,0.5,lifecycle,-108.14781302836536,With MED
+DAF + UF premium,0.14750000000000002,0.4,capital,-158.6950525,With MED
+DAF + UF premium,0.14750000000000002,0.4,lifecycle,-44.18014258697326,With MED
+DAF + UF premium,0.14750000000000002,0.5,capital,-287.15389124999996,With MED
+DAF + UF premium,0.14750000000000002,0.5,lifecycle,-110.76089225760495,With MED
+DAF + UF premium,0.15400000000000003,0.4,capital,-162.22698999999997,With MED
+DAF + UF premium,0.15400000000000003,0.4,lifecycle,-46.79322181621302,With MED
+DAF + UF premium,0.15400000000000003,0.5,capital,-290.332635,With MED
+DAF + UF premium,0.15400000000000003,0.5,lifecycle,-113.37397148684477,With MED
+DAF + UF premium,0.16050000000000003,0.4,capital,-165.7589275,With MED
+DAF + UF premium,0.16050000000000003,0.4,lifecycle,-49.40630104545272,With MED
+DAF + UF premium,0.16050000000000003,0.5,capital,-293.51137875000006,With MED
+DAF + UF premium,0.16050000000000003,0.5,lifecycle,-115.98705071608447,With MED
+DAF + UF premium,0.167,0.4,capital,-169.290865,With MED
+DAF + UF premium,0.167,0.4,lifecycle,-52.01938027469237,With MED
+DAF + UF premium,0.167,0.5,capital,-296.6901225,With MED
+DAF + UF premium,0.167,0.5,lifecycle,-118.60012994532417,With MED
+DAF + UF premium,0.17350000000000002,0.4,capital,-172.82280249999997,With MED
+DAF + UF premium,0.17350000000000002,0.4,lifecycle,-54.63245950393218,With MED
+DAF + UF premium,0.17350000000000002,0.5,capital,-299.86886625,With MED
+DAF + UF premium,0.17350000000000002,0.5,lifecycle,-121.21320917456399,With MED
+DAF + UF premium,0.18,0.4,capital,-176.35474000000002,With MED
+DAF + UF premium,0.18,0.4,lifecycle,-57.24553873317183,With MED
+DAF + UF premium,0.18,0.5,capital,-303.04761,With MED
+DAF + UF premium,0.18,0.5,lifecycle,-123.82628840380357,With MED
+Subsurface intake premium,0.045,0.4,capital,-122.79242999999997,With MED
+Subsurface intake premium,0.045,0.4,lifecycle,-30.09369879824453,With MED
+Subsurface intake premium,0.045,0.5,capital,-259.26605,With MED
+Subsurface intake premium,0.045,0.5,lifecycle,-83.62506949242334,With MED
+Subsurface intake premium,0.05275,0.4,capital,-122.79242999999997,With MED
+Subsurface intake premium,0.05275,0.4,lifecycle,-30.09369879824453,With MED
+Subsurface intake premium,0.05275,0.5,capital,-259.26604999999995,With MED
+Subsurface intake premium,0.05275,0.5,lifecycle,-83.62506949242334,With MED
+Subsurface intake premium,0.0605,0.4,capital,-122.79243000000002,With MED
+Subsurface intake premium,0.0605,0.4,lifecycle,-30.09369879824453,With MED
+Subsurface intake premium,0.0605,0.5,capital,-259.26605,With MED
+Subsurface intake premium,0.0605,0.5,lifecycle,-83.62506949242334,With MED
+Subsurface intake premium,0.06825,0.4,capital,-122.79243000000002,With MED
+Subsurface intake premium,0.06825,0.4,lifecycle,-30.093698798244475,With MED
+Subsurface intake premium,0.06825,0.5,capital,-259.26604999999995,With MED
+Subsurface intake premium,0.06825,0.5,lifecycle,-83.62506949242334,With MED
+Subsurface intake premium,0.07600000000000001,0.4,capital,-122.79243000000002,With MED
+Subsurface intake premium,0.07600000000000001,0.4,lifecycle,-30.093698798244475,With MED
+Subsurface intake premium,0.07600000000000001,0.5,capital,-259.26605,With MED
+Subsurface intake premium,0.07600000000000001,0.5,lifecycle,-83.62506949242334,With MED
+Subsurface intake premium,0.08375,0.4,capital,-122.79243000000002,With MED
+Subsurface intake premium,0.08375,0.4,lifecycle,-30.093698798244475,With MED
+Subsurface intake premium,0.08375,0.5,capital,-259.26605000000006,With MED
+Subsurface intake premium,0.08375,0.5,lifecycle,-83.62506949242334,With MED
+Subsurface intake premium,0.09150000000000001,0.4,capital,-122.79243000000002,With MED
+Subsurface intake premium,0.09150000000000001,0.4,lifecycle,-30.093698798244475,With MED
+Subsurface intake premium,0.09150000000000001,0.5,capital,-259.26605,With MED
+Subsurface intake premium,0.09150000000000001,0.5,lifecycle,-83.62506949242334,With MED
+Subsurface intake premium,0.09925,0.4,capital,-122.79243000000002,With MED
+Subsurface intake premium,0.09925,0.4,lifecycle,-30.093698798244475,With MED
+Subsurface intake premium,0.09925,0.5,capital,-259.26605000000006,With MED
+Subsurface intake premium,0.09925,0.5,lifecycle,-83.62506949242334,With MED
+Subsurface intake premium,0.10700000000000001,0.4,capital,-122.79243000000002,With MED
+Subsurface intake premium,0.10700000000000001,0.4,lifecycle,-30.09369879824453,With MED
+Subsurface intake premium,0.10700000000000001,0.5,capital,-259.26605,With MED
+Subsurface intake premium,0.10700000000000001,0.5,lifecycle,-83.62506949242334,With MED
+Subsurface intake premium,0.11475000000000002,0.4,capital,-122.79243000000002,With MED
+Subsurface intake premium,0.11475000000000002,0.4,lifecycle,-30.09369879824453,With MED
+Subsurface intake premium,0.11475000000000002,0.5,capital,-259.26605000000006,With MED
+Subsurface intake premium,0.11475000000000002,0.5,lifecycle,-83.62506949242334,With MED
+Subsurface intake premium,0.12250000000000001,0.4,capital,-122.79243,With MED
+Subsurface intake premium,0.12250000000000001,0.4,lifecycle,-30.09369879824453,With MED
+Subsurface intake premium,0.12250000000000001,0.5,capital,-259.26605,With MED
+Subsurface intake premium,0.12250000000000001,0.5,lifecycle,-83.62506949242311,With MED
+Subsurface intake premium,0.13,0.4,capital,-122.79243000000002,With MED
+Subsurface intake premium,0.13,0.4,lifecycle,-30.093698798244475,With MED
+Subsurface intake premium,0.13,0.5,capital,-259.26605000000006,With MED
+Subsurface intake premium,0.13,0.5,lifecycle,-83.62506949242322,With MED
+Subsurface intake premium,0.13025000000000003,0.4,capital,-122.79243,With MED
+Subsurface intake premium,0.13025000000000003,0.4,lifecycle,-30.09369879824453,With MED
+Subsurface intake premium,0.13025000000000003,0.5,capital,-259.26605000000006,With MED
+Subsurface intake premium,0.13025000000000003,0.5,lifecycle,-83.62506949242311,With MED
+Subsurface intake premium,0.138,0.4,capital,-122.79243,With MED
+Subsurface intake premium,0.138,0.4,lifecycle,-30.09369879824459,With MED
+Subsurface intake premium,0.138,0.5,capital,-259.26605,With MED
+Subsurface intake premium,0.138,0.5,lifecycle,-83.62506949242311,With MED
+Subsurface intake premium,0.14575000000000002,0.4,capital,-122.79243,With MED
+Subsurface intake premium,0.14575000000000002,0.4,lifecycle,-30.09369879824453,With MED
+Subsurface intake premium,0.14575000000000002,0.5,capital,-259.26605,With MED
+Subsurface intake premium,0.14575000000000002,0.5,lifecycle,-83.62506949242311,With MED
+Subsurface intake premium,0.15350000000000003,0.4,capital,-122.79243,With MED
+Subsurface intake premium,0.15350000000000003,0.4,lifecycle,-30.09369879824453,With MED
+Subsurface intake premium,0.15350000000000003,0.5,capital,-259.26604999999995,With MED
+Subsurface intake premium,0.15350000000000003,0.5,lifecycle,-83.62506949242311,With MED
+Subsurface intake premium,0.16125,0.4,capital,-122.79243,With MED
+Subsurface intake premium,0.16125,0.4,lifecycle,-30.09369879824453,With MED
+Subsurface intake premium,0.16125,0.5,capital,-259.26605,With MED
+Subsurface intake premium,0.16125,0.5,lifecycle,-83.62506949242311,With MED
+Subsurface intake premium,0.16900000000000004,0.4,capital,-122.79243,With MED
+Subsurface intake premium,0.16900000000000004,0.4,lifecycle,-30.09369879824453,With MED
+Subsurface intake premium,0.16900000000000004,0.5,capital,-259.26604999999995,With MED
+Subsurface intake premium,0.16900000000000004,0.5,lifecycle,-83.62506949242311,With MED
+Subsurface intake premium,0.17675000000000002,0.4,capital,-122.79243,With MED
+Subsurface intake premium,0.17675000000000002,0.4,lifecycle,-30.09369879824453,With MED
+Subsurface intake premium,0.17675000000000002,0.5,capital,-259.26605,With MED
+Subsurface intake premium,0.17675000000000002,0.5,lifecycle,-83.62506949242322,With MED
+Subsurface intake premium,0.18450000000000005,0.4,capital,-122.79243,With MED
+Subsurface intake premium,0.18450000000000005,0.4,lifecycle,-30.09369879824459,With MED
+Subsurface intake premium,0.18450000000000005,0.5,capital,-259.26604999999995,With MED
+Subsurface intake premium,0.18450000000000005,0.5,lifecycle,-83.62506949242322,With MED
+Subsurface intake premium,0.19225000000000003,0.4,capital,-122.79243,With MED
+Subsurface intake premium,0.19225000000000003,0.4,lifecycle,-30.09369879824459,With MED
+Subsurface intake premium,0.19225000000000003,0.5,capital,-259.26605,With MED
+Subsurface intake premium,0.19225000000000003,0.5,lifecycle,-83.62506949242334,With MED
+Subsurface intake premium,0.2,0.4,capital,-122.79243,With MED
+Subsurface intake premium,0.2,0.4,lifecycle,-30.09369879824459,With MED
+Subsurface intake premium,0.2,0.5,capital,-259.26604999999995,With MED
+Subsurface intake premium,0.2,0.5,lifecycle,-83.62506949242334,With MED
+"Steam penalty, MED",8.4,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",8.4,0.4,lifecycle,-73.39615874108256,With MED
+"Steam penalty, MED",8.4,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",8.4,0.5,lifecycle,-177.544801024575,With MED
+"Steam penalty, MED",8.755,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",8.755,0.4,lifecycle,-67.83924129209692,With MED
+"Steam penalty, MED",8.755,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",8.755,0.5,lifecycle,-168.2832719429323,With MED
+"Steam penalty, MED",9.11,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",9.11,0.4,lifecycle,-62.28232384311127,With MED
+"Steam penalty, MED",9.11,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",9.11,0.5,lifecycle,-159.02174286128957,With MED
+"Steam penalty, MED",9.465,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",9.465,0.4,lifecycle,-56.72540639412563,With MED
+"Steam penalty, MED",9.465,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",9.465,0.5,lifecycle,-149.76021377964696,With MED
+"Steam penalty, MED",9.82,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",9.82,0.4,lifecycle,-52.843144880476814,With MED
+"Steam penalty, MED",9.82,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",9.82,0.5,lifecycle,-140.49868469800413,With MED
+"Steam penalty, MED",10.175,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",10.175,0.4,lifecycle,-49.13853324781974,With MED
+"Steam penalty, MED",10.175,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",10.175,0.5,lifecycle,-131.2371556163613,With MED
+"Steam penalty, MED",10.530000000000001,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",10.530000000000001,0.4,lifecycle,-45.4339216151626,With MED
+"Steam penalty, MED",10.530000000000001,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",10.530000000000001,0.5,lifecycle,-121.97562653471857,With MED
+"Steam penalty, MED",10.885,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",10.885,0.4,lifecycle,-41.72930998250553,With MED
+"Steam penalty, MED",10.885,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",10.885,0.5,lifecycle,-112.71409745307585,With MED
+"Steam penalty, MED",11.24,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",11.24,0.4,lifecycle,-38.02469834984839,With MED
+"Steam penalty, MED",11.24,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",11.24,0.5,lifecycle,-103.45256837143313,With MED
+"Steam penalty, MED",11.595,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",11.595,0.4,lifecycle,-34.320086717191316,With MED
+"Steam penalty, MED",11.595,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",11.595,0.5,lifecycle,-94.1910392897903,With MED
+"Steam penalty, MED",11.95,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",11.95,0.4,lifecycle,-30.61547508453424,With MED
+"Steam penalty, MED",11.95,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",11.95,0.5,lifecycle,-84.92951020814758,With MED
+"Steam penalty, MED",12.0,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",12.0,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MED",12.0,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",12.0,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MED",12.305,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",12.305,0.4,lifecycle,-26.910863451877105,With MED
+"Steam penalty, MED",12.305,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",12.305,0.5,lifecycle,-75.66798112650497,With MED
+"Steam penalty, MED",12.66,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",12.66,0.4,lifecycle,-23.206251819220086,With MED
+"Steam penalty, MED",12.66,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",12.66,0.5,lifecycle,-66.40645204486214,With MED
+"Steam penalty, MED",13.015,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",13.015,0.4,lifecycle,-19.501640186562895,With MED
+"Steam penalty, MED",13.015,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",13.015,0.5,lifecycle,-57.1449229632193,With MED
+"Steam penalty, MED",13.370000000000001,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",13.370000000000001,0.4,lifecycle,-15.797028553905875,With MED
+"Steam penalty, MED",13.370000000000001,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",13.370000000000001,0.5,lifecycle,-50.32989076386434,With MED
+"Steam penalty, MED",13.725,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",13.725,0.4,lifecycle,-12.092416921248741,With MED
+"Steam penalty, MED",13.725,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",13.725,0.5,lifecycle,-44.772973314878755,With MED
+"Steam penalty, MED",14.08,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",14.08,0.4,lifecycle,-8.387805288591608,With MED
+"Steam penalty, MED",14.08,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",14.08,0.5,lifecycle,-39.21605586589294,With MED
+"Steam penalty, MED",14.435,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",14.435,0.4,lifecycle,-4.683193655934588,With MED
+"Steam penalty, MED",14.435,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",14.435,0.5,lifecycle,-33.65913841690735,With MED
+"Steam penalty, MED",14.79,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",14.79,0.4,lifecycle,-0.978582023277454,With MED
+"Steam penalty, MED",14.79,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",14.79,0.5,lifecycle,-28.102220967921767,With MED
+"Steam penalty, MED",15.145,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",15.145,0.4,lifecycle,1.3630148046898967,No thermal
+"Steam penalty, MED",15.145,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",15.145,0.5,lifecycle,-22.54530351893618,With MED
+"Steam penalty, MED",15.5,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MED",15.5,0.4,lifecycle,3.2153206210184067,No thermal
+"Steam penalty, MED",15.5,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MED",15.5,0.5,lifecycle,-16.988386069950366,With MED
+"Steam penalty, MSF",8.9,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",8.9,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",8.9,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",8.9,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",9.315,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",9.315,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",9.315,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",9.315,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",9.73,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",9.73,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",9.73,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",9.73,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",10.145,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",10.145,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",10.145,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",10.145,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",10.56,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",10.56,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",10.56,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",10.56,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",10.975,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",10.975,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",10.975,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",10.975,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",11.39,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",11.39,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",11.39,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",11.39,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",11.805,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",11.805,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",11.805,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",11.805,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",12.219999999999999,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",12.219999999999999,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",12.219999999999999,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",12.219999999999999,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",12.635,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",12.635,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",12.635,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",12.635,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",13.05,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",13.05,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",13.05,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",13.05,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",13.465,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",13.465,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",13.465,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",13.465,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",13.879999999999999,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",13.879999999999999,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",13.879999999999999,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",13.879999999999999,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",14.0,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",14.0,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",14.0,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",14.0,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",14.294999999999998,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",14.294999999999998,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",14.294999999999998,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",14.294999999999998,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",14.709999999999999,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",14.709999999999999,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",14.709999999999999,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",14.709999999999999,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",15.125,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",15.125,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",15.125,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",15.125,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",15.54,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",15.54,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",15.54,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",15.54,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",15.954999999999998,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",15.954999999999998,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",15.954999999999998,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",15.954999999999998,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",16.369999999999997,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",16.369999999999997,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",16.369999999999997,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",16.369999999999997,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",16.785,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",16.785,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",16.785,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",16.785,0.5,lifecycle,-83.62506949242322,With MED
+"Steam penalty, MSF",17.2,0.4,capital,-122.79243000000002,With MED
+"Steam penalty, MSF",17.2,0.4,lifecycle,-30.093698798244475,With MED
+"Steam penalty, MSF",17.2,0.5,capital,-259.26605000000006,With MED
+"Steam penalty, MSF",17.2,0.5,lifecycle,-83.62506949242322,With MED
+Electricity price,0.032,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.032,0.4,lifecycle,-18.909537531251544,With MED
+Electricity price,0.032,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.032,0.5,lifecycle,-55.664666324940754,With MED
+Electricity price,0.0336,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.0336,0.4,lifecycle,-19.526594704602815,With MED
+Electricity price,0.0336,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.0336,0.5,lifecycle,-57.20730925831924,With MED
+Electricity price,0.0352,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.0352,0.4,lifecycle,-20.1436518779542,With MED
+Electricity price,0.0352,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.0352,0.5,lifecycle,-58.7499521916975,With MED
+Electricity price,0.0368,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.0368,0.4,lifecycle,-20.760709051305525,With MED
+Electricity price,0.0368,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.0368,0.5,lifecycle,-60.29259512507588,With MED
+Electricity price,0.038400000000000004,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.038400000000000004,0.4,lifecycle,-21.37776622465691,With MED
+Electricity price,0.038400000000000004,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.038400000000000004,0.5,lifecycle,-61.83523805845425,With MED
+Electricity price,0.04,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.04,0.4,lifecycle,-21.994823398008236,With MED
+Electricity price,0.04,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.04,0.5,lifecycle,-63.37788099183251,With MED
+Electricity price,0.0416,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.0416,0.4,lifecycle,-22.611880571359507,With MED
+Electricity price,0.0416,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.0416,0.5,lifecycle,-64.92052392521089,With MED
+Electricity price,0.0432,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.0432,0.4,lifecycle,-23.228937744710947,With MED
+Electricity price,0.0432,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.0432,0.5,lifecycle,-66.46316685858926,With MED
+Electricity price,0.0448,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.0448,0.4,lifecycle,-23.845994918062217,With MED
+Electricity price,0.0448,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.0448,0.5,lifecycle,-68.00580979196752,With MED
+Electricity price,0.046400000000000004,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.046400000000000004,0.4,lifecycle,-24.463052091413545,With MED
+Electricity price,0.046400000000000004,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.046400000000000004,0.5,lifecycle,-69.5484527253459,With MED
+Electricity price,0.048,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.048,0.4,lifecycle,-25.08010926476493,With MED
+Electricity price,0.048,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.048,0.5,lifecycle,-71.09109565872427,With MED
+Electricity price,0.049600000000000005,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.049600000000000005,0.4,lifecycle,-25.6971664381162,With MED
+Electricity price,0.049600000000000005,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.049600000000000005,0.5,lifecycle,-72.63373859210265,With MED
+Electricity price,0.0512,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.0512,0.4,lifecycle,-26.314223611467526,With MED
+Electricity price,0.0512,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.0512,0.5,lifecycle,-74.17638152548079,With MED
+Electricity price,0.0528,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.0528,0.4,lifecycle,-26.93128078481891,With MED
+Electricity price,0.0528,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.0528,0.5,lifecycle,-75.71902445885928,With MED
+Electricity price,0.054400000000000004,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.054400000000000004,0.4,lifecycle,-27.548337958170237,With MED
+Electricity price,0.054400000000000004,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.054400000000000004,0.5,lifecycle,-77.26166739223765,With MED
+Electricity price,0.056,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.056,0.4,lifecycle,-28.165395131521564,With MED
+Electricity price,0.056,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.056,0.5,lifecycle,-78.80431032561592,With MED
+Electricity price,0.0576,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.0576,0.4,lifecycle,-28.78245230487289,With MED
+Electricity price,0.0576,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.0576,0.5,lifecycle,-80.34695325899418,With MED
+Electricity price,0.0592,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.0592,0.4,lifecycle,-29.399509478224218,With MED
+Electricity price,0.0592,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.0592,0.5,lifecycle,-81.88959619237266,With MED
+Electricity price,0.06080000000000001,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.06080000000000001,0.4,lifecycle,-30.016566651575545,With MED
+Electricity price,0.06080000000000001,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.06080000000000001,0.5,lifecycle,-83.43223912575093,With MED
+Electricity price,0.061,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.061,0.4,lifecycle,-30.093698798244475,With MED
+Electricity price,0.061,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.061,0.5,lifecycle,-83.62506949242322,With MED
+Electricity price,0.0624,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.0624,0.4,lifecycle,-30.63362382492693,With MED
+Electricity price,0.0624,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.0624,0.5,lifecycle,-84.9748820591293,With MED
+Electricity price,0.064,0.4,capital,-122.79243000000002,With MED
+Electricity price,0.064,0.4,lifecycle,-31.250680998278256,With MED
+Electricity price,0.064,0.5,capital,-259.26605000000006,With MED
+Electricity price,0.064,0.5,lifecycle,-86.51752499250767,With MED
+Value of lost CCGT output,0.015,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.015,0.4,lifecycle,-146.1438785643158,With MED
+Value of lost CCGT output,0.015,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.015,0.5,lifecycle,-294.6041765574019,With MED
+Value of lost CCGT output,0.0173,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0173,0.4,lifecycle,-134.23981090756354,With MED
+Value of lost CCGT output,0.0173,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0173,0.5,lifecycle,-278.9508879687099,With MED
+Value of lost CCGT output,0.0196,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0196,0.4,lifecycle,-124.84783775434835,With MED
+Value of lost CCGT output,0.0196,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0196,0.5,lifecycle,-263.2975993800179,With MED
+Value of lost CCGT output,0.0219,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0219,0.4,lifecycle,-115.45586460113316,With MED
+Value of lost CCGT output,0.0219,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0219,0.5,lifecycle,-247.64431079132606,With MED
+Value of lost CCGT output,0.0242,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0242,0.4,lifecycle,-106.06389144791797,With MED
+Value of lost CCGT output,0.0242,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0242,0.5,lifecycle,-231.99102220263404,With MED
+Value of lost CCGT output,0.0265,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0265,0.4,lifecycle,-96.67191829470278,With MED
+Value of lost CCGT output,0.0265,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0265,0.5,lifecycle,-216.33773361394208,With MED
+Value of lost CCGT output,0.0288,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0288,0.4,lifecycle,-87.27994514148759,With MED
+Value of lost CCGT output,0.0288,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0288,0.5,lifecycle,-200.68444502525017,With MED
+Value of lost CCGT output,0.0311,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0311,0.4,lifecycle,-77.88797198827245,With MED
+Value of lost CCGT output,0.0311,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0311,0.5,lifecycle,-185.03115643655815,With MED
+Value of lost CCGT output,0.0334,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0334,0.4,lifecycle,-68.49599883505726,With MED
+Value of lost CCGT output,0.0334,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0334,0.5,lifecycle,-169.37786784786624,With MED
+Value of lost CCGT output,0.035699999999999996,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.035699999999999996,0.4,lifecycle,-59.104025681842074,With MED
+Value of lost CCGT output,0.035699999999999996,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.035699999999999996,0.5,lifecycle,-153.72457925917433,With MED
+Value of lost CCGT output,0.038,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.038,0.4,lifecycle,-51.8721872694681,With MED
+Value of lost CCGT output,0.038,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.038,0.5,lifecycle,-138.0712906704822,With MED
+Value of lost CCGT output,0.0403,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0403,0.4,lifecycle,-45.61087183399127,With MED
+Value of lost CCGT output,0.0403,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0403,0.5,lifecycle,-122.41800208179029,With MED
+Value of lost CCGT output,0.0426,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0426,0.4,lifecycle,-39.349556398514494,With MED
+Value of lost CCGT output,0.0426,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0426,0.5,lifecycle,-106.76471349309827,With MED
+Value of lost CCGT output,0.044899999999999995,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.044899999999999995,0.4,lifecycle,-33.08824096303772,With MED
+Value of lost CCGT output,0.044899999999999995,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.044899999999999995,0.5,lifecycle,-91.11142490440636,With MED
+Value of lost CCGT output,0.046,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.046,0.4,lifecycle,-30.093698798244475,With MED
+Value of lost CCGT output,0.046,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.046,0.5,lifecycle,-83.62506949242322,With MED
+Value of lost CCGT output,0.0472,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0472,0.4,lifecycle,-26.826925527560945,With MED
+Value of lost CCGT output,0.0472,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0472,0.5,lifecycle,-75.45813631571446,With MED
+Value of lost CCGT output,0.0495,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0495,0.4,lifecycle,-20.56561009208417,With MED
+Value of lost CCGT output,0.0495,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0495,0.5,lifecycle,-59.804847727022434,With MED
+Value of lost CCGT output,0.0518,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0518,0.4,lifecycle,-14.304294656607397,With MED
+Value of lost CCGT output,0.0518,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0518,0.5,lifecycle,-48.09078991791671,With MED
+Value of lost CCGT output,0.054099999999999995,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.054099999999999995,0.4,lifecycle,-8.042979221130622,With MED
+Value of lost CCGT output,0.054099999999999995,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.054099999999999995,0.5,lifecycle,-38.698816764701405,With MED
+Value of lost CCGT output,0.0564,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0564,0.4,lifecycle,-1.7816637856538478,With MED
+Value of lost CCGT output,0.0564,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0564,0.5,lifecycle,-29.30684361148633,With MED
+Value of lost CCGT output,0.0587,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.0587,0.4,lifecycle,2.2398258249114633,No thermal
+Value of lost CCGT output,0.0587,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.0587,0.5,lifecycle,-19.91487045827114,With MED
+Value of lost CCGT output,0.061,0.4,capital,-122.79243000000002,With MED
+Value of lost CCGT output,0.061,0.4,lifecycle,5.370483542649879,No thermal
+Value of lost CCGT output,0.061,0.5,capital,-259.26605000000006,With MED
+Value of lost CCGT output,0.061,0.5,lifecycle,-14.605277407104268,With MED
+Gas price,2.15,0.4,capital,-122.79243000000002,With MED
+Gas price,2.15,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,2.15,0.5,capital,-259.26605000000006,With MED
+Gas price,2.15,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,2.4924999999999997,0.4,capital,-122.79243000000002,With MED
+Gas price,2.4924999999999997,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,2.4924999999999997,0.5,capital,-259.26605000000006,With MED
+Gas price,2.4924999999999997,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,2.835,0.4,capital,-122.79243000000002,With MED
+Gas price,2.835,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,2.835,0.5,capital,-259.26605000000006,With MED
+Gas price,2.835,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,3.1774999999999998,0.4,capital,-122.79243000000002,With MED
+Gas price,3.1774999999999998,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,3.1774999999999998,0.5,capital,-259.26605000000006,With MED
+Gas price,3.1774999999999998,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,3.5199999999999996,0.4,capital,-122.79243000000002,With MED
+Gas price,3.5199999999999996,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,3.5199999999999996,0.5,capital,-259.26605000000006,With MED
+Gas price,3.5199999999999996,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,3.8625,0.4,capital,-122.79243000000002,With MED
+Gas price,3.8625,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,3.8625,0.5,capital,-259.26605000000006,With MED
+Gas price,3.8625,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,4.205,0.4,capital,-122.79243000000002,With MED
+Gas price,4.205,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,4.205,0.5,capital,-259.26605000000006,With MED
+Gas price,4.205,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,4.547499999999999,0.4,capital,-122.79243000000002,With MED
+Gas price,4.547499999999999,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,4.547499999999999,0.5,capital,-259.26605000000006,With MED
+Gas price,4.547499999999999,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,4.89,0.4,capital,-122.79243000000002,With MED
+Gas price,4.89,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,4.89,0.5,capital,-259.26605000000006,With MED
+Gas price,4.89,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,5.2325,0.4,capital,-122.79243000000002,With MED
+Gas price,5.2325,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,5.2325,0.5,capital,-259.26605000000006,With MED
+Gas price,5.2325,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,5.574999999999999,0.4,capital,-122.79243000000002,With MED
+Gas price,5.574999999999999,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,5.574999999999999,0.5,capital,-259.26605000000006,With MED
+Gas price,5.574999999999999,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,5.9174999999999995,0.4,capital,-122.79243000000002,With MED
+Gas price,5.9174999999999995,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,5.9174999999999995,0.5,capital,-259.26605000000006,With MED
+Gas price,5.9174999999999995,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,6.26,0.4,capital,-122.79243000000002,With MED
+Gas price,6.26,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,6.26,0.5,capital,-259.26605000000006,With MED
+Gas price,6.26,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,6.602499999999999,0.4,capital,-122.79243000000002,With MED
+Gas price,6.602499999999999,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,6.602499999999999,0.5,capital,-259.26605000000006,With MED
+Gas price,6.602499999999999,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,6.945,0.4,capital,-122.79243000000002,With MED
+Gas price,6.945,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,6.945,0.5,capital,-259.26605000000006,With MED
+Gas price,6.945,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,7.2875,0.4,capital,-122.79243000000002,With MED
+Gas price,7.2875,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,7.2875,0.5,capital,-259.26605000000006,With MED
+Gas price,7.2875,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,7.629999999999999,0.4,capital,-122.79243000000002,With MED
+Gas price,7.629999999999999,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,7.629999999999999,0.5,capital,-259.26605000000006,With MED
+Gas price,7.629999999999999,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,7.9725,0.4,capital,-122.79243000000002,With MED
+Gas price,7.9725,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,7.9725,0.5,capital,-259.26605000000006,With MED
+Gas price,7.9725,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,8.315,0.4,capital,-122.79243000000002,With MED
+Gas price,8.315,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,8.315,0.5,capital,-259.26605000000006,With MED
+Gas price,8.315,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,8.657499999999999,0.4,capital,-122.79243000000002,With MED
+Gas price,8.657499999999999,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,8.657499999999999,0.5,capital,-259.26605000000006,With MED
+Gas price,8.657499999999999,0.5,lifecycle,-83.62506949242322,With MED
+Gas price,9.0,0.4,capital,-122.79243000000002,With MED
+Gas price,9.0,0.4,lifecycle,-30.093698798244475,With MED
+Gas price,9.0,0.5,capital,-259.26605000000006,With MED
+Gas price,9.0,0.5,lifecycle,-83.62506949242322,With MED
+Discount rate (real),0.03,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.03,0.4,lifecycle,2.714318116205334,No thermal
+Discount rate (real),0.03,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.03,0.5,lifecycle,-20.979525454016198,With MED
+Discount rate (real),0.0335,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.0335,0.4,lifecycle,0.678891600373845,No thermal
+Discount rate (real),0.0335,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.0335,0.5,lifecycle,-26.80066554894063,With MED
+Discount rate (real),0.037,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.037,0.4,lifecycle,-2.4885285652859466,With MED
+Discount rate (real),0.037,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.037,0.5,lifecycle,-32.3007215481847,With MED
+Discount rate (real),0.0405,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.0405,0.4,lifecycle,-6.125024887180189,With MED
+Discount rate (real),0.0405,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.0405,0.5,lifecycle,-37.50075072628954,With MED
+Discount rate (real),0.044,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.044,0.4,lifecycle,-9.565356037422475,With MED
+Discount rate (real),0.044,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.044,0.5,lifecycle,-42.42027237021205,With MED
+Discount rate (real),0.0475,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.0475,0.4,lifecycle,-12.822181668052622,With MED
+Discount rate (real),0.0475,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.0475,0.5,lifecycle,-47.07738922340741,With MED
+Discount rate (real),0.051000000000000004,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.051000000000000004,0.4,lifecycle,-15.907248605386997,With MED
+Discount rate (real),0.051000000000000004,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.051000000000000004,0.5,lifecycle,-51.488898728850245,With MED
+Discount rate (real),0.05450000000000001,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.05450000000000001,0.4,lifecycle,-18.8314621420393,With MED
+Discount rate (real),0.05450000000000001,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.05450000000000001,0.5,lifecycle,-56.103121949703905,With MED
+Discount rate (real),0.058,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.058,0.4,lifecycle,-21.60495139895886,With MED
+Discount rate (real),0.058,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.058,0.5,lifecycle,-62.880801035072864,With MED
+Discount rate (real),0.061500000000000006,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.061500000000000006,0.4,lifecycle,-24.237129277401948,With MED
+Discount rate (real),0.061500000000000006,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.061500000000000006,0.5,lifecycle,-69.31315223714955,With MED
+Discount rate (real),0.065,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.065,0.4,lifecycle,-26.736747473047956,With MED
+Discount rate (real),0.065,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.065,0.5,lifecycle,-75.42156240090628,With MED
+Discount rate (real),0.0685,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.0685,0.4,lifecycle,-29.111946981303504,With MED
+Discount rate (real),0.0685,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.0685,0.5,lifecycle,-81.22592598029223,With MED
+Discount rate (real),0.07,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.07,0.4,lifecycle,-30.093698798244475,With MED
+Discount rate (real),0.07,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.07,0.5,lifecycle,-83.62506949242322,With MED
+Discount rate (real),0.07200000000000001,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.07200000000000001,0.4,lifecycle,-31.37030448379062,With MED
+Discount rate (real),0.07200000000000001,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.07200000000000001,0.5,lifecycle,-86.74475839462548,With MED
+Discount rate (real),0.07550000000000001,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.07550000000000001,0.4,lifecycle,-33.5188749706744,With MED
+Discount rate (real),0.07550000000000001,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.07550000000000001,0.5,lifecycle,-91.99530018636335,With MED
+Discount rate (real),0.07900000000000001,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.07900000000000001,0.4,lifecycle,-35.564230921474575,With MED
+Discount rate (real),0.07900000000000001,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.07900000000000001,0.5,lifecycle,-96.99361276871309,With MED
+Discount rate (real),0.0825,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.0825,0.4,lifecycle,-37.51249833801785,With MED
+Discount rate (real),0.0825,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.0825,0.5,lifecycle,-101.75466648069914,With MED
+Discount rate (real),0.08600000000000001,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.08600000000000001,0.4,lifecycle,-39.369389896903215,With MED
+Discount rate (real),0.08600000000000001,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.08600000000000001,0.5,lifecycle,-106.29242160308036,With MED
+Discount rate (real),0.08950000000000001,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.08950000000000001,0.4,lifecycle,-41.14023546503569,With MED
+Discount rate (real),0.08950000000000001,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.08950000000000001,0.5,lifecycle,-110.61990293029487,With MED
+Discount rate (real),0.09300000000000001,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.09300000000000001,0.4,lifecycle,-42.830010200166896,With MED
+Discount rate (real),0.09300000000000001,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.09300000000000001,0.5,lifecycle,-114.74926844080119,With MED
+Discount rate (real),0.0965,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.0965,0.4,lifecycle,-44.44336043878104,With MED
+Discount rate (real),0.0965,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.0965,0.5,lifecycle,-118.69187256026873,With MED
+Discount rate (real),0.1,0.4,capital,-122.79243000000002,With MED
+Discount rate (real),0.1,0.4,lifecycle,-45.984627555854615,With MED
+Discount rate (real),0.1,0.5,capital,-259.26605000000006,With MED
+Discount rate (real),0.1,0.5,lifecycle,-122.45832446856218,With MED
+Economic life,20.0,0.4,capital,-122.79243000000002,With MED
+Economic life,20.0,0.4,lifecycle,-36.62863082855068,With MED
+Economic life,20.0,0.5,capital,-259.26605000000006,With MED
+Economic life,20.0,0.5,lifecycle,-99.5947264996064,With MED
+Economic life,20.5,0.4,capital,-122.79243000000002,With MED
+Economic life,20.5,0.4,lifecycle,-35.87126387393897,With MED
+Economic life,20.5,0.5,capital,-259.26605000000006,With MED
+Economic life,20.5,0.5,lifecycle,-97.74392064001472,With MED
+Economic life,21.0,0.4,capital,-122.79243000000002,With MED
+Economic life,21.0,0.4,lifecycle,-35.13908960331838,With MED
+Economic life,21.0,0.5,capital,-259.26605000000006,With MED
+Economic life,21.0,0.5,lifecycle,-95.95467908140779,With MED
+Economic life,21.5,0.4,capital,-122.79243000000002,With MED
+Economic life,21.5,0.4,lifecycle,-34.431270019569126,With MED
+Economic life,21.5,0.5,capital,-259.26605000000006,With MED
+Economic life,21.5,0.5,lifecycle,-94.22495397898581,With MED
+Economic life,22.0,0.4,capital,-122.79243000000002,With MED
+Economic life,22.0,0.4,lifecycle,-33.746995000297545,With MED
+Economic life,22.0,0.5,capital,-259.26605000000006,With MED
+Economic life,22.0,0.5,lifecycle,-92.55276560645609,With MED
+Economic life,22.5,0.4,capital,-122.79243000000002,With MED
+Economic life,22.5,0.4,lifecycle,-33.08548137062536,With MED
+Economic life,22.5,0.5,capital,-259.26605000000006,With MED
+Economic life,22.5,0.5,lifecycle,-90.93620009017366,With MED
+Economic life,23.0,0.4,capital,-122.79243000000002,With MED
+Economic life,23.0,0.4,lifecycle,-32.44597200682023,With MED
+Economic life,23.0,0.5,capital,-259.26605000000006,With MED
+Economic life,23.0,0.5,lifecycle,-89.3734072186503,With MED
+Economic life,23.5,0.4,capital,-122.79243000000002,With MED
+Economic life,23.5,0.4,lifecycle,-31.82773496974329,With MED
+Economic life,23.5,0.5,capital,-259.26605000000006,With MED
+Economic life,23.5,0.5,lifecycle,-87.86259832492863,With MED
+Economic life,24.0,0.4,capital,-122.79243000000002,With MED
+Economic life,24.0,0.4,lifecycle,-31.230062667121615,With MED
+Economic life,24.0,0.5,capital,-259.26605000000006,With MED
+Economic life,24.0,0.5,lifecycle,-86.40204423939292,With MED
+Economic life,24.5,0.4,capital,-122.79243000000002,With MED
+Economic life,24.5,0.4,lifecycle,-30.652271043685346,With MED
+Economic life,24.5,0.5,capital,-259.26605000000006,With MED
+Economic life,24.5,0.5,lifecycle,-84.99007331068094,With MED
+Economic life,25.0,0.4,capital,-122.79243000000002,With MED
+Economic life,25.0,0.4,lifecycle,-30.093698798244475,With MED
+Economic life,25.0,0.5,capital,-259.26605000000006,With MED
+Economic life,25.0,0.5,lifecycle,-83.62506949242322,With MED
+Economic life,25.5,0.4,capital,-122.79243000000002,With MED
+Economic life,25.5,0.4,lifecycle,-29.553706626808776,With MED
+Economic life,25.5,0.5,capital,-259.26605000000006,With MED
+Economic life,25.5,0.5,lifecycle,-82.3054704936269,With MED
+Economic life,26.0,0.4,capital,-122.79243000000002,With MED
+Economic life,26.0,0.4,lifecycle,-29.031676490882717,With MED
+Economic life,26.0,0.5,capital,-259.26605000000006,With MED
+Economic life,26.0,0.5,lifecycle,-81.02976599058263,With MED
+Economic life,26.5,0.4,capital,-122.79243000000002,With MED
+Economic life,26.5,0.4,lifecycle,-28.52701091010158,With MED
+Economic life,26.5,0.5,capital,-259.26605000000006,With MED
+Economic life,26.5,0.5,lifecycle,-79.79649589824953,With MED
+Economic life,27.0,0.4,capital,-122.79243000000002,With MED
+Economic life,27.0,0.4,lifecycle,-28.039132278395073,With MED
+Economic life,27.0,0.5,capital,-259.26605000000006,With MED
+Economic life,27.0,0.5,lifecycle,-78.60424869914243,With MED
+Economic life,27.5,0.4,capital,-122.79243000000002,With MED
+Economic life,27.5,0.4,lifecycle,-27.56748220289876,With MED
+Economic life,27.5,0.5,capital,-259.26605000000006,With MED
+Economic life,27.5,0.5,lifecycle,-77.45165982780338,With MED
+Economic life,28.0,0.4,capital,-122.79243000000002,With MED
+Economic life,28.0,0.4,lifecycle,-27.11152086485521,With MED
+Economic life,28.0,0.5,capital,-259.26605000000006,With MED
+Economic life,28.0,0.5,lifecycle,-76.33741010901167,With MED
+Economic life,28.5,0.4,capital,-122.79243000000002,With MED
+Economic life,28.5,0.4,lifecycle,-26.67072640177446,With MED
+Economic life,28.5,0.5,capital,-259.26605000000006,With MED
+Economic life,28.5,0.5,lifecycle,-75.26022424794701,With MED
+Economic life,29.0,0.4,capital,-122.79243000000002,With MED
+Economic life,29.0,0.4,lifecycle,-26.244594310145033,With MED
+Economic life,29.0,0.5,capital,-259.26605000000006,With MED
+Economic life,29.0,0.5,lifecycle,-74.21886937057172,With MED
+Economic life,29.5,0.4,capital,-122.79243000000002,With MED
+Economic life,29.5,0.4,lifecycle,-25.83263686801348,With MED
+Economic life,29.5,0.5,capital,-259.26605000000006,With MED
+Economic life,29.5,0.5,lifecycle,-73.21215361256714,With MED
+Economic life,30.0,0.4,capital,-122.79243000000002,With MED
+Economic life,30.0,0.4,lifecycle,-25.434382576771043,With MED
+Economic life,30.0,0.5,capital,-259.26605000000006,With MED
+Economic life,30.0,0.5,lifecycle,-72.23892475520722,With MED
+Thermal availability,0.88,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.88,0.4,lifecycle,-32.3537211088115,With MED
+Thermal availability,0.88,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.88,0.5,lifecycle,-89.27512526884084,With MED
+Thermal availability,0.8835,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.8835,0.4,lifecycle,-31.9582172044623,With MED
+Thermal availability,0.8835,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.8835,0.5,lifecycle,-88.28636550796773,With MED
+Thermal availability,0.887,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.887,0.4,lifecycle,-31.562713300113103,With MED
+Thermal availability,0.887,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.887,0.5,lifecycle,-87.29760574709474,With MED
+Thermal availability,0.8905,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.8905,0.4,lifecycle,-31.167209395763905,With MED
+Thermal availability,0.8905,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.8905,0.5,lifecycle,-86.30884598622163,With MED
+Thermal availability,0.894,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.894,0.4,lifecycle,-30.771705491414593,With MED
+Thermal availability,0.894,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.894,0.5,lifecycle,-85.32008622534852,With MED
+Thermal availability,0.8975,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.8975,0.4,lifecycle,-30.37620158706534,With MED
+Thermal availability,0.8975,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.8975,0.5,lifecycle,-84.33132646447541,With MED
+Thermal availability,0.9,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.9,0.4,lifecycle,-30.093698798244475,With MED
+Thermal availability,0.9,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.9,0.5,lifecycle,-83.62506949242322,With MED
+Thermal availability,0.901,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.901,0.4,lifecycle,-29.98069768271614,With MED
+Thermal availability,0.901,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.901,0.5,lifecycle,-83.34256670360242,With MED
+Thermal availability,0.9045,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.9045,0.4,lifecycle,-29.585193778366943,With MED
+Thermal availability,0.9045,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.9045,0.5,lifecycle,-82.3538069427293,With MED
+Thermal availability,0.908,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.908,0.4,lifecycle,-29.189689874017745,With MED
+Thermal availability,0.908,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.908,0.5,lifecycle,-81.3650471818562,With MED
+Thermal availability,0.9115,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.9115,0.4,lifecycle,-28.79418596966849,With MED
+Thermal availability,0.9115,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.9115,0.5,lifecycle,-80.37628742098309,With MED
+Thermal availability,0.915,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.915,0.4,lifecycle,-28.398682065319235,With MED
+Thermal availability,0.915,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.915,0.5,lifecycle,-79.3875276601101,With MED
+Thermal availability,0.9185,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.9185,0.4,lifecycle,-28.00317816096998,With MED
+Thermal availability,0.9185,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.9185,0.5,lifecycle,-78.39876789923699,With MED
+Thermal availability,0.9219999999999999,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.9219999999999999,0.4,lifecycle,-27.607674256620783,With MED
+Thermal availability,0.9219999999999999,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.9219999999999999,0.5,lifecycle,-77.41000813836388,With MED
+Thermal availability,0.9255,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.9255,0.4,lifecycle,-27.212170352271585,With MED
+Thermal availability,0.9255,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.9255,0.5,lifecycle,-76.42124837749077,With MED
+Thermal availability,0.9289999999999999,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.9289999999999999,0.4,lifecycle,-26.81666644792233,With MED
+Thermal availability,0.9289999999999999,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.9289999999999999,0.5,lifecycle,-75.43248861661777,With MED
+Thermal availability,0.9325,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.9325,0.4,lifecycle,-26.421162543573075,With MED
+Thermal availability,0.9325,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.9325,0.5,lifecycle,-74.44372885574467,With MED
+Thermal availability,0.9359999999999999,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.9359999999999999,0.4,lifecycle,-26.025658639223877,With MED
+Thermal availability,0.9359999999999999,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.9359999999999999,0.5,lifecycle,-73.45496909487167,With MED
+Thermal availability,0.9395,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.9395,0.4,lifecycle,-25.630154734874623,With MED
+Thermal availability,0.9395,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.9395,0.5,lifecycle,-72.46620933399856,With MED
+Thermal availability,0.943,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.943,0.4,lifecycle,-25.234650830525425,With MED
+Thermal availability,0.943,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.943,0.5,lifecycle,-71.47744957312557,With MED
+Thermal availability,0.9464999999999999,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.9464999999999999,0.4,lifecycle,-24.83914692617617,With MED
+Thermal availability,0.9464999999999999,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.9464999999999999,0.5,lifecycle,-70.48868981225246,With MED
+Thermal availability,0.95,0.4,capital,-122.79243000000002,With MED
+Thermal availability,0.95,0.4,lifecycle,-24.443643021826972,With MED
+Thermal availability,0.95,0.5,capital,-259.26605000000006,With MED
+Thermal availability,0.95,0.5,lifecycle,-69.49993005137935,With MED
+Boiler efficiency (HHV),0.8,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.8,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.8,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.8,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.805,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.805,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.805,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.805,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.81,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.81,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.81,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.81,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.8150000000000001,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.8150000000000001,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.8150000000000001,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.8150000000000001,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.8200000000000001,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.8200000000000001,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.8200000000000001,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.8200000000000001,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.8250000000000001,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.8250000000000001,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.8250000000000001,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.8250000000000001,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.8300000000000001,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.8300000000000001,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.8300000000000001,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.8300000000000001,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.8350000000000001,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.8350000000000001,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.8350000000000001,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.8350000000000001,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.8400000000000001,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.8400000000000001,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.8400000000000001,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.8400000000000001,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.8450000000000001,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.8450000000000001,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.8450000000000001,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.8450000000000001,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.85,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.85,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.85,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.85,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.8500000000000001,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.8500000000000001,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.8500000000000001,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.8500000000000001,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.855,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.855,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.855,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.855,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.86,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.86,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.86,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.86,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.865,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.865,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.865,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.865,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.87,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.87,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.87,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.87,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.875,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.875,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.875,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.875,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.88,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.88,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.88,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.88,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.885,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.885,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.885,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.885,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.89,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.89,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.89,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.89,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.895,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.895,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.895,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.895,0.5,lifecycle,-83.62506949242322,With MED
+Boiler efficiency (HHV),0.9,0.4,capital,-122.79243000000002,With MED
+Boiler efficiency (HHV),0.9,0.4,lifecycle,-30.093698798244475,With MED
+Boiler efficiency (HHV),0.9,0.5,capital,-259.26605000000006,With MED
+Boiler efficiency (HHV),0.9,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,80.0,0.4,capital,-122.79243000000002,With MED
+Boiler capital,80.0,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,80.0,0.5,capital,-259.26605000000006,With MED
+Boiler capital,80.0,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,84.5,0.4,capital,-122.79243000000002,With MED
+Boiler capital,84.5,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,84.5,0.5,capital,-259.26605000000006,With MED
+Boiler capital,84.5,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,89.0,0.4,capital,-122.79243000000002,With MED
+Boiler capital,89.0,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,89.0,0.5,capital,-259.26605000000006,With MED
+Boiler capital,89.0,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,93.5,0.4,capital,-122.79243000000002,With MED
+Boiler capital,93.5,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,93.5,0.5,capital,-259.26605000000006,With MED
+Boiler capital,93.5,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,98.0,0.4,capital,-122.79243000000002,With MED
+Boiler capital,98.0,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,98.0,0.5,capital,-259.26605000000006,With MED
+Boiler capital,98.0,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,102.5,0.4,capital,-122.79243000000002,With MED
+Boiler capital,102.5,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,102.5,0.5,capital,-259.26605000000006,With MED
+Boiler capital,102.5,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,107.0,0.4,capital,-122.79243000000002,With MED
+Boiler capital,107.0,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,107.0,0.5,capital,-259.26605000000006,With MED
+Boiler capital,107.0,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,111.5,0.4,capital,-122.79243000000002,With MED
+Boiler capital,111.5,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,111.5,0.5,capital,-259.26605000000006,With MED
+Boiler capital,111.5,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,116.0,0.4,capital,-122.79243000000002,With MED
+Boiler capital,116.0,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,116.0,0.5,capital,-259.26605000000006,With MED
+Boiler capital,116.0,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,120.0,0.4,capital,-122.79243000000002,With MED
+Boiler capital,120.0,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,120.0,0.5,capital,-259.26605000000006,With MED
+Boiler capital,120.0,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,120.5,0.4,capital,-122.79243000000002,With MED
+Boiler capital,120.5,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,120.5,0.5,capital,-259.26605000000006,With MED
+Boiler capital,120.5,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,125.0,0.4,capital,-122.79243000000002,With MED
+Boiler capital,125.0,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,125.0,0.5,capital,-259.26605000000006,With MED
+Boiler capital,125.0,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,129.5,0.4,capital,-122.79243000000002,With MED
+Boiler capital,129.5,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,129.5,0.5,capital,-259.26605000000006,With MED
+Boiler capital,129.5,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,134.0,0.4,capital,-122.79243000000002,With MED
+Boiler capital,134.0,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,134.0,0.5,capital,-259.26605000000006,With MED
+Boiler capital,134.0,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,138.5,0.4,capital,-122.79243000000002,With MED
+Boiler capital,138.5,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,138.5,0.5,capital,-259.26605000000006,With MED
+Boiler capital,138.5,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,143.0,0.4,capital,-122.79243000000002,With MED
+Boiler capital,143.0,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,143.0,0.5,capital,-259.26605000000006,With MED
+Boiler capital,143.0,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,147.5,0.4,capital,-122.79243000000002,With MED
+Boiler capital,147.5,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,147.5,0.5,capital,-259.26605000000006,With MED
+Boiler capital,147.5,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,152.0,0.4,capital,-122.79243000000002,With MED
+Boiler capital,152.0,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,152.0,0.5,capital,-259.26605000000006,With MED
+Boiler capital,152.0,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,156.5,0.4,capital,-122.79243000000002,With MED
+Boiler capital,156.5,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,156.5,0.5,capital,-259.26605000000006,With MED
+Boiler capital,156.5,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,161.0,0.4,capital,-122.79243000000002,With MED
+Boiler capital,161.0,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,161.0,0.5,capital,-259.26605000000006,With MED
+Boiler capital,161.0,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,165.5,0.4,capital,-122.79243000000002,With MED
+Boiler capital,165.5,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,165.5,0.5,capital,-259.26605000000006,With MED
+Boiler capital,165.5,0.5,lifecycle,-83.62506949242322,With MED
+Boiler capital,170.0,0.4,capital,-122.79243000000002,With MED
+Boiler capital,170.0,0.4,lifecycle,-30.093698798244475,With MED
+Boiler capital,170.0,0.5,capital,-259.26605000000006,With MED
+Boiler capital,170.0,0.5,lifecycle,-83.62506949242322,With MED
+SWRO energy,2.8,0.4,capital,-122.79243000000002,With MED
+SWRO energy,2.8,0.4,lifecycle,-20.406808613648195,With MED
+SWRO energy,2.8,0.5,capital,-259.26605000000006,With MED
+SWRO energy,2.8,0.5,lifecycle,-59.40784403093244,With MED
+SWRO energy,2.9299999999999997,0.4,capital,-122.79243000000002,With MED
+SWRO energy,2.9299999999999997,0.4,lifecycle,-22.205802505073166,With MED
+SWRO energy,2.9299999999999997,0.5,capital,-259.26605000000006,With MED
+SWRO energy,2.9299999999999997,0.5,lifecycle,-63.90532875949509,With MED
+SWRO energy,3.06,0.4,capital,-122.79243000000002,With MED
+SWRO energy,3.06,0.4,lifecycle,-24.004796396498193,With MED
+SWRO energy,3.06,0.5,capital,-259.26605000000006,With MED
+SWRO energy,3.06,0.5,lifecycle,-68.40281348805752,With MED
+SWRO energy,3.19,0.4,capital,-122.79243000000002,With MED
+SWRO energy,3.19,0.4,lifecycle,-25.803790287923277,With MED
+SWRO energy,3.19,0.5,capital,-259.26605000000006,With MED
+SWRO energy,3.19,0.5,lifecycle,-72.90029821662017,With MED
+SWRO energy,3.32,0.4,capital,-122.79243000000002,With MED
+SWRO energy,3.32,0.4,lifecycle,-27.602784179348305,With MED
+SWRO energy,3.32,0.5,capital,-259.26605000000006,With MED
+SWRO energy,3.32,0.5,lifecycle,-77.39778294518271,With MED
+SWRO energy,3.45,0.4,capital,-122.79243000000002,With MED
+SWRO energy,3.45,0.4,lifecycle,-29.40177807077339,With MED
+SWRO energy,3.45,0.5,capital,-259.26605000000006,With MED
+SWRO energy,3.45,0.5,lifecycle,-81.89526767374537,With MED
+SWRO energy,3.5,0.4,capital,-122.79243000000002,With MED
+SWRO energy,3.5,0.4,lifecycle,-30.093698798244475,With MED
+SWRO energy,3.5,0.5,capital,-259.26605000000006,With MED
+SWRO energy,3.5,0.5,lifecycle,-83.62506949242322,With MED
+SWRO energy,3.58,0.4,capital,-122.79243000000002,With MED
+SWRO energy,3.58,0.4,lifecycle,-31.20077196219836,With MED
+SWRO energy,3.58,0.5,capital,-259.26605000000006,With MED
+SWRO energy,3.58,0.5,lifecycle,-86.39275240230779,With MED
+SWRO energy,3.71,0.4,capital,-122.79243000000002,With MED
+SWRO energy,3.71,0.4,lifecycle,-32.99976585362339,With MED
+SWRO energy,3.71,0.5,capital,-259.26605000000006,With MED
+SWRO energy,3.71,0.5,lifecycle,-90.89023713087045,With MED
+SWRO energy,3.84,0.4,capital,-122.79243000000002,With MED
+SWRO energy,3.84,0.4,lifecycle,-34.798759745048415,With MED
+SWRO energy,3.84,0.5,capital,-259.26605000000006,With MED
+SWRO energy,3.84,0.5,lifecycle,-95.3877218594331,With MED
+SWRO energy,3.97,0.4,capital,-122.79243000000002,With MED
+SWRO energy,3.97,0.4,lifecycle,-36.59775363647344,With MED
+SWRO energy,3.97,0.5,capital,-259.26605000000006,With MED
+SWRO energy,3.97,0.5,lifecycle,-99.88520658799564,With MED
+SWRO energy,4.1,0.4,capital,-122.79243000000002,With MED
+SWRO energy,4.1,0.4,lifecycle,-38.39674752789847,With MED
+SWRO energy,4.1,0.5,capital,-259.26605000000006,With MED
+SWRO energy,4.1,0.5,lifecycle,-104.38269131655818,With MED
+SWRO energy,4.23,0.4,capital,-122.79243000000002,With MED
+SWRO energy,4.23,0.4,lifecycle,-40.195741419323554,With MED
+SWRO energy,4.23,0.5,capital,-259.26605000000006,With MED
+SWRO energy,4.23,0.5,lifecycle,-108.88017604512083,With MED
+SWRO energy,4.36,0.4,capital,-122.79243000000002,With MED
+SWRO energy,4.36,0.4,lifecycle,-41.99473531074858,With MED
+SWRO energy,4.36,0.5,capital,-259.26605000000006,With MED
+SWRO energy,4.36,0.5,lifecycle,-113.37766077368337,With MED
+SWRO energy,4.49,0.4,capital,-122.79243000000002,With MED
+SWRO energy,4.49,0.4,lifecycle,-43.79372920217361,With MED
+SWRO energy,4.49,0.5,capital,-259.26605000000006,With MED
+SWRO energy,4.49,0.5,lifecycle,-117.87514550224591,With MED
+SWRO energy,4.62,0.4,capital,-122.79243000000002,With MED
+SWRO energy,4.62,0.4,lifecycle,-45.592723093598636,With MED
+SWRO energy,4.62,0.5,capital,-259.26605000000006,With MED
+SWRO energy,4.62,0.5,lifecycle,-122.37263023080857,With MED
+SWRO energy,4.75,0.4,capital,-122.79243000000002,With MED
+SWRO energy,4.75,0.4,lifecycle,-47.391716985023606,With MED
+SWRO energy,4.75,0.5,capital,-259.26605000000006,With MED
+SWRO energy,4.75,0.5,lifecycle,-126.87011495937111,With MED
+SWRO energy,4.880000000000001,0.4,capital,-122.79243000000002,With MED
+SWRO energy,4.880000000000001,0.4,lifecycle,-49.19071087644869,With MED
+SWRO energy,4.880000000000001,0.5,capital,-259.26605000000006,With MED
+SWRO energy,4.880000000000001,0.5,lifecycle,-131.36759968793376,With MED
+SWRO energy,5.01,0.4,capital,-122.79243000000002,With MED
+SWRO energy,5.01,0.4,lifecycle,-50.989704767873775,With MED
+SWRO energy,5.01,0.5,capital,-259.26605000000006,With MED
+SWRO energy,5.01,0.5,lifecycle,-135.8650844164963,With MED
+SWRO energy,5.140000000000001,0.4,capital,-122.79243000000002,With MED
+SWRO energy,5.140000000000001,0.4,lifecycle,-52.7886986592988,With MED
+SWRO energy,5.140000000000001,0.5,capital,-259.26605000000006,With MED
+SWRO energy,5.140000000000001,0.5,lifecycle,-140.36256914505896,With MED
+SWRO energy,5.2700000000000005,0.4,capital,-122.79243000000002,With MED
+SWRO energy,5.2700000000000005,0.4,lifecycle,-54.58769255072377,With MED
+SWRO energy,5.2700000000000005,0.5,capital,-259.26605000000006,With MED
+SWRO energy,5.2700000000000005,0.5,lifecycle,-144.8600538736215,With MED
+SWRO energy,5.4,0.4,capital,-122.79243000000002,With MED
+SWRO energy,5.4,0.4,lifecycle,-56.483801287647964,With MED
+SWRO energy,5.4,0.5,capital,-259.26605000000006,With MED
+SWRO energy,5.4,0.5,lifecycle,-149.35753860218415,With MED
+MED electricity,1.2,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.2,0.4,lifecycle,-38.39674752789847,With MED
+MED electricity,1.2,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.2,0.5,lifecycle,-104.38269131655818,With MED
+MED electricity,1.265,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.265,0.4,lifecycle,-37.497250582185984,With MED
+MED electricity,1.265,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.265,0.5,lifecycle,-102.13394895227702,With MED
+MED electricity,1.33,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.33,0.4,lifecycle,-36.59775363647344,With MED
+MED electricity,1.33,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.33,0.5,lifecycle,-99.88520658799564,With MED
+MED electricity,1.395,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.395,0.4,lifecycle,-35.69825669076096,With MED
+MED electricity,1.395,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.395,0.5,lifecycle,-97.63646422371437,With MED
+MED electricity,1.46,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.46,0.4,lifecycle,-34.798759745048415,With MED
+MED electricity,1.46,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.46,0.5,lifecycle,-95.3877218594331,With MED
+MED electricity,1.525,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.525,0.4,lifecycle,-33.89926279933587,With MED
+MED electricity,1.525,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.525,0.5,lifecycle,-93.13897949515183,With MED
+MED electricity,1.5899999999999999,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.5899999999999999,0.4,lifecycle,-32.99976585362339,With MED
+MED electricity,1.5899999999999999,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.5899999999999999,0.5,lifecycle,-90.89023713087045,With MED
+MED electricity,1.655,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.655,0.4,lifecycle,-32.1002689079109,With MED
+MED electricity,1.655,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.655,0.5,lifecycle,-88.64149476658918,With MED
+MED electricity,1.72,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.72,0.4,lifecycle,-31.20077196219836,With MED
+MED electricity,1.72,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.72,0.5,lifecycle,-86.39275240230779,With MED
+MED electricity,1.785,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.785,0.4,lifecycle,-30.301275016485818,With MED
+MED electricity,1.785,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.785,0.5,lifecycle,-84.14401003802664,With MED
+MED electricity,1.8,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.8,0.4,lifecycle,-30.093698798244475,With MED
+MED electricity,1.8,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.8,0.5,lifecycle,-83.62506949242322,With MED
+MED electricity,1.85,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.85,0.4,lifecycle,-29.40177807077339,With MED
+MED electricity,1.85,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.85,0.5,lifecycle,-81.89526767374537,With MED
+MED electricity,1.915,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.915,0.4,lifecycle,-28.50228112506079,With MED
+MED electricity,1.915,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.915,0.5,lifecycle,-79.6465253094641,With MED
+MED electricity,1.98,0.4,capital,-122.79243000000002,With MED
+MED electricity,1.98,0.4,lifecycle,-27.60278417934836,With MED
+MED electricity,1.98,0.5,capital,-259.26605000000006,With MED
+MED electricity,1.98,0.5,lifecycle,-77.39778294518283,With MED
+MED electricity,2.045,0.4,capital,-122.79243000000002,With MED
+MED electricity,2.045,0.4,lifecycle,-26.703287233635763,With MED
+MED electricity,2.045,0.5,capital,-259.26605000000006,With MED
+MED electricity,2.045,0.5,lifecycle,-75.14904058090144,With MED
+MED electricity,2.11,0.4,capital,-122.79243000000002,With MED
+MED electricity,2.11,0.4,lifecycle,-25.803790287923277,With MED
+MED electricity,2.11,0.5,capital,-259.26605000000006,With MED
+MED electricity,2.11,0.5,lifecycle,-72.90029821662017,With MED
+MED electricity,2.175,0.4,capital,-122.79243000000002,With MED
+MED electricity,2.175,0.4,lifecycle,-24.904293342210792,With MED
+MED electricity,2.175,0.5,capital,-259.26605000000006,With MED
+MED electricity,2.175,0.5,lifecycle,-70.6515558523389,With MED
+MED electricity,2.24,0.4,capital,-122.79243000000002,With MED
+MED electricity,2.24,0.4,lifecycle,-24.004796396498193,With MED
+MED electricity,2.24,0.5,capital,-259.26605000000006,With MED
+MED electricity,2.24,0.5,lifecycle,-68.40281348805752,With MED
+MED electricity,2.3049999999999997,0.4,capital,-122.79243000000002,With MED
+MED electricity,2.3049999999999997,0.4,lifecycle,-23.105299450785765,With MED
+MED electricity,2.3049999999999997,0.5,capital,-259.26605000000006,With MED
+MED electricity,2.3049999999999997,0.5,lifecycle,-66.15407112377625,With MED
+MED electricity,2.37,0.4,capital,-122.79243000000002,With MED
+MED electricity,2.37,0.4,lifecycle,-22.205802505073166,With MED
+MED electricity,2.37,0.5,capital,-259.26605000000006,With MED
+MED electricity,2.37,0.5,lifecycle,-63.90532875949509,With MED
+MED electricity,2.435,0.4,capital,-122.79243000000002,With MED
+MED electricity,2.435,0.4,lifecycle,-21.30630555936068,With MED
+MED electricity,2.435,0.5,capital,-259.26605000000006,With MED
+MED electricity,2.435,0.5,lifecycle,-61.65658639521371,With MED
+MED electricity,2.5,0.4,capital,-122.79243000000002,With MED
+MED electricity,2.5,0.4,lifecycle,-20.406808613648195,With MED
+MED electricity,2.5,0.5,capital,-259.26605000000006,With MED
+MED electricity,2.5,0.5,lifecycle,-59.40784403093244,With MED
+Fixed O&M,0.015,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.015,0.4,lifecycle,-31.70377999196006,With MED
+Fixed O&M,0.015,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.015,0.5,lifecycle,-87.39698184633289,With MED
+Fixed O&M,0.01625,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.01625,0.4,lifecycle,-31.30125969353128,With MED
+Fixed O&M,0.01625,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.01625,0.5,lifecycle,-86.4540037578555,With MED
+Fixed O&M,0.017499999999999998,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.017499999999999998,0.4,lifecycle,-30.898739395102325,With MED
+Fixed O&M,0.017499999999999998,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.017499999999999998,0.5,lifecycle,-85.511025669378,With MED
+Fixed O&M,0.01875,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.01875,0.4,lifecycle,-30.49621909667343,With MED
+Fixed O&M,0.01875,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.01875,0.5,lifecycle,-84.56804758090061,With MED
+Fixed O&M,0.02,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.02,0.4,lifecycle,-30.093698798244475,With MED
+Fixed O&M,0.02,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.02,0.5,lifecycle,-83.62506949242322,With MED
+Fixed O&M,0.021249999999999998,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.021249999999999998,0.4,lifecycle,-29.691178499815692,With MED
+Fixed O&M,0.021249999999999998,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.021249999999999998,0.5,lifecycle,-82.68209140394595,With MED
+Fixed O&M,0.0225,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.0225,0.4,lifecycle,-29.28865820138668,With MED
+Fixed O&M,0.0225,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.0225,0.5,lifecycle,-81.73911331546856,With MED
+Fixed O&M,0.02375,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.02375,0.4,lifecycle,-28.88613790295784,With MED
+Fixed O&M,0.02375,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.02375,0.5,lifecycle,-80.79613522699105,With MED
+Fixed O&M,0.025,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.025,0.4,lifecycle,-28.483617604528945,With MED
+Fixed O&M,0.025,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.025,0.5,lifecycle,-79.85315713851367,With MED
+Fixed O&M,0.02625,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.02625,0.4,lifecycle,-28.081097306100105,With MED
+Fixed O&M,0.02625,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.02625,0.5,lifecycle,-78.91017905003639,With MED
+Fixed O&M,0.0275,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.0275,0.4,lifecycle,-27.678577007671095,With MED
+Fixed O&M,0.0275,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.0275,0.5,lifecycle,-77.96720096155889,With MED
+Fixed O&M,0.028749999999999998,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.028749999999999998,0.4,lifecycle,-27.27605670924237,With MED
+Fixed O&M,0.028749999999999998,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.028749999999999998,0.5,lifecycle,-77.0242228730815,With MED
+Fixed O&M,0.03,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.03,0.4,lifecycle,-26.8735364108133,With MED
+Fixed O&M,0.03,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.03,0.5,lifecycle,-76.08124478460422,With MED
+Fixed O&M,0.03125,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.03125,0.4,lifecycle,-26.47101611238452,With MED
+Fixed O&M,0.03125,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.03125,0.5,lifecycle,-75.1382666961266,With MED
+Fixed O&M,0.0325,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.0325,0.4,lifecycle,-26.068495813955565,With MED
+Fixed O&M,0.0325,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.0325,0.5,lifecycle,-74.19528860764922,With MED
+Fixed O&M,0.03375,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.03375,0.4,lifecycle,-25.665975515526668,With MED
+Fixed O&M,0.03375,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.03375,0.5,lifecycle,-73.25231051917194,With MED
+Fixed O&M,0.035,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.035,0.4,lifecycle,-25.26345521709777,With MED
+Fixed O&M,0.035,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.035,0.5,lifecycle,-72.30933243069444,With MED
+Fixed O&M,0.036250000000000004,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.036250000000000004,0.4,lifecycle,-24.86093491866893,With MED
+Fixed O&M,0.036250000000000004,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.036250000000000004,0.5,lifecycle,-71.36635434221705,With MED
+Fixed O&M,0.0375,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.0375,0.4,lifecycle,-24.458414620240035,With MED
+Fixed O&M,0.0375,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.0375,0.5,lifecycle,-70.42337625373978,With MED
+Fixed O&M,0.03875,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.03875,0.4,lifecycle,-24.055894321811138,With MED
+Fixed O&M,0.03875,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.03875,0.5,lifecycle,-69.48039816526216,With MED
+Fixed O&M,0.04,0.4,capital,-122.79243000000002,With MED
+Fixed O&M,0.04,0.4,lifecycle,-23.653374023382185,With MED
+Fixed O&M,0.04,0.5,capital,-259.26605000000006,With MED
+Fixed O&M,0.04,0.5,lifecycle,-68.537420076785,With MED
+Storage O&M,0.005,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.005,0.4,lifecycle,-7.4391330997192995,With MED
+Storage O&M,0.005,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.005,0.5,lifecycle,-34.017286632830405,With MED
+Storage O&M,0.00575,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.00575,0.4,lifecycle,-8.571861384645615,With MED
+Storage O&M,0.00575,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.00575,0.5,lifecycle,-35.905167107707484,With MED
+Storage O&M,0.006500000000000001,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.006500000000000001,0.4,lifecycle,-9.704589669571817,With MED
+Storage O&M,0.006500000000000001,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.006500000000000001,0.5,lifecycle,-37.79304758258468,With MED
+Storage O&M,0.00725,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.00725,0.4,lifecycle,-10.837317954498076,With MED
+Storage O&M,0.00725,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.00725,0.5,lifecycle,-39.68092805746164,With MED
+Storage O&M,0.008,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.008,0.4,lifecycle,-11.970046239424391,With MED
+Storage O&M,0.008,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.008,0.5,lifecycle,-41.568808532338835,With MED
+Storage O&M,0.00875,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.00875,0.4,lifecycle,-13.102774524350593,With MED
+Storage O&M,0.00875,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.00875,0.5,lifecycle,-43.4566890072158,With MED
+Storage O&M,0.009500000000000001,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.009500000000000001,0.4,lifecycle,-14.235502809276795,With MED
+Storage O&M,0.009500000000000001,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.009500000000000001,0.5,lifecycle,-45.34456948209288,With MED
+Storage O&M,0.01025,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.01025,0.4,lifecycle,-15.36823109420311,With MED
+Storage O&M,0.01025,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.01025,0.5,lifecycle,-47.232449956970186,With MED
+Storage O&M,0.011,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.011,0.4,lifecycle,-16.500959379129313,With MED
+Storage O&M,0.011,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.011,0.5,lifecycle,-49.643220944635345,With MED
+Storage O&M,0.01175,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.01175,0.4,lifecycle,-17.63368766405563,With MED
+Storage O&M,0.01175,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.01175,0.5,lifecycle,-52.475041656951134,With MED
+Storage O&M,0.0125,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.0125,0.4,lifecycle,-18.766415948981944,With MED
+Storage O&M,0.0125,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.0125,0.5,lifecycle,-55.306862369266696,With MED
+Storage O&M,0.013250000000000001,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.013250000000000001,0.4,lifecycle,-19.899144233908146,With MED
+Storage O&M,0.013250000000000001,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.013250000000000001,0.5,lifecycle,-58.13868308158237,With MED
+Storage O&M,0.014000000000000002,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.014000000000000002,0.4,lifecycle,-21.031872518834405,With MED
+Storage O&M,0.014000000000000002,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.014000000000000002,0.5,lifecycle,-60.97050379389805,With MED
+Storage O&M,0.01475,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.01475,0.4,lifecycle,-22.164600803760777,With MED
+Storage O&M,0.01475,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.01475,0.5,lifecycle,-63.80232450621361,With MED
+Storage O&M,0.0155,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.0155,0.4,lifecycle,-23.29732908868698,With MED
+Storage O&M,0.0155,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.0155,0.5,lifecycle,-66.6341452185294,With MED
+Storage O&M,0.01625,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.01625,0.4,lifecycle,-24.430057373613238,With MED
+Storage O&M,0.01625,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.01625,0.5,lifecycle,-69.46596593084496,With MED
+Storage O&M,0.017,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.017,0.4,lifecycle,-25.562785658539497,With MED
+Storage O&M,0.017,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.017,0.5,lifecycle,-72.29778664316075,With MED
+Storage O&M,0.017750000000000002,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.017750000000000002,0.4,lifecycle,-26.695513943465755,With MED
+Storage O&M,0.017750000000000002,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.017750000000000002,0.5,lifecycle,-75.12960735547642,With MED
+Storage O&M,0.0185,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.0185,0.4,lifecycle,-27.828242228392014,With MED
+Storage O&M,0.0185,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.0185,0.5,lifecycle,-77.96142806779187,With MED
+Storage O&M,0.01925,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.01925,0.4,lifecycle,-28.960970513318216,With MED
+Storage O&M,0.01925,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.01925,0.5,lifecycle,-80.79324878010755,With MED
+Storage O&M,0.02,0.4,capital,-122.79243000000002,With MED
+Storage O&M,0.02,0.4,lifecycle,-30.093698798244475,With MED
+Storage O&M,0.02,0.5,capital,-259.26605000000006,With MED
+Storage O&M,0.02,0.5,lifecycle,-83.62506949242322,With MED
+DAF + UF running cost,0.01,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.01,0.4,lifecycle,-27.063038822949864,With MED
+DAF + UF running cost,0.01,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.01,0.5,lifecycle,-74.5330895665395,With MED
+DAF + UF running cost,0.0125,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.0125,0.4,lifecycle,-27.820703816773573,With MED
+DAF + UF running cost,0.0125,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.0125,0.5,lifecycle,-76.80608454801052,With MED
+DAF + UF running cost,0.015,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.015,0.4,lifecycle,-28.578368810597226,With MED
+DAF + UF running cost,0.015,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.015,0.5,lifecycle,-79.0790795294813,With MED
+DAF + UF running cost,0.017499999999999998,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.017499999999999998,0.4,lifecycle,-29.336033804420936,With MED
+DAF + UF running cost,0.017499999999999998,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.017499999999999998,0.5,lifecycle,-81.35207451095232,With MED
+DAF + UF running cost,0.019999999999999997,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.019999999999999997,0.4,lifecycle,-30.093698798244475,With MED
+DAF + UF running cost,0.019999999999999997,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.019999999999999997,0.5,lifecycle,-83.62506949242322,With MED
+DAF + UF running cost,0.02,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.02,0.4,lifecycle,-30.093698798244475,With MED
+DAF + UF running cost,0.02,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.02,0.5,lifecycle,-83.62506949242322,With MED
+DAF + UF running cost,0.0225,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.0225,0.4,lifecycle,-30.851363792068184,With MED
+DAF + UF running cost,0.0225,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.0225,0.5,lifecycle,-85.89806447389412,With MED
+DAF + UF running cost,0.024999999999999998,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.024999999999999998,0.4,lifecycle,-31.609028785891894,With MED
+DAF + UF running cost,0.024999999999999998,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.024999999999999998,0.5,lifecycle,-88.17105945536525,With MED
+DAF + UF running cost,0.027499999999999997,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.027499999999999997,0.4,lifecycle,-32.36669377971549,With MED
+DAF + UF running cost,0.027499999999999997,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.027499999999999997,0.5,lifecycle,-90.44405443683615,With MED
+DAF + UF running cost,0.03,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.03,0.4,lifecycle,-33.124358773539086,With MED
+DAF + UF running cost,0.03,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.03,0.5,lifecycle,-92.71704941830706,With MED
+DAF + UF running cost,0.032499999999999994,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.032499999999999994,0.4,lifecycle,-33.882023767362796,With MED
+DAF + UF running cost,0.032499999999999994,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.032499999999999994,0.5,lifecycle,-94.99004439977796,With MED
+DAF + UF running cost,0.034999999999999996,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.034999999999999996,0.4,lifecycle,-34.63968876118645,With MED
+DAF + UF running cost,0.034999999999999996,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.034999999999999996,0.5,lifecycle,-97.26303938124897,With MED
+DAF + UF running cost,0.0375,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.0375,0.4,lifecycle,-35.3973537550101,With MED
+DAF + UF running cost,0.0375,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.0375,0.5,lifecycle,-99.53603436271999,With MED
+DAF + UF running cost,0.039999999999999994,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.039999999999999994,0.4,lifecycle,-36.1550187488337,With MED
+DAF + UF running cost,0.039999999999999994,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.039999999999999994,0.5,lifecycle,-101.809029344191,With MED
+DAF + UF running cost,0.042499999999999996,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.042499999999999996,0.4,lifecycle,-37.50127465503016,With MED
+DAF + UF running cost,0.042499999999999996,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.042499999999999996,0.5,lifecycle,-104.0820243256619,With MED
+DAF + UF running cost,0.045,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.045,0.4,lifecycle,-39.77426963650112,With MED
+DAF + UF running cost,0.045,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.045,0.5,lifecycle,-106.35501930713292,With MED
+DAF + UF running cost,0.047499999999999994,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.047499999999999994,0.4,lifecycle,-42.04726461797202,With MED
+DAF + UF running cost,0.047499999999999994,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.047499999999999994,0.5,lifecycle,-108.62801428860382,With MED
+DAF + UF running cost,0.049999999999999996,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.049999999999999996,0.4,lifecycle,-44.32025959944298,With MED
+DAF + UF running cost,0.049999999999999996,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.049999999999999996,0.5,lifecycle,-110.90100927007472,With MED
+DAF + UF running cost,0.0525,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.0525,0.4,lifecycle,-46.59325458091405,With MED
+DAF + UF running cost,0.0525,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.0525,0.5,lifecycle,-113.17400425154585,With MED
+DAF + UF running cost,0.05499999999999999,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.05499999999999999,0.4,lifecycle,-48.866249562384894,With MED
+DAF + UF running cost,0.05499999999999999,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.05499999999999999,0.5,lifecycle,-115.44699923301664,With MED
+DAF + UF running cost,0.057499999999999996,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.057499999999999996,0.4,lifecycle,-51.139244543855796,With MED
+DAF + UF running cost,0.057499999999999996,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.057499999999999996,0.5,lifecycle,-117.71999421448754,With MED
+DAF + UF running cost,0.06,0.4,capital,-122.79243000000002,With MED
+DAF + UF running cost,0.06,0.4,lifecycle,-53.41223952532687,With MED
+DAF + UF running cost,0.06,0.5,capital,-259.26605000000006,With MED
+DAF + UF running cost,0.06,0.5,lifecycle,-119.99298919595844,With MED
