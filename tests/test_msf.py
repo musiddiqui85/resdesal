@@ -24,9 +24,10 @@ def test_msf_options_replace_ro():
 
 
 def test_msf_boiler_and_energy():
-    # 0.111 t/m³ × 2.30 GJ/t / 0.90 = 3.29 kW of fuel per m³/d, at 120 USD/kW
-    assert ec.boiler_capex("msf") == pytest.approx(394.4, abs=0.5)
-    assert ec.boiler_capex() == pytest.approx(404.4, abs=0.5)  # MED unchanged (X2)
+    # 0.111 t/m³ × 2.30 GJ/t / 0.85 = 3.48 kW of fuel per m³/d, at 120 USD/kW (2023 US$)
+    assert ec.BOILER_USD_PER_KW == 120.0
+    assert ec.boiler_capex("msf") == pytest.approx(417.6, abs=0.5)
+    assert ec.boiler_capex() == pytest.approx(428.2, abs=0.5)  # MED (X2)
     assert ec.med_energy_premium("ccgt", tech="msf") > ec.med_energy_premium("ccgt")
 
 

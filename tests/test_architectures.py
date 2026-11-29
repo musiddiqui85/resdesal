@@ -5,7 +5,7 @@ import pytest
 
 from resdesal import GCRP600, Outage, critical_deficit, simulate
 from resdesal import economics as ec
-from resdesal.architectures import MAX_SHARE, HAZARDS, build, combine, option_sigma
+from resdesal.architectures import A_MED, MAX_SHARE, HAZARDS, build, combine, option_sigma
 from resdesal.montecarlo import evaluate, max_shortfall, run, sample_inputs
 
 P = GCRP600
@@ -53,7 +53,7 @@ def test_option_sigmas():
     bloom, oil = HAZARDS["severe_bloom"], HAZARDS["oil"]
     assert option_sigma(build("A0"), bloom, DC) == 0.0
     assert option_sigma(build("A2", 0.4), bloom, DC) == pytest.approx(MAX_SHARE["A2"] * P.capacity * 0.95 / DC)  # capped
-    assert option_sigma(build("A5"), bloom, DC) == pytest.approx(0.4 * P.capacity * 0.92 / DC)
+    assert option_sigma(build("A5"), bloom, DC) == pytest.approx(0.4 * P.capacity * A_MED / DC)
     assert option_sigma(build("A5"), oil, DC) == 0.0  # shares the open intake
     assert option_sigma(build("A4"), HAZARDS["ccgt_trip"], DC) == pytest.approx(0.6 * P.capacity * 0.95 / DC)
     for key in ("A0", "A1", "A2", "A3", "A4", "A5"):
@@ -94,6 +94,6 @@ def test_common_random_numbers_and_ordering():
 
 def test_economics():
     assert ec.annuity_factor() == pytest.approx(11.654, abs=1e-3)
-    assert ec.boiler_fuel_cost() == pytest.approx(0.593, abs=1e-3)
+    assert ec.boiler_fuel_cost() == pytest.approx(0.628, abs=1e-3)  # 0.85 HHV boiler efficiency
     m = ec.Measure("x", 1000.0, 0.5)
     assert m.capex_per_surviving() == 2000.0 == m.lifecycle_per_surviving()

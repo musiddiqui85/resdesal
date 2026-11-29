@@ -57,14 +57,16 @@ def test_recovery_deficit():
 
 
 def test_breakeven_range_matches_outline():
-    assert breakeven_duration(1_100, 200) == pytest.approx(5.5)
-    assert breakeven_duration(2_300, 160) == pytest.approx(14.375)
-    assert breakeven_duration(COSTS.med_capex, COSTS.storage_capex) == pytest.approx(7.78, abs=0.01)
+    # 2023 US$: SWRO 1,449, MED 2,062 and the top of the MED range 3,388 (1,083, 1,400 and 2,300 in their source years)
+    assert (COSTS.swro_capex, COSTS.med_capex, COSTS.med_capex_range[1]) == (1_449.0, 2_062.0, 3_388.0)
+    assert breakeven_duration(COSTS.swro_capex, 200) == pytest.approx(7.245)
+    assert breakeven_duration(COSTS.med_capex_range[1], 160) == pytest.approx(21.175)
+    assert breakeven_duration(COSTS.med_capex, COSTS.storage_capex) == pytest.approx(11.46, abs=0.01)
 
 
 @pytest.mark.parametrize(
     "duration, storage_usd, capacity_usd",
-    [(55.0, 2.268e9, 0.3207e9), (12.0, 0.4104e9, 0.266e9)],
+    [(55.0, 2.268e9, 0.4724e9), (12.0, 0.4104e9, 0.3918e9)],  # capacity at 2,062 USD per m³/d (2023 US$)
 )
 def test_cover_costs_match_outline(duration, storage_usd, capacity_usd):
     c = cover_cost(duration, S0, DC, COSTS.med_capex, COSTS.storage_capex)

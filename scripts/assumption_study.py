@@ -27,20 +27,22 @@ from __future__ import annotations
 
 import csv
 import dataclasses
+import inspect
 import math
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
+from scipy.stats import norm
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from design_study import FAMILY, MED_MAX, MSF_MAX, MSF_UNIT, STORAGE_DAYS, TARGET_HAZARDS, TRAIN, costs, family, option_for  # noqa: E402
 from run_studies import N_DRAWS, OUT, P, SEED  # noqa: E402
 
 from resdesal import economics as ec  # noqa: E402
-from resdesal.architectures import HAZARDS, MAX_SHARE, PREMIUM, combine  # noqa: E402
-from resdesal.montecarlo import evaluate, sample_inputs  # noqa: E402
+from resdesal.architectures import HAZARDS, MAX_SHARE, PREMIUM, Spread, combine  # noqa: E402
+from resdesal.montecarlo import evaluate, sample_inputs, severity_copula  # noqa: E402
 from resdesal.params import COSTS  # noqa: E402
 
 TARGET = 0.99
@@ -53,6 +55,9 @@ GRID = np.round(np.arange(0.0, 1.0001, 0.05), 2)
 RESPONSE_GRID = (0.0, 0.25, 0.5, 0.75, 1.0)  # the report's sensitivity levels: settings, not estimates
 LABEL = {"ro": "No thermal", "med": "With MED", "msf": "With MSF", "med_msf": "With MED and MSF"}
 BASES = ("capital_musd", "lifecycle_musd")
+# E12b, A. Share of the DAF + UF premium that scales with UF membrane area (the rest is DAF, pumps and civil works).
+# A design with o times the base UF area pays 0.08 (1 + UF_AREA_SHARE (o - 1)) of SWRO capital on its trains.
+UF_AREA_SHARE = 0.5
 
 
 # --- Designs ---------------------------------------------------------------
@@ -88,9 +93,9 @@ def option(k1: int, k2: int, m: int, n: int = 0, k3: int = 0, daf_delay: float =
 
 
 def design_cost(k1: int, k2: int, m: int, n: int, k3: int, storage_days: float, d_c: float,
-                variant: str = "A4") -> tuple[float, float]:
+                variant: str = "A4", daf_factor: float = 1.0) -> tuple[float, float]:
     """Extra capital and lifecycle cost, USD, with every thermal unit on CCGT steam ("A4") or its own boiler ("A5")."""
-    capital, lifecycle = costs(k1, k2, m, variant, storage_days, d_c, n)
+    capital, lifecycle = costs(k1, k2, m, variant, storage_days, d_c, n, daf_factor)
     if k3:
         capex_b = PREMIUM["site_b"] * COSTS.swro_capex * k3 * P.train_capacity
         capital += capex_b
@@ -111,23 +116,27 @@ def storage_levels(d_c: float) -> list[float]:
     return sorted(b for b in set(STORAGE_DAYS) | {P.storage / d_c} if b >= P.storage / d_c - 1e-12)
 
 
-def cheapest(need: dict[tuple, float], d_c: float, sub_cap: float = BASE_SUB_CAP) -> dict[tuple[str, str], dict]:
+def cheapest(need: dict[tuple, float], d_c: float, sub_cap: float = BASE_SUB_CAP,
+             daf_factor: float = 1.0, normal_demand: float | None = None) -> dict[tuple[str, str], dict]:
     """Cheapest design meeting the target, per (family, cost basis), from the storage each needs.
 
     Thermal designs are costed on CCGT steam and on their own boilers, and the cheaper of the two is
-    kept for each basis (for MED, CCGT steam is cheaper on both; for MSF, not always).
+    kept for each basis (for MED, CCGT steam is cheaper on both; for MSF, not always). ``daf_factor`` scales the
+    DAF + UF premium (see UF_AREA_SHARE). ``normal_demand`` (m³/d) replaces the output every design must deliver in
+    normal operation.
     """
+    normal_demand = P.normal_demand if normal_demand is None else normal_demand
     levels = storage_levels(d_c)
     best: dict[tuple[str, str], dict] = {}
     for (k1, k2, m, n, k3), b_need in need.items():
-        if sum(a.capacity * a.availability for a in option(k1, k2, m, n, k3, sub_cap=sub_cap).assets) < P.normal_demand:
+        if sum(a.capacity * a.availability for a in option(k1, k2, m, n, k3, sub_cap=sub_cap).assets) < normal_demand:
             continue
         b = next((lv for lv in levels if lv >= b_need - 1e-12), None)
         if b is None:
             continue
         fam = family(m, n)
         for variant in (("A4", "A5") if m or n else ("A4",)):
-            capital, lifecycle = design_cost(k1, k2, m, n, k3, b, d_c, variant)
+            capital, lifecycle = design_cost(k1, k2, m, n, k3, b, d_c, variant, daf_factor)
             row = dict(daf_uf_trains=k1, subsurface_trains=k2, med_units=m, msf_units=n, site_b_trains=k3,
                        steam={"A4": "CCGT", "A5": "boiler"}[variant] if m or n else "-", storage_days=b,
                        capital_musd=capital / 1e6, lifecycle_musd=lifecycle / 1e6)
@@ -149,17 +158,74 @@ def needs(dc_share: float, draws: dict, designs, daf_delay: float = 0.0, hazards
     return out
 
 
+def correlate(a: np.ndarray, a_spread, b: np.ndarray, b_spread, rho: float) -> np.ndarray:
+    """``a`` redrawn so that it follows ``b`` with correlation ``rho`` (one bloom severity may
+    lower the output of DAF + UF and of the thermal units together).
+
+    Both inputs are uniform on their ranges. Their uniform variates are tied by a Gaussian copula:
+    z_a' = rho z_b + sqrt(1 - rho^2) z_a. Each input keeps its own range and uniform law, rho = 0 returns ``a``
+    unchanged and rho = 1 puts both at the same point of their ranges in every draw. ``rho`` is the correlation
+    of the normal scores, close to the rank correlation.
+    """
+    eps = 1e-12
+    u_a = np.clip((a - a_spread.low) / (a_spread.high - a_spread.low), eps, 1 - eps)
+    u_b = np.clip((b - b_spread.low) / (b_spread.high - b_spread.low), eps, 1 - eps)
+    z = rho * norm.ppf(u_b) + math.sqrt(1.0 - rho * rho) * norm.ppf(u_a)
+    return a_spread.low + norm.cdf(z) * (a_spread.high - a_spread.low)
+
+
 def draws_for(dc_share: float, n: int = N_DRAWS, fill=(0.5, 1.0), law: str = "base", site_b_p: float | None = None,
-              linked: bool = True, sub_oil: float | None = None):
+              linked: bool = True, sub_oil: float | None = None, oil_top: float | None = None,
+              rho: float | None = None, thermal_low: float | None = None, *, daf_low: float | None = None,
+              short_top: float | None = None, thermal_stop: float | None = None, uf_oversize: float = 1.0,
+              severity_rho: float = 0.0, seed: int = SEED):
     """Draws for the target hazards. ``sub_oil`` fixes the protected intake's output in precautionary oil closures
-    (its bloom response is unchanged), separating its oil response from its size."""
+    (its bloom response is unchanged), separating its oil response from its size. ``oil_top`` moves the longest
+    precautionary oil closure, in days (base 3; one 5-day stop is on record in Israel, January 2017). ``rho`` ties
+    the output kept by DAF + UF to the output kept by the thermal units in each bloom (see ``correlate``).
+    ``thermal_low`` lowers the bottom of the MED and MSF bloom ranges (base 0.8).
+
+    Further cases: ``daf_low`` raises the bottom of the DAF + UF range in short
+    blooms (base 0.1). ``short_top`` lengthens the longest short bloom, in days (base 12). ``thermal_stop`` is the
+    probability that the MED and MSF units stop for a whole severe bloom; it is drawn from its own stream, so every
+    other draw is unchanged. ``uf_oversize`` installs that many times the base UF area: UF output in a
+    bloom is limited by membrane area, so the DAF + UF factor is multiplied by it, up to 1. ``seed`` replaces the
+    base seed."""
+    if severity_rho and law != "base":
+        raise ValueError("the severity copula inverts the base law only")
     out = {}
     for h in TARGET_HAZARDS:
-        x = sample_inputs(HAZARDS[h], n, SEED, dc_share=(dc_share, dc_share), fill=fill, law=law, linked=linked)
+        hazard = HAZARDS[h]
+        if oil_top is not None and h == "oil":
+            d = hazard.duration
+            hazard = dataclasses.replace(hazard, duration=Spread(d.low, d.base, oil_top, d.kind))
+        if short_top is not None and h == "short_bloom":
+            d = hazard.duration
+            hazard = dataclasses.replace(hazard, duration=Spread(d.low, d.base, short_top, d.kind))
+        if daf_low is not None and h == "short_bloom":
+            v = hazard.factors["daf_uf"]
+            hazard = dataclasses.replace(hazard, factors={**hazard.factors,
+                                                          "daf_uf": Spread(daf_low, max(v.base, daf_low), v.high, v.kind)})
+        if thermal_low is not None and "med_process" in hazard.factors:
+            wide = {k: Spread(thermal_low, v.base, v.high, v.kind) if k in ("med_process", "msf_process") else v
+                    for k, v in hazard.factors.items()}
+            hazard = dataclasses.replace(hazard, factors=wide)
+        x = sample_inputs(hazard, n, seed, dc_share=(dc_share, dc_share), fill=fill, law=law, linked=linked)
+        if severity_rho:
+            x = severity_copula(x, hazard, severity_rho, seed)
         if site_b_p is not None:
-            x["site_b"] = (np.random.default_rng(SEED + 7).random(n) < site_b_p).astype(float)
+            x["site_b"] = (np.random.default_rng(seed + 7).random(n) < site_b_p).astype(float)
         if sub_oil is not None and h == "oil":
             x["subsurface_intake"] = np.full(n, sub_oil)
+        if rho is not None and "daf_uf" in x:
+            x["daf_uf"] = correlate(x["daf_uf"], hazard.factors["daf_uf"], x["med_process"],
+                                    hazard.factors["med_process"], rho)
+        if thermal_stop is not None and h == "severe_bloom":  # after the correlation, which reads the drawn range
+            stop = np.random.default_rng(seed + 11).random(n) < thermal_stop
+            for k in ("med_process", "msf_process"):
+                x[k] = np.where(stop, 0.0, x[k])
+        if uf_oversize != 1.0 and "daf_uf" in x:  # last, so the correlation above reads the drawn range
+            x["daf_uf"] = np.minimum(1.0, x["daf_uf"] * uf_oversize)
         out[h] = x
     return out
 
@@ -259,6 +325,10 @@ CASES = [
     ("Subsurface intake cap 25% (beyond demonstrated)", {"sub_max": 4}),
     ("Second site allowed, base escape probabilities", {"site_b": (0, 2, 4)}),
     ("Second site allowed, escape probability 0.8", {"site_b": (0, 2, 4), "site_b_p": 0.8}),
+    # Second site. 0: the second site is always hit with the first (full correlation). 0.6: the middle of the
+    # 0.45-0.8 that the satellite record gives for Gulf of Oman sites 29-248 km apart (results/exposure_pairs.csv).
+    ("Second site allowed, never escapes", {"site_b": (0, 2, 4), "site_b_p": 0.0}),
+    ("Second site allowed, escape probability 0.6 (satellite record)", {"site_b": (0, 2, 4), "site_b_p": 0.6}),
     ("Triangular weighting, peak at base values", {"law": "triangular"}),
     ("Triangular weighting, peak at adverse ends", {"law": "adverse"}),
     ("Severe-bloom durations uniform (more long events)", {"law": "uniform_duration"}),
@@ -268,20 +338,73 @@ CASES = [
     ("Protected intake keeps no output in oil closures", {"sub_oil": 0.0}),
     ("Protected intake keeps half its output in oil closures", {"sub_oil": 0.5}),
     ("Rising recovery to the same full-return date", {"shape": "rising"}),
+    ("Precautionary oil closures up to 5 days", {"oil_top": 5.0}),
+    ("DAF + UF and thermal responses correlated, 0.5", {"rho": 0.5}),
+    ("DAF + UF and thermal responses correlated, 0.8", {"rho": 0.8}),
+    ("DAF + UF and thermal responses fully correlated", {"rho": 1.0}),
+    ("Thermal units keep 30-100% of output in blooms", {"thermal_low": 0.3}),
+    ("Thermal units keep 30-100%, correlated with DAF + UF, 0.5", {"thermal_low": 0.3, "rho": 0.5}),
+    ("Thermal units keep 30-100%, fully correlated with DAF + UF", {"thermal_low": 0.3, "rho": 1.0}),
+    # Further cases. The low end of the DAF + UF range in short blooms
+    # decides the capital ranking (Section 3.4), so it is raised; tank fill and short-bloom length at their endpoints.
+    ("Short-bloom DAF + UF output at least 20%", {"daf_low": 0.2}),
+    ("Short-bloom DAF + UF output at least 30%", {"daf_low": 0.3}),
+    ("Short-bloom DAF + UF output at least 40%", {"daf_low": 0.4}),
+    ("Tanks at least 70% full at onset", {"fill": (0.7, 1.0)}),
+    ("Tanks at least 90% full at onset", {"fill": (0.9, 1.0)}),
+    ("Short blooms up to 16 days", {"short_top": 16.0}),
+    ("Short blooms up to 20 days", {"short_top": 20.0}),
+    # Thermal stop: the thermal factor in large-cell blooms rests on qualitative records, so the units may stop.
+    ("Thermal units stop for a whole severe bloom, probability 0.1", {"thermal_stop": 0.1}),
+    ("Thermal units stop for a whole severe bloom, probability 0.2", {"thermal_stop": 0.2}),
+    ("Thermal units stop for a whole severe bloom, probability 0.3", {"thermal_stop": 0.3}),
+    # Joint severity: event length, pretreatment loss, restart fraction and derated period drawn with one severity factor.
+    ("Joint severity, one-factor copula 0.3", {"severity_rho": 0.3}),
+    ("Joint severity, one-factor copula 0.6", {"severity_rho": 0.6}),
+    # UF area: UF output in a bloom scales with installed membrane area.
+    ("UF area 25% above design", {"uf_oversize": 1.25}),
+    ("UF area 50% above design", {"uf_oversize": 1.5}),
+    ("UF area doubled", {"uf_oversize": 2.0}),
+    # Normal demand: Gulf fleets produce 75-88% of capacity on average (DEWA 2023, Kahramaa 2023, SWCC). The base
+    # of 90% is the stricter test of the output every design must deliver in normal operation.
+    ("Normal demand 85% of capacity", {"normal_demand": 0.85 * P.capacity}),
 ]
+
+
+DRAW_KEYS = frozenset(inspect.signature(draws_for).parameters) - {"dc_share", "n"}
+
+
+def case_needs(kw: dict, dc: float) -> tuple[dict, float]:
+    """Storage each design of a sensitivity case needs (days of D_c), and the case's subsurface-intake cap."""
+    draws = draws_for(dc, N_DRAWS, **{k: v for k, v in kw.items() if k in DRAW_KEYS})
+    sub_max = kw.get("sub_max", BASE_SUB_TRAINS)
+    sub_cap = max(sub_max, 1) * TRAIN  # the cap equals the largest subsurface size enumerated
+    designs = list(design_list(sub_max, kw.get("site_b", (0,)), kw.get("msf_max", MSF_MAX), kw.get("med_max", MED_MAX)))
+    return needs(dc, draws, designs, kw.get("daf_delay", 0.0), sub_cap=sub_cap,
+                 shape=kw.get("shape", "plateau")), sub_cap
+
+
+def daf_factor(kw: dict) -> float:
+    """Multiplier on the DAF + UF premium for a case with oversized UF."""
+    return 1.0 + UF_AREA_SHARE * (kw.get("uf_oversize", 1.0) - 1.0)
 
 
 def _case(args):
     name, kw, dc = args
-    draws = draws_for(dc, N_DRAWS, kw.get("fill", (0.5, 1.0)), kw.get("law", "base"), kw.get("site_b_p"),
-                      kw.get("linked", True), kw.get("sub_oil"))
-    sub_max = kw.get("sub_max", BASE_SUB_TRAINS)
-    sub_cap = max(sub_max, 1) * TRAIN  # the cap equals the largest subsurface size enumerated
-    designs = list(design_list(sub_max, kw.get("site_b", (0,)), kw.get("msf_max", MSF_MAX), kw.get("med_max", MED_MAX)))
-    best = cheapest(needs(dc, draws, designs, kw.get("daf_delay", 0.0), sub_cap=sub_cap,
-                          shape=kw.get("shape", "plateau")), dc * P.capacity, sub_cap)
+    need, sub_cap = case_needs(kw, dc)
+    best = cheapest(need, dc * P.capacity, sub_cap, daf_factor(kw), kw.get("normal_demand"))
     return [{"case": name, "dc_share": dc, "family": LABEL[fam], "basis": basis, **b}
             for (fam, basis), b in best.items()]
+
+
+SEEDS = tuple(SEED + 101 * i for i in range(5))  # Monte Carlo resolution of the selection
+
+
+def seed_spread(seeds=SEEDS, dcs=(0.4, 0.5)) -> list[dict]:
+    """The base case selected on fresh draws from each seed: the spread shows which cost margins are ties."""
+    jobs = [("Base case", {"seed": s}, dc) for s in seeds for dc in dcs]
+    with ProcessPoolExecutor() as pool:
+        return [{"seed": job[1]["seed"], **r} for job, rows in zip(jobs, pool.map(_case, jobs)) for r in rows]
 
 
 def sensitivity() -> list[dict]:
@@ -341,10 +464,12 @@ def write(name: str, rows: list[dict]) -> None:
 
 
 def main(parts: list[str]) -> None:
-    """Run all studies, or only those named: sensitivity, stress, map, grid."""
-    parts = parts or ["sensitivity", "stress", "map", "grid"]
+    """Run all studies, or only those named: sensitivity, seeds, stress, map, grid."""
+    parts = parts or ["sensitivity", "seeds", "stress", "map", "grid"]
     if "sensitivity" in parts:
         write("assumption_sensitivity.csv", sensitivity())
+    if "seeds" in parts:
+        write("seed_spread.csv", seed_spread())
     if "stress" in parts:
         write("stress_cases.csv", stress_cases())
     if "map" in parts:

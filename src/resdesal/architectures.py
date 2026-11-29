@@ -16,13 +16,13 @@ from __future__ import annotations
 import math
 from dataclasses import dataclass, field
 
-from .economics import boiler_capex
+from .economics import THERMAL_AVAILABILITY, boiler_capex
 from .params import COSTS, GCRP600, Costs, ReferencePlant
 from .screening import Asset
 
 A_RO = 0.95  # P13, A. Normal availability of SWRO trains
-A_MED = 0.92  # P13, A. Normal availability of MED units
-A_MSF = 0.92  # P13/F10, A. Normal availability of MSF units
+A_MED = THERMAL_AVAILABILITY  # P13, S. Normal availability of MED units
+A_MSF = THERMAL_AVAILABILITY  # P13/F10, S. Normal availability of MSF units
 
 
 @dataclass(frozen=True)
@@ -74,11 +74,15 @@ HAZARDS: dict[str, Hazard] = {
         recovery=Spread(3.0, 5.0, 10.0),  # R6, A
         factors={
             "dmf": fixed(0.0),  # H4: conventional DMF plants shut
-            "daf_uf": Spread(0.5, 0.9, 1.0),  # Z2: Fujairah 2 and Shuwaikh DAF kept output
+            # Z2: Fujairah 2 and Shuwaikh DAF kept output. Base 0.8 (0.9 in the first submission): Gulf plants with
+            # membrane pretreatment typically produce 70-85% of rated capacity in the bloom season (World Bank 2019)
+            "daf_uf": Spread(0.5, 0.8, 1.0),
             "med_process": Spread(0.8, 1.0, 1.0),  # Z4a, H5: Fujairah 2 MED unaffected, Kish MED ran with scaling control
             "msf_process": Spread(0.8, 1.0, 1.0),  # Z4b, H5: Fujairah 1 MSF ran while SWRO stopped
             "subsurface_intake": Spread(0.9, 1.0, 1.0),  # A
-            "site_b": Spread(0.0, 0.3, 0.6, "bernoulli"),  # H3 regional extent, A
+            # H3 regional extent. Kept at 0.3: the 2008-09 bloom raised chlorophyll at all six Gulf of Oman sites
+            # of the satellite record at once (results/exposure_seasons.csv), so the evidence supports a low value
+            "site_b": Spread(0.0, 0.3, 0.6, "bernoulli"),
         },
         restart_fraction=Spread(0.5, 0.75, 1.0),  # Z11: Majis <=88%, Barka 1 partial, A
         derate=Spread(0.0, 30.0, 60.0),  # Z11, A
@@ -93,7 +97,7 @@ HAZARDS: dict[str, Hazard] = {
             "med_process": Spread(0.8, 1.0, 1.0),  # Z4a, A
             "msf_process": Spread(0.8, 1.0, 1.0),  # Z4b, A
             "subsurface_intake": Spread(0.9, 1.0, 1.0),  # A
-            "site_b": Spread(0.0, 0.2, 0.5, "bernoulli"),  # H6: 5 of 6 plants hit
+            "site_b": Spread(0.0, 0.2, 0.5, "bernoulli"),  # H6: 5 of 6 plants hit, so 1 of the other 5 escaped (0.2)
         },
         restart_fraction=Spread(0.4, 0.5, 0.85),  # H6: 40-85% for weeks
         derate=Spread(20.0, 30.0, 40.0),  # H6: derated to day 33-45+ after onset
@@ -105,7 +109,9 @@ HAZARDS: dict[str, Hazard] = {
         factors={
             "open_intake": fixed(0.0),  # O2/O4: precautionary closure
             "subsurface_intake": Spread(0.7, 1.0, 1.0),  # A
-            "site_b": Spread(0.3, 0.5, 1.0, "bernoulli"),  # A. Slicks are local
+            # Slicks are local. Base 0.8 (0.5 in the first submission): in the three oil events of the Israeli
+            # Comptroller record, 3 of 4, 4 of 4 and 4 of 4 of the other plants kept running
+            "site_b": Spread(0.3, 0.8, 1.0, "bernoulli"),
         },
     ),
     "oil_fouled": Hazard(
@@ -115,7 +121,7 @@ HAZARDS: dict[str, Hazard] = {
         factors={
             "open_intake": fixed(0.0),
             "subsurface_intake": Spread(0.7, 1.0, 1.0),  # A
-            "site_b": Spread(0.3, 0.5, 1.0, "bernoulli"),  # A
+            "site_b": Spread(0.3, 0.8, 1.0, "bernoulli"),  # A. As the precautionary closure
         },
     ),
     "ccgt_trip": Hazard(

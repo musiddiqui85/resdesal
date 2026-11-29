@@ -37,12 +37,19 @@ def max_shortfall(duration, sigmas, delays=None, recovery_time=0.0, restart_rati
     t = np.zeros_like(rate)
     n = np.zeros_like(rate)
     peak = np.zeros_like(rate)
-    for j in np.argsort(tau, kind="stable"):
-        d = np.minimum(tau[j], T)
+    if tau.ndim == 1:
+        steps = ((tau[j], sig[..., j]) for j in np.argsort(tau, kind="stable"))
+    else:  # one delay per draw and asset (unit outage states): walk each draw's assets in its own order
+        order = np.argsort(tau, axis=-1, kind="stable")
+        tau_s = np.take_along_axis(tau, order, axis=-1)
+        sig_s = np.take_along_axis(np.broadcast_to(sig, tau.shape), order, axis=-1)
+        steps = ((tau_s[..., k], sig_s[..., k]) for k in range(tau.shape[-1]))
+    for tau_j, sig_j in steps:
+        d = np.minimum(tau_j, T)
         n = n + rate * (d - t)
         t = d
         peak = np.maximum(peak, n)
-        rate = rate - sig[..., j]
+        rate = rate - sig_j
     n = n + rate * (T - t)
     peak = np.maximum(peak, n)
 
@@ -171,6 +178,50 @@ def sample_inputs(
     return x
 
 
+# Direction of each input in a joint-severity draw: +1 where a higher value is worse, -1 where a lower value is
+# worse. MSF follows MED through the linked variate. Critical-demand share, tank fill and the second site are left
+# independent: the first is a policy setting, the other two do not describe how bad the event is.
+SEVERITY = {"duration": 1, "recovery": 1, "derate": 1, "daf_uf": -1, "restart_fraction": -1, "med_process": -1,
+            "subsurface_intake": -1}
+
+
+def _to_uniform(spread: Spread, v: np.ndarray) -> np.ndarray:
+    """Inverse of from_uniform under the base law."""
+    if spread.kind == "loguniform":
+        lo, hi, v = np.log(spread.low), np.log(spread.high), np.log(v)
+    else:
+        lo, hi = spread.low, spread.high
+    return (v - lo) / (hi - lo)
+
+
+def severity_copula(x: dict[str, np.ndarray], hazard: Hazard, rho: float, seed: int) -> dict[str, np.ndarray]:
+    """Redraw the severity inputs of ``x`` (sampled under the base law) so that they share one severity factor.
+    Each input keeps its own range and law. Its uniform variate u becomes
+    Phi(s sqrt(rho) z0 + sqrt(1 - rho) Phi^-1(u)), where z0 is one standard normal per draw and s the direction in
+    SEVERITY, so any two inputs have a normal-score correlation of rho (or -rho for opposite directions).
+    ``rho`` = 0 returns ``x`` unchanged."""
+    if rho == 0.0:
+        return dict(x)
+    from scipy.stats import norm
+
+    spreads = {"duration": hazard.duration, "recovery": hazard.recovery, "derate": hazard.derate,
+               "restart_fraction": hazard.restart_fraction, **hazard.factors}
+    n = next(iter(x.values())).shape[0]
+    z0 = np.random.default_rng(seed + 13).standard_normal(n)
+    y = dict(x)
+    eps = 1e-12
+    for key, sign in SEVERITY.items():
+        s = spreads.get(key)
+        if s is None or s.low == s.high or s.kind == "bernoulli":
+            continue
+        u = np.clip(_to_uniform(s, x[key]), eps, 1.0 - eps)
+        u_new = norm.cdf(sign * np.sqrt(rho) * z0 + np.sqrt(1.0 - rho) * norm.ppf(u))
+        y[key] = from_uniform(s, u_new)
+        if key == "med_process" and "msf_process" in hazard.factors:
+            y["msf_process"] = from_uniform(hazard.factors["msf_process"], u_new)  # the linked draw (D3)
+    return y
+
+
 def evaluate(option: Option, hazard: Hazard, x: dict[str, np.ndarray], plant: ReferencePlant = GCRP600,
              shape: str = "plateau") -> Draws:
     """Shortfall of ``option`` for given input draws (from sample_inputs or a Sobol design). ``shape`` is the
@@ -187,6 +238,65 @@ def evaluate(option: Option, hazard: Hazard, x: dict[str, np.ndarray], plant: Re
                          x.get("restart_fraction", hazard.restart_fraction.base),
                          x.get("derate", hazard.derate.base), shape)
     return Draws(x["duration"], d_c, x["fill"] * plant.storage, sig.sum(axis=-1), peak)
+
+
+# --- Unit outage states ------------------------------------------------------------------------------------------
+# The model applies normal availability as a fixed derate on every asset. Here each unit (RO train, MED unit, MSF
+# unit) is either up or down at the onset of an event instead, down with probability 1 - availability. A down unit
+# returns after a repair time ("repair") or not before the event ends ("whole_event", an upper bound on the effect).
+# After the event the restart term keeps the expected normal output, so the modes differ only during the event.
+
+UNIT_NAMES = {"MED": "med_unit_capacity", "MSF": "msf_unit_capacity"}  # all other assets are RO trains
+
+
+def split_units(option: Option, plant: ReferencePlant = GCRP600) -> Option:
+    """``option`` with each asset split into units of one train, MED unit or MSF unit. A block that is not a whole
+    number of units keeps the remainder as its last unit."""
+    import dataclasses
+
+    units = []
+    for a in option.assets:
+        if a.capacity <= 0:
+            continue
+        size = getattr(plant, UNIT_NAMES.get(a.name, "train_capacity"))
+        count = max(1, round(a.capacity / size))
+        last = a.capacity - (count - 1) * size
+        units += [dataclasses.replace(a, capacity=size) for _ in range(count - 1)] + [dataclasses.replace(a, capacity=last)]
+    return dataclasses.replace(option, assets=tuple(units))
+
+
+def evaluate_states(option: Option, hazard: Hazard, x: dict[str, np.ndarray], rng: np.random.Generator,
+                    mode: str, repair: Spread, plant: ReferencePlant = GCRP600) -> Draws:
+    """Shortfall with unit outage states. ``mode`` "derate" gives evaluate() (fixed availability); "repair" and
+    "whole_event" draw each unit up or down at onset (see above). ``option`` should come from split_units."""
+    if option.delays:
+        raise ValueError("start-up delays are not combined with unit states")
+    d_c = x["dc_share"] * plant.capacity
+    factors = {node: x[node] for node in hazard.factors}
+    # Output with the availability derate, as in evaluate(); its sum also sets the restart term in every mode.
+    full = np.stack([np.broadcast_to(asset_output(a, factors), d_c.shape) for a in option.assets], axis=-1)
+    avail = np.array([a.availability for a in option.assets])
+    lost = sum(a.capacity * a.availability for a in option.assets) - full.sum(axis=-1)
+    if mode == "derate":
+        sig, delays = full / d_c[:, None], None
+    elif mode in ("repair", "whole_event"):
+        n_units = len(option.assets)
+        down = rng.random((d_c.size, n_units)) < 1.0 - avail
+        back = draw(repair, d_c.size * n_units, rng).reshape(d_c.size, n_units) if mode == "repair" else np.inf
+        delays = np.where(down, back, 0.0)
+        sig = full / avail / d_c[:, None]  # a unit that is up delivers its full capacity
+        # From the end of the event the plant returns to its expected output (the availability derate), as in
+        # evaluate(): a last column, online from T, takes back what the units deliver above it.
+        surplus = sig.sum(axis=-1) - full.sum(axis=-1) / d_c
+        sig = np.concatenate([sig, -surplus[:, None]], axis=-1)
+        delays = np.concatenate([delays, np.full((d_c.size, 1), np.inf)], axis=-1)
+    else:
+        raise ValueError(mode)
+    peak = max_shortfall(x["duration"], sig, delays, x["recovery"], lost / d_c,
+                         x.get("restart_fraction", hazard.restart_fraction.base),
+                         x.get("derate", hazard.derate.base))
+    online = sig if delays is None else np.where(np.asarray(delays) == 0.0, sig, 0.0)  # the last column is never online
+    return Draws(x["duration"], d_c, x["fill"] * plant.storage, online.sum(axis=-1), peak)
 
 
 def run(option: Option, hazard: Hazard, n: int = 20_000, seed: int = 0, **ranges) -> Draws:

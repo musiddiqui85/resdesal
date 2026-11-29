@@ -41,7 +41,7 @@ python -m pytest                   # runs the tests
 ```
 
 Only `numpy` is needed for the package itself. `SALib` is needed for the sensitivity indices in
-`scripts/run_studies.py`, and `matplotlib` and `pillow` for the figures. `requirements-lock.txt` pins the exact
+`scripts/run_studies.py`, `scipy` for the correlated cases of `scripts/assumption_study.py`, and `matplotlib` and `pillow` for the figures. `requirements-lock.txt` pins the exact
 versions used for the paper.
 
 ## Worked examples
@@ -114,6 +114,13 @@ PYTHONPATH=src python scripts/assumption_study.py
 PYTHONPATH=src python scripts/cost_sensitivity.py
 PYTHONPATH=src python scripts/msf_threshold.py
 PYTHONPATH=src python scripts/israel2026_hindcast.py --compute-only
+PYTHONPATH=src python scripts/bloom_exposure.py
+PYTHONPATH=src python scripts/expected_shortage.py
+PYTHONPATH=src python scripts/pair_study.py
+PYTHONPATH=src python scripts/unit_states.py
+PYTHONPATH=src python scripts/unit_states.py select
+PYTHONPATH=src python scripts/economic_study.py
+PYTHONPATH=src python scripts/regret_study.py
 PYTHONPATH=src python scripts/make_figures.py
 PYTHONPATH=src python scripts/make_si_figures.py
 ```
@@ -121,21 +128,28 @@ PYTHONPATH=src python scripts/make_si_figures.py
 | Script | Writes to `results/` | Used in the paper | Time |
 |---|---|---|---|
 | `run_studies.py` | `table3_sigma`, `costs_breakeven`, `gas_sensitivity`, `mc_summary`, `mc_summary_dc_range`, `storage_sweep`, `dc_sweep`, `pretreatment_threshold`, `robust_sizing`, `a3_conditional`, `matched_thermal`, `oil_thermal_sensitivity`, `sobol_*` | Table 4, Figs. 4–6, Sections 3.1, 3.2 and 3.6, Sections S17–S19 | 6 s |
-| `design_study.py` | `design_enumeration`, `design_best`, `design_fronts`, `refill_selected` | Table 5, Fig. 7, Section 3.3, Table S16 | 1.5 min |
+| `design_study.py` | `design_enumeration`, `design_best`, `design_fronts`, `refill_selected` | Table 5, Fig. 7, Section 3.3, Table S16 | 8 min\* |
 | `holdout_check.py` | `holdout_check` | Section S12 (check on fresh draws) | 2 s |
-| `assumption_study.py` | `survival_map`, `response_grid`, `assumption_sensitivity`, `stress_cases` | Fig. 8, Table 6, Sections 3.4 and 3.5, Fig. S2, Tables S7 and S14 | 50 min |
-| `cost_sensitivity.py` | `cost_sensitivity`, `cost_switching`, `cost_joint` | Table 6, Section 3.5, Tables S14 and S15 | 30 s |
+| `assumption_study.py` | `survival_map`, `response_grid`, `assumption_sensitivity`, `seed_spread`, `stress_cases` | Fig. 8, Table 6, Sections 3.4 and 3.5, Fig. S2, Tables S7, S14 and S21 | 30 min\* |
+| `cost_sensitivity.py` | `cost_sensitivity`, `cost_switching`, `cost_joint`, `boiler_only`, `cost_pairs` | Table 6, Sections 3.5 and 4.3, Sections S11 and S22, Tables S14, S15 and S19 | 1 min |
 | `msf_threshold.py` | `msf_threshold` | Fig. 9, Section 3.7 | 3.5 min |
 | `israel2026_hindcast.py --compute-only` | `israel2026_hindcast`, `israel2026_fits`, `israel2026_shortfall` | Section 2.7, Section S16 | 2 s |
+| `bloom_exposure.py` | `exposure_seasons`, `exposure_ranking`, `exposure_pairs`, `exposure_ranking_saudi`, `exposure_pairs_saudi` (from `data/bloom_exposure_daily.csv`) | Sections 2.3.3 and 2.6, Section S20, Fig. S3 | 5 s |
+| `expected_shortage.py` | `expected_shortage`, `expected_shortage_events` | Section 3.3, Section S21, Tables S17 and S18 | 10 s |
+| `pair_study.py` | `pair_cases` (one coverage case with one cost case) | Section 3.5, Section S22, Table S19 | 3 min\* |
+| `unit_states.py` | `unit_states` (coverage with outages of whole units) | Section S22, Table S20 | 1 min\* |
+| `unit_states.py select` | `unit_states_selection` (designs reselected with repair times) | Section 4.4, Section S22, Table S21 | 3.5 min\* |
+| `economic_study.py` | `economic_inputs`, `economic_sweep`, `economic_switching`, `economic_mc`, `economic_mc_uniform`, `economic_mc_summary` (cost inputs over sourced ranges, one at a time, and 10,000 joint draws, triangular about the base and uniform) | Section 3.5, Section S23 | 26 min\* |
+| `regret_study.py` | `regret_designs`, `regret_summary` (every feasible 99% design priced in each triangular joint draw: expected cost and regret, and the designs chosen by three decision rules) | Section 3.5, Section S23, Table S25 | 4.5 min\* |
 | `make_figures.py` | `figures/fig1_*` to `figures/fig9_*`, `figures/figS2_*` | Figs. 1–9 and S2 | 30 s |
-| `make_si_figures.py` | `figures/figS1_*` | Fig. S1 | 3 s |
+| `make_si_figures.py` | `figures/figS1_*`, `figures/figS3_*` | Figs. S1 and S3 | 3 s |
 
-Times are from a run on 12 cores. The random seed (20261102) is fixed in `scripts/run_studies.py`. With the
+Times are from a run on 12 cores, and those marked \* from a run with 48 workers. The random seed (20261102) is fixed in `scripts/run_studies.py`. With the
 versions in `requirements-lock.txt` (Python 3.14, Windows 11), every file the scripts write to `results/` is
 identical, byte for byte, to the one in this repository, so `git status results` after a run shows no change.
 On other platforms or package versions, floating-point details may change the last digits of some values.
 
-`assumption_study.py` takes the parts to run as arguments (`sensitivity`, `stress`, `map`, `grid`), and any
+`assumption_study.py` takes the parts to run as arguments (`sensitivity`, `seeds`, `stress`, `map`, `grid`), and any
 script can be run on its own once the files it reads exist.
 
 `results/israel2026_forecast.json` is not an output. It is a forecast of when two Israeli plants would return to

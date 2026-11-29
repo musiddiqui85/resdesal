@@ -40,7 +40,7 @@ MSF_UNIT = P.msf_unit_capacity / P.capacity
 MSF_MAX = 6  # 0-6 units of 92,600 m³/d
 MED_MAX = 20  # up to the plant's capacity (Marafiq has 27 such units)
 SUB_TRAINS = round(MAX_SHARE["A2"] / TRAIN)  # subsurface trains allowed by the cap
-STORAGE_DAYS = (2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 7.0, 8.0, 10.0, 10.5, 11.0, 12.0)
+STORAGE_DAYS = tuple(2.5 + 0.5 * i for i in range(20))  # half-day steps, 2.5-12 days (6.5-9.5 added 26 Nov 2026)
 TARGET_HAZARDS = ("severe_bloom", "short_bloom", "oil")
 OTHER_HAZARDS = ("oil_fouled", "grid_blackout")
 TARGETS = (0.95, 0.99)
@@ -87,13 +87,15 @@ def option_for(k1: int, k2: int, m: int, med_variant: str = "A5", max_share: dic
     return combine(*parts, max_share=max_share)
 
 
-def costs(k1: int, k2: int, m: int, variant: str, storage_days: float, d_c: float, n: int = 0) -> tuple[float, float]:
+def costs(k1: int, k2: int, m: int, variant: str, storage_days: float, d_c: float, n: int = 0,
+          daf_factor: float = 1.0) -> tuple[float, float]:
     """Extra capital and lifecycle cost over the baseline plant, USD. ``variant`` "A5" puts every
-    thermal unit (MED and MSF) on its own boiler; anything else on CCGT steam."""
+    thermal unit (MED and MSF) on its own boiler; anything else on CCGT steam. ``daf_factor`` scales the DAF + UF
+    premium (oversized UF, a revision case)."""
     c_ro, c_med, af = COSTS.swro_capex, COSTS.med_capex, ec.annuity_factor()
     k_daf, k_sub, k_med = k1 * P.train_capacity, k2 * P.train_capacity, m * P.med_unit_capacity
     boiler = variant == "A5"
-    capex_daf = 0.08 * c_ro * k_daf
+    capex_daf = 0.08 * c_ro * k_daf * daf_factor
     capex_sub = 0.13 * c_ro * k_sub
     med_unit_capex = c_med - c_ro + (ec.boiler_capex() if boiler else 0.0)
     capex_med = med_unit_capex * k_med

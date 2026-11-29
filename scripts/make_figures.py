@@ -333,7 +333,9 @@ def fig_events() -> None:
         rows = [r for r in csv.DictReader(f) if r.get("plot", "1") == "1"]
     # Reference numbers come from the build of the paper, which is not part of this repository, so here the
     # labels are drawn without them.
-    numbers_path = ROOT / "manuscript" / "ref_numbers.json"
+    numbers_path = ROOT / "manuscript" / "P1 revision" / "ref_numbers.json"  # written by revise_manuscript.py
+    if not numbers_path.exists():
+        numbers_path = ROOT / "manuscript" / "ref_numbers.json"
     numbers = json.loads(numbers_path.read_text(encoding="utf-8")) if numbers_path.exists() else None
     if numbers is None:
         print("Fig. 2: manuscript/ref_numbers.json not found, labels drawn without reference numbers")

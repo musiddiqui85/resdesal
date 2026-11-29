@@ -115,6 +115,63 @@ def fig_s1() -> None:
     print(f"largest difference over 300 events: {err:.3f} m3")
 
 
+def fig_s3() -> None:
+    """Bloom exposure of six Gulf of Oman sites (scripts/bloom_exposure.py): seasons (a) and pairs of sites (b)."""
+    import bloom_exposure as be
+
+    data = be.load()
+    fig, (a, b) = plt.subplots(1, 2, figsize=(WIDTH, 70 * MM), layout="constrained", width_ratios=[1.55, 1])
+
+    oc = be.season_scores(data, "occci", 0.5)
+    mo = be.season_scores(data, "modis", 0.5)
+    seasons = sorted(oc)
+    for k in seasons:
+        mean, lo, hi, _ = oc[k]
+        event = k == be.EVENT_SEASON
+        a.bar(k, mean, width=0.72, color=BLUE_STEPS[2] if event else BLUE_STEPS[0], lw=0)
+        a.plot([k, k], [lo, hi], color=INK2, lw=0.6)
+    a.plot(sorted(mo), [mo[k][0] for k in sorted(mo)], "o", ms=3, mfc="white", mec=INK, mew=0.7, zorder=3)
+    a.set_xlim(seasons[0] - 0.8, seasons[-1] + 0.8)
+    a.set_ylim(0, 0.40)
+    a.set_yticks([0, 0.1, 0.2, 0.3])
+    ticks = [k for k in seasons if k % 5 == 3]
+    a.set_xticks(ticks)
+    a.set_xticklabels([f"{k}–{(k + 1) % 100:02d}" for k in ticks])
+    a.set_xlabel("Season (July to June)")
+    a.set_ylabel("Share of valid days above 3 times" + chr(10) + "the seasonal median chlorophyll")
+    a.annotate("2008–09", (be.EVENT_SEASON, oc[be.EVENT_SEASON][2]), xytext=(5, -2), textcoords="offset points",
+               ha="left", va="top", fontsize=7)
+    a.bar([0], [0], color=BLUE_STEPS[0], lw=0, label="Merged product (OC-CCI), mean of six sites")
+    a.plot([], [], color=INK2, lw=0.6, label="Lowest and highest site")
+    a.plot([], [], "o", ms=3, mfc="white", mec=INK, mew=0.7, label="MODIS-Aqua alone, mean of six sites")
+    a.legend(loc="upper left", borderaxespad=0.1)
+    panel(a, "a")
+
+    pairs = [r for r in be.pair_rows(data) if r["product"] == "occci"]
+    base = float(np.mean([r["a_months_0.3"] / r["months"] for r in pairs]
+                         + [r["b_months_0.3"] / r["months"] for r in pairs]))
+    for r in pairs:
+        lo, hi = sorted((float(r["b_given_a_0.3"]), float(r["a_given_b_0.3"])))
+        gulf = "alghalilah" in (r["site_a"], r["site_b"])
+        colour = MUTED if gulf else BLUE_STEPS[1]
+        b.plot([r["distance_km"]] * 2, [lo, hi], color=colour, lw=1.0)
+        b.plot(r["distance_km"], (lo + hi) / 2, "o", ms=3.4, color=colour, mec="white", mew=0.3)
+    b.axhline(base, color=INK, lw=0.7, ls=(0, (4, 2)))
+    b.text(338, base + 0.015, f"all months: {base:.2f}", ha="right", va="bottom", fontsize=7)
+    b.plot([], [], "o-", ms=3.4, lw=1.0, color=BLUE_STEPS[1], label="Both sites on the Gulf of Oman")
+    b.plot([], [], "o-", ms=3.4, lw=1.0, color=MUTED, label="Pairs with Al Ghalilah (Arabian Gulf)")
+    b.legend(loc="upper right", borderaxespad=0.1)
+    b.set_xlim(0, 340)
+    b.set_ylim(0, 1)
+    b.set_xlabel("Distance between the two sites (km)")
+    b.set_ylabel("Share of bloom months at one site" + chr(10) + "in which the other also has one")
+    panel(b, "b")
+    finish(fig, (a, b))
+    save(fig, "figS3_bloom_exposure")
+
+
 if __name__ == "__main__":
     fig_s1()
     print("Wrote figures/figS1_verification")
+    fig_s3()
+    print("Wrote figures/figS3_bloom_exposure")
