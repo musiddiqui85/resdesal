@@ -1,0 +1,145 @@
+dc_share,max_uf_area,subsurface_cap_trains,basis,uf_replacement_share,threshold_uf_cost_share,note
+0.4,1.0,0,capital_musd,0.0,,MED cheaper at every cost tested
+0.4,1.0,0,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.4,1.0,0,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.4,1.0,0,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.4,1.0,1,capital_musd,0.0,,MED cheaper at every cost tested
+0.4,1.0,1,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.4,1.0,1,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.4,1.0,1,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.4,1.0,2,capital_musd,0.0,,MED cheaper at every cost tested
+0.4,1.0,2,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.4,1.0,2,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.4,1.0,2,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.4,1.25,0,capital_musd,0.0,,MED cheaper at every cost tested
+0.4,1.25,0,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.4,1.25,0,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.4,1.25,0,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.4,1.25,1,capital_musd,0.0,,MED cheaper at every cost tested
+0.4,1.25,1,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.4,1.25,1,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.4,1.25,1,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.4,1.25,2,capital_musd,0.0,,MED cheaper at every cost tested
+0.4,1.25,2,lifecycle_musd,0.0,0.21240014826660047,MED cheaper above
+0.4,1.25,2,lifecycle_musd,0.005,0.16514586644910773,MED cheaper above
+0.4,1.25,2,lifecycle_musd,0.01,0.117891584631615,MED cheaper above
+0.4,1.5,0,capital_musd,0.0,,MED cheaper at every cost tested
+0.4,1.5,0,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.4,1.5,0,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.4,1.5,0,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.4,1.5,1,capital_musd,0.0,,MED cheaper at every cost tested
+0.4,1.5,1,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.4,1.5,1,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.4,1.5,1,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.4,1.5,2,capital_musd,0.0,,MED cheaper at every cost tested
+0.4,1.5,2,lifecycle_musd,0.0,0.21957900797562727,MED cheaper above
+0.4,1.5,2,lifecycle_musd,0.005,0.17142829335778495,MED cheaper above
+0.4,1.5,2,lifecycle_musd,0.01,0.12645449099704806,MED cheaper above
+0.4,2.0,0,capital_musd,0.0,,MED cheaper at every cost tested
+0.4,2.0,0,lifecycle_musd,0.0,0.17294249549139565,MED cheaper above
+0.4,2.0,0,lifecycle_musd,0.005,0.12155352385848654,MED cheaper above
+0.4,2.0,0,lifecycle_musd,0.01,0.07843393185640961,MED cheaper above
+0.4,2.0,1,capital_musd,0.0,0.04473609488604214,MED cheaper above
+0.4,2.0,1,lifecycle_musd,0.0,0.2224710161863216,MED cheaper above
+0.4,2.0,1,lifecycle_musd,0.005,0.18035670528330566,MED cheaper above
+0.4,2.0,1,lifecycle_musd,0.01,0.12591970226737223,MED cheaper above
+0.4,2.0,2,capital_musd,0.0,0.04534982746721871,MED cheaper above
+0.4,2.0,2,lifecycle_musd,0.0,0.2239084154663523,MED cheaper above
+0.4,2.0,2,lifecycle_musd,0.005,0.17455453406134555,MED cheaper above
+0.4,2.0,2,lifecycle_musd,0.01,0.1302361645183596,MED cheaper above
+0.4,2.5,0,capital_musd,0.0,0.03817589423980468,MED cheaper above
+0.4,2.5,0,lifecycle_musd,0.0,0.21510523364267037,MED cheaper above
+0.4,2.5,0,lifecycle_musd,0.005,0.16785095182517762,MED cheaper above
+0.4,2.5,0,lifecycle_musd,0.01,0.12059667000768497,MED cheaper above
+0.4,2.5,1,capital_musd,0.0,0.04791044615958297,MED cheaper above
+0.4,2.5,1,lifecycle_musd,0.0,0.2224710161863216,MED cheaper above
+0.4,2.5,1,lifecycle_musd,0.005,0.18035670528330566,MED cheaper above
+0.4,2.5,1,lifecycle_musd,0.01,0.12591970226737223,MED cheaper above
+0.4,2.5,2,capital_musd,0.0,0.04585667076783677,MED cheaper above
+0.4,2.5,2,lifecycle_musd,0.0,0.2239084154663523,MED cheaper above
+0.4,2.5,2,lifecycle_musd,0.005,0.17455453406134555,MED cheaper above
+0.4,2.5,2,lifecycle_musd,0.01,0.1302361645183596,MED cheaper above
+0.4,3.0,0,capital_musd,0.0,0.051943322807090984,MED cheaper above
+0.4,3.0,0,lifecycle_musd,0.0,0.21510523364267037,MED cheaper above
+0.4,3.0,0,lifecycle_musd,0.005,0.16785095182517762,MED cheaper above
+0.4,3.0,0,lifecycle_musd,0.01,0.12059667000768497,MED cheaper above
+0.4,3.0,1,capital_musd,0.0,0.05077107511916969,MED cheaper above
+0.4,3.0,1,lifecycle_musd,0.0,0.2224710161863216,MED cheaper above
+0.4,3.0,1,lifecycle_musd,0.005,0.18035670528330566,MED cheaper above
+0.4,3.0,1,lifecycle_musd,0.01,0.12591970226737223,MED cheaper above
+0.4,3.0,2,capital_musd,0.0,0.05423744445139004,MED cheaper above
+0.4,3.0,2,lifecycle_musd,0.0,0.2239084154663523,MED cheaper above
+0.4,3.0,2,lifecycle_musd,0.005,0.17455453406134555,MED cheaper above
+0.4,3.0,2,lifecycle_musd,0.01,0.1302361645183596,MED cheaper above
+0.5,1.0,0,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,1.0,0,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.5,1.0,0,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.5,1.0,0,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.5,1.0,1,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,1.0,1,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.5,1.0,1,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.5,1.0,1,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.5,1.0,2,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,1.0,2,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.5,1.0,2,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.5,1.0,2,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.5,1.25,0,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,1.25,0,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.5,1.25,0,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.5,1.25,0,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.5,1.25,1,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,1.25,1,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.5,1.25,1,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.5,1.25,1,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.5,1.25,2,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,1.25,2,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.5,1.25,2,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.5,1.25,2,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.5,1.5,0,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,1.5,0,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.5,1.5,0,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.5,1.5,0,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.5,1.5,1,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,1.5,1,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.5,1.5,1,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.5,1.5,1,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.5,1.5,2,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,1.5,2,lifecycle_musd,0.0,,MED cheaper at every cost tested
+0.5,1.5,2,lifecycle_musd,0.005,,MED cheaper at every cost tested
+0.5,1.5,2,lifecycle_musd,0.01,,MED cheaper at every cost tested
+0.5,2.0,0,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,2.0,0,lifecycle_musd,0.0,0.13981620149553695,MED cheaper above
+0.5,2.0,0,lifecycle_musd,0.005,0.09256191967804397,MED cheaper above
+0.5,2.0,0,lifecycle_musd,0.01,0.045307637860551864,MED cheaper above
+0.5,2.0,1,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,2.0,1,lifecycle_musd,0.0,0.13981620149553636,MED cheaper above
+0.5,2.0,1,lifecycle_musd,0.005,0.09256191967804342,MED cheaper above
+0.5,2.0,1,lifecycle_musd,0.01,0.04530763786055088,MED cheaper above
+0.5,2.0,2,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,2.0,2,lifecycle_musd,0.0,0.1884316565816514,MED cheaper above
+0.5,2.0,2,lifecycle_musd,0.005,0.14117737476415887,MED cheaper above
+0.5,2.0,2,lifecycle_musd,0.01,0.09392309294666601,MED cheaper above
+0.5,2.5,0,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,2.5,0,lifecycle_musd,0.0,0.18153909409603572,MED cheaper above
+0.5,2.5,0,lifecycle_musd,0.005,0.1342848122785431,MED cheaper above
+0.5,2.5,0,lifecycle_musd,0.01,0.0870305304610501,MED cheaper above
+0.5,2.5,1,capital_musd,0.0,,MED cheaper at every cost tested
+0.5,2.5,1,lifecycle_musd,0.0,0.22381439735652736,MED cheaper above
+0.5,2.5,1,lifecycle_musd,0.005,0.1775495927441499,MED cheaper above
+0.5,2.5,1,lifecycle_musd,0.01,0.12751772531005284,MED cheaper above
+0.5,2.5,2,capital_musd,0.0,0.045348132173875184,MED cheaper above
+0.5,2.5,2,lifecycle_musd,0.0,0.2020445950510466,MED cheaper above
+0.5,2.5,2,lifecycle_musd,0.005,0.15183128552406486,MED cheaper above
+0.5,2.5,2,lifecycle_musd,0.01,0.1050512801651007,MED cheaper above
+0.5,3.0,0,capital_musd,0.0,0.04166401205522749,MED cheaper above
+0.5,3.0,0,lifecycle_musd,0.0,0.21239192716759053,MED cheaper above
+0.5,3.0,0,lifecycle_musd,0.005,0.16404759106033626,MED cheaper above
+0.5,3.0,0,lifecycle_musd,0.01,0.1189318576469184,MED cheaper above
+0.5,3.0,1,capital_musd,0.0,0.04113133453626745,MED cheaper above
+0.5,3.0,1,lifecycle_musd,0.0,0.22381439735652736,MED cheaper above
+0.5,3.0,1,lifecycle_musd,0.005,0.1775495927441499,MED cheaper above
+0.5,3.0,1,lifecycle_musd,0.01,0.12751772531005284,MED cheaper above
+0.5,3.0,2,capital_musd,0.0,0.041490195475337555,MED cheaper above
+0.5,3.0,2,lifecycle_musd,0.0,0.2020445950510466,MED cheaper above
+0.5,3.0,2,lifecycle_musd,0.005,0.15183128552406486,MED cheaper above
+0.5,3.0,2,lifecycle_musd,0.01,0.1050512801651007,MED cheaper above

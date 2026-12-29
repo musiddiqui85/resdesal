@@ -1,0 +1,41 @@
+dc_share,med_type,input,basis,switching_value,base_value,note
+0.4,"MED-TVC, base",steam_penalty,capital,,12.0,MED cheaper from 0.0 to 40.0
+0.4,"MED-TVC, base",steam_penalty,lifecycle,14.577471951906773,12.0,MED cheaper below
+0.4,"MED-TVC, base",steam_power_price,capital,,0.0448858158233006,MED cheaper from 0.0 to 0.2
+0.4,"MED-TVC, base",steam_power_price,lifecycle,0.054526810100196596,0.0448858158233006,MED cheaper below
+0.4,"MED-TVC, base",med_capex,capital,3438.8018899761223,2062.0,MED cheaper below
+0.4,"MED-TVC, base",med_capex,lifecycle,2388.525364207397,2062.0,MED cheaper below
+0.4,"MED-TVC, base",integration,capital,0.834472395235025,0.1,MED cheaper below
+0.4,"MED-TVC, base",integration,lifecycle,0.27418908856907365,0.1,MED cheaper below
+0.4,"MED-TVC, base",sub_premium,capital,,0.13,MED cheaper from 0.0 to 3.0
+0.4,"MED-TVC, base",sub_premium,lifecycle,,0.13,MED cheaper from 0.0 to 3.0
+0.4,Conventional MED,steam_penalty,capital,,6.0,MED cheaper from 0.0 to 40.0
+0.4,Conventional MED,steam_penalty,lifecycle,11.809794109303766,6.0,MED cheaper below
+0.4,Conventional MED,steam_power_price,capital,,0.0448858158233006,MED cheaper from 0.0 to 0.2
+0.4,Conventional MED,steam_power_price,lifecycle,0.08834870721702828,0.0448858158233006,MED cheaper below
+0.4,Conventional MED,med_capex,capital,3438.8018899761223,2460.0,MED cheaper below
+0.4,Conventional MED,med_capex,lifecycle,3196.0100023996824,2460.0,MED cheaper below
+0.4,Conventional MED,integration,capital,0.5376756418600053,0.1,MED cheaper below
+0.4,Conventional MED,integration,lifecycle,0.4291101636745225,0.1,MED cheaper below
+0.4,Conventional MED,sub_premium,capital,,0.13,MED cheaper from 0.0 to 3.0
+0.4,Conventional MED,sub_premium,lifecycle,,0.13,MED cheaper from 0.0 to 3.0
+0.5,"MED-TVC, base",steam_penalty,capital,,12.0,MED cheaper from 0.0 to 40.0
+0.5,"MED-TVC, base",steam_penalty,lifecycle,,12.0,MED cheaper from 0.0 to 40.0
+0.5,"MED-TVC, base",steam_power_price,capital,,0.0448858158233006,MED cheaper from 0.0 to 0.2
+0.5,"MED-TVC, base",steam_power_price,lifecycle,,0.0448858158233006,MED cheaper from 0.0 to 0.2
+0.5,"MED-TVC, base",med_capex,capital,3935.8411315296694,2062.0,MED cheaper below
+0.5,"MED-TVC, base",med_capex,lifecycle,2885.5646057650833,2062.0,MED cheaper below
+0.5,"MED-TVC, base",integration,capital,1.0996242699739014,0.1,MED cheaper below
+0.5,"MED-TVC, base",integration,lifecycle,0.53934096330795,0.1,MED cheaper below
+0.5,"MED-TVC, base",sub_premium,capital,,0.13,MED cheaper from 0.0 to 3.0
+0.5,"MED-TVC, base",sub_premium,lifecycle,,0.13,MED cheaper from 0.0 to 3.0
+0.5,Conventional MED,steam_penalty,capital,,6.0,MED cheaper from 0.0 to 40.0
+0.5,Conventional MED,steam_penalty,lifecycle,15.733240323734208,6.0,MED cheaper below
+0.5,Conventional MED,steam_power_price,capital,,0.0448858158233006,MED cheaper from 0.0 to 0.2
+0.5,Conventional MED,steam_power_price,lifecycle,0.11769988791229483,0.0448858158233006,MED cheaper below
+0.5,Conventional MED,med_capex,capital,3935.8411315296694,2460.0,MED cheaper below
+0.5,Conventional MED,med_capex,lifecycle,3693.0492439532295,2460.0,MED cheaper below
+0.5,Conventional MED,integration,capital,0.7599289612544453,0.1,MED cheaper below
+0.5,Conventional MED,integration,lifecycle,0.6513634830689625,0.1,MED cheaper below
+0.5,Conventional MED,sub_premium,capital,,0.13,MED cheaper from 0.0 to 3.0
+0.5,Conventional MED,sub_premium,lifecycle,,0.13,MED cheaper from 0.0 to 3.0

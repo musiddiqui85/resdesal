@@ -1,0 +1,193 @@
+daf_uf_output,case,dc_share,family,basis,cost_musd,capital_musd,lifecycle_musd,daf_uf_trains,uf_area,subsurface_trains,med_units,msf_units,site_b_trains,storage_days,steam
+0.4,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.4,No thermal,capital,64.457859375,64.457859375,192.9672489541631,13,1.125,0,0,0,0,2.5,-
+0.4,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.4,No thermal,lifecycle,183.52469031374335,66.631359375,183.52469031374335,9,1.625,0,0,0,0,2.5,-
+0.4,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.4,With MED,capital,79.9688335,79.9688335,242.54312588863112,10,1.25,0,1,0,0,2.5,CCGT
+0.4,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.4,With MED,lifecycle,242.54312588863112,79.9688335,242.54312588863112,10,1.25,0,1,0,0,2.5,CCGT
+0.4,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.5,No thermal,capital,83.54390625,83.54390625,243.4595094820855,15,1.25,0,0,0,0,2.0,-
+0.4,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.5,No thermal,lifecycle,239.56494856381272,88.16259375,239.56494856381272,11,1.75,0,0,0,0,2.0,-
+0.4,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.5,With MED,capital,98.647349125,98.647349125,302.89130425794184,15,1.125,0,1,0,0,2.0,CCGT
+0.4,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.5,With MED,lifecycle,298.02310311010086,104.4207085,298.02310311010086,10,1.75,0,1,0,0,2.0,CCGT
+0.4,+ extra UF area half effective,0.4,No thermal,capital,65.205,65.205,201.8495265659832,15,1.0,0,0,0,0,2.5,-
+0.4,+ extra UF area half effective,0.4,No thermal,lifecycle,201.8495265659832,65.205,201.8495265659832,15,1.0,0,0,0,0,2.5,-
+0.4,+ extra UF area half effective,0.4,With MED,capital,80.783896,80.783896,255.17304259109292,13,1.0,0,1,0,0,2.5,CCGT
+0.4,+ extra UF area half effective,0.4,With MED,lifecycle,255.17304259109292,80.783896,255.17304259109292,13,1.0,0,1,0,0,2.5,CCGT
+0.4,+ extra UF area half effective,0.5,No thermal,capital,98.89425,98.89425,281.8821343361458,16,1.375,0,0,0,0,2.0,-
+0.4,+ extra UF area half effective,0.5,No thermal,lifecycle,281.8821343361458,98.89425,281.8821343361458,16,1.375,0,0,0,0,2.0,-
+0.4,+ extra UF area half effective,0.5,With MED,capital,107.81680225,107.81680225,323.69629571599296,15,1.25,0,1,0,0,2.0,CCGT
+0.4,+ extra UF area half effective,0.5,With MED,lifecycle,323.69629571599296,107.81680225,323.69629571599296,15,1.25,0,1,0,0,2.0,CCGT
+0.4,+ seawater intake limited to 80%,0.4,No thermal,capital,65.205,65.205,201.8495265659832,15,1.0,0,0,0,0,2.5,-
+0.4,+ seawater intake limited to 80%,0.4,No thermal,lifecycle,201.8495265659832,65.205,201.8495265659832,15,1.0,0,0,0,0,2.5,-
+0.4,+ seawater intake limited to 80%,0.4,With MED,capital,80.783896,80.783896,255.17304259109292,13,1.0,0,1,0,0,2.5,CCGT
+0.4,+ seawater intake limited to 80%,0.4,With MED,lifecycle,255.17304259109292,80.783896,255.17304259109292,13,1.0,0,1,0,0,2.5,CCGT
+0.4,+ seawater intake limited to 80%,0.5,No thermal,capital,98.89425,98.89425,281.8821343361458,16,1.375,0,0,0,0,2.0,-
+0.4,+ seawater intake limited to 80%,0.5,No thermal,lifecycle,281.8821343361458,98.89425,281.8821343361458,16,1.375,0,0,0,0,2.0,-
+0.4,+ seawater intake limited to 80%,0.5,With MED,capital,116.986255375,116.986255375,344.50128717404414,15,1.375,0,1,0,0,2.0,CCGT
+0.4,+ seawater intake limited to 80%,0.5,With MED,lifecycle,337.0134696824958,118.61680225,337.0134696824958,15,1.25,0,1,0,0,2.2,CCGT
+0.4,+ thermal output 60%,0.4,No thermal,capital,65.205,65.205,201.8495265659832,15,1.0,0,0,0,0,2.5,-
+0.4,+ thermal output 60%,0.4,No thermal,lifecycle,201.8495265659832,65.205,201.8495265659832,15,1.0,0,0,0,0,2.5,-
+0.4,+ thermal output 60%,0.4,With MED,capital,85.130896,85.130896,268.6296776954918,14,1.0,0,1,0,0,2.5,CCGT
+0.4,+ thermal output 60%,0.4,With MED,lifecycle,265.82678176429516,89.423896,265.82678176429516,13,1.0,0,1,0,0,2.7,CCGT
+0.4,+ thermal output 60%,0.5,No thermal,capital,98.89425,98.89425,281.8821343361458,16,1.375,0,0,0,0,2.0,-
+0.4,+ thermal output 60%,0.5,No thermal,lifecycle,281.8821343361458,98.89425,281.8821343361458,16,1.375,0,0,0,0,2.0,-
+0.4,+ thermal output 60%,0.5,With MED,capital,116.986255375,116.986255375,344.50128717404414,15,1.375,0,1,0,0,2.0,CCGT
+0.4,+ thermal output 60%,0.5,With MED,lifecycle,344.50128717404414,116.986255375,344.50128717404414,15,1.375,0,1,0,0,2.0,CCGT
+0.4,+ one DAF + UF train and one MED unit out,0.4,No thermal,capital,69.552,69.552,215.3061616703821,16,1.0,0,0,0,0,2.5,-
+0.4,+ one DAF + UF train and one MED unit out,0.4,No thermal,lifecycle,215.3061616703821,69.552,215.3061616703821,16,1.0,0,0,0,0,2.5,-
+0.4,+ one DAF + UF train and one MED unit out,0.4,With MED,capital,98.647349125,98.647349125,302.89130425794184,15,1.125,0,1,0,0,2.5,CCGT
+0.4,+ one DAF + UF train and one MED unit out,0.4,With MED,lifecycle,298.06692155969404,102.43789600000001,298.06692155969404,15,1.0,0,1,0,0,2.8,CCGT
+0.4,+ one DAF + UF train and one MED unit out,0.5,No thermal,capital,108.675,108.675,304.0741252247337,16,1.5,0,0,0,0,2.0,-
+0.4,+ one DAF + UF train and one MED unit out,0.5,No thermal,lifecycle,304.0741252247337,108.675,304.0741252247337,16,1.5,0,0,0,0,2.0,-
+0.4,+ one DAF + UF train and one MED unit out,0.5,With MED,capital,144.49461475,144.49461475,406.9162615481976,15,1.75,0,1,0,0,2.0,CCGT
+0.4,+ one DAF + UF train and one MED unit out,0.5,With MED,lifecycle,399.42844405664925,146.125161625,399.42844405664925,15,1.625,0,1,0,0,2.2,CCGT
+0.4,"+ slow restart (7 days, 40%, derated to day 40)",0.4,No thermal,capital,69.552,69.552,215.3061616703821,16,1.0,0,0,0,0,2.5,-
+0.4,"+ slow restart (7 days, 40%, derated to day 40)",0.4,No thermal,lifecycle,215.3061616703821,69.552,215.3061616703821,16,1.0,0,0,0,0,2.5,-
+0.4,"+ slow restart (7 days, 40%, derated to day 40)",0.4,With MED,capital,98.647349125,98.647349125,302.89130425794184,15,1.125,0,1,0,0,2.5,CCGT
+0.4,"+ slow restart (7 days, 40%, derated to day 40)",0.4,With MED,lifecycle,302.89130425794184,98.647349125,302.89130425794184,15,1.125,0,1,0,0,2.5,CCGT
+0.4,"+ slow restart (7 days, 40%, derated to day 40)",0.5,No thermal,capital,108.675,108.675,304.0741252247337,16,1.5,0,0,0,0,2.0,-
+0.4,"+ slow restart (7 days, 40%, derated to day 40)",0.5,No thermal,lifecycle,304.0741252247337,108.675,304.0741252247337,16,1.5,0,0,0,0,2.0,-
+0.4,"+ slow restart (7 days, 40%, derated to day 40)",0.5,With MED,capital,144.49461475,144.49461475,406.9162615481976,15,1.75,0,1,0,0,2.0,CCGT
+0.4,"+ slow restart (7 days, 40%, derated to day 40)",0.5,With MED,lifecycle,406.08703103990064,151.52516162500004,406.08703103990064,15,1.625,0,1,0,0,2.3,CCGT
+0.4,+ release hold of 2 days,0.4,No thermal,capital,69.552,69.552,215.3061616703821,16,1.0,0,0,0,0,2.5,-
+0.4,+ release hold of 2 days,0.4,No thermal,lifecycle,215.3061616703821,69.552,215.3061616703821,16,1.0,0,0,0,0,2.5,-
+0.4,+ release hold of 2 days,0.4,With MED,capital,98.647349125,98.647349125,302.89130425794184,15,1.125,0,1,0,0,2.5,CCGT
+0.4,+ release hold of 2 days,0.4,With MED,lifecycle,302.89130425794184,98.647349125,302.89130425794184,15,1.125,0,1,0,0,2.5,CCGT
+0.4,+ release hold of 2 days,0.5,No thermal,capital,118.45575,118.45575,326.2661161133215,16,1.625,0,0,0,0,2.0,-
+0.4,+ release hold of 2 days,0.5,No thermal,lifecycle,317.39129919123644,119.475,317.39129919123644,16,1.5,0,0,0,0,2.2,-
+0.4,+ release hold of 2 days,0.5,With MED,capital,144.49461475,144.49461475,406.9162615481976,15,1.75,0,1,0,0,2.0,CCGT
+0.4,+ release hold of 2 days,0.5,With MED,lifecycle,406.9162615481976,144.49461475,406.9162615481976,15,1.75,0,1,0,0,2.0,CCGT
+0.4,+ tanks half full,0.4,No thermal,capital,79.33275,79.33275,237.49815255896996,16,1.125,0,0,0,0,2.5,-
+0.4,+ tanks half full,0.4,No thermal,lifecycle,237.49815255896996,79.33275,237.49815255896996,16,1.125,0,0,0,0,2.5,-
+0.4,+ tanks half full,0.4,With MED,capital,107.81680225,107.81680225,323.69629571599296,15,1.25,0,1,0,0,2.5,CCGT
+0.4,+ tanks half full,0.4,With MED,lifecycle,323.69629571599296,107.81680225,323.69629571599296,15,1.25,0,1,0,0,2.5,CCGT
+0.4,+ tanks half full,0.5,No thermal,capital,118.45575,118.45575,326.2661161133215,16,1.625,0,0,0,0,2.0,-
+0.4,+ tanks half full,0.5,No thermal,lifecycle,326.2661161133215,118.45575,326.2661161133215,16,1.625,0,0,0,0,2.0,-
+0.4,+ tanks half full,0.5,With MED,capital,176.89461475,176.89461475,446.86778344770596,15,1.75,0,1,0,0,2.6,CCGT
+0.4,+ tanks half full,0.5,With MED,lifecycle,446.86778344770596,176.89461475,446.86778344770596,15,1.75,0,1,0,0,2.6,CCGT
+0.2,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.4,No thermal,capital,141.19650000000004,141.19650000000004,364.4387157617128,16,1.75,0,0,0,0,2.8,-
+0.2,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.4,No thermal,lifecycle,364.4387157617128,141.19650000000004,364.4387157617128,16,1.75,0,0,0,0,2.8,-
+0.2,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.4,With MED,capital,144.49461475,144.49461475,406.9162615481976,15,1.75,0,1,0,0,2.5,CCGT
+0.2,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.4,With MED,lifecycle,395.79136903378054,145.1198335,395.79136903378054,14,1.75,0,1,0,0,2.7,CCGT
+0.2,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.5,No thermal,capital,333.4365,333.4365,601.4844123654626,16,1.75,0,0,0,0,5.8,-
+0.2,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.5,No thermal,lifecycle,601.4844123654626,333.4365,601.4844123654626,16,1.75,0,0,0,0,5.8,-
+0.2,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.5,With MED,capital,209.52707375000006,209.52707375000006,640.7488797333502,11,1.75,0,5,0,0,2.0,CCGT
+0.2,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.5,With MED,lifecycle,600.0152840624883,301.09461475,600.0152840624883,15,1.75,0,1,0,0,4.9,CCGT
+0.2,+ extra UF area half effective,0.4,No thermal,capital,275.1165,275.1165,529.5716729463476,16,1.75,0,0,0,0,5.9,-
+0.2,+ extra UF area half effective,0.4,No thermal,lifecycle,529.5716729463476,275.1165,529.5716729463476,16,1.75,0,0,0,0,5.9,-
+0.2,+ extra UF area half effective,0.4,With MED,capital,164.83448000000007,164.83448000000007,535.7502822135262,10,1.0,0,5,0,0,2.5,CCGT
+0.2,+ extra UF area half effective,0.4,With MED,lifecycle,516.4553172169984,177.70398487500003,516.4553172169984,13,1.625,0,3,0,0,2.7,CCGT
+0.2,+ extra UF area half effective,0.5,No thermal,capital,473.8365,473.8365,774.6076739299991,16,1.75,0,0,0,0,8.4,-
+0.2,+ extra UF area half effective,0.5,No thermal,lifecycle,774.6076739299991,473.8365,774.6076739299991,16,1.75,0,0,0,0,8.4,-
+0.2,+ extra UF area half effective,0.5,With MED,capital,224.89324075000005,224.89324075000005,716.75243596996,10,1.125,0,7,0,0,2.1,CCGT
+0.2,+ extra UF area half effective,0.5,With MED,lifecycle,712.3872592146049,232.47570412500005,712.3872592146049,11,1.625,0,6,0,0,2.1,CCGT
+0.2,+ seawater intake limited to 80%,0.4,No thermal,capital,275.1165,275.1165,529.5716729463476,16,1.75,0,0,0,0,5.9,-
+0.2,+ seawater intake limited to 80%,0.4,No thermal,lifecycle,529.5716729463476,275.1165,529.5716729463476,16,1.75,0,0,0,0,5.9,-
+0.2,+ seawater intake limited to 80%,0.4,With MED,capital,192.51960500000007,192.51960500000007,601.278408341807,12,1.25,0,5,0,0,2.6,CCGT
+0.2,+ seawater intake limited to 80%,0.4,With MED,lifecycle,540.0880012132257,252.49461475,540.0880012132257,15,1.75,0,1,0,0,5.0,CCGT
+0.2,+ seawater intake limited to 80%,0.5,No thermal,capital,473.8365,473.8365,774.6076739299991,16,1.75,0,0,0,0,8.4,-
+0.2,+ seawater intake limited to 80%,0.5,No thermal,lifecycle,774.6076739299991,473.8365,774.6076739299991,16,1.75,0,0,0,0,8.4,-
+0.2,+ seawater intake limited to 80%,0.5,With MED,capital,277.43703812500013,277.43703812500013,906.2733040836242,7,1.125,0,10,0,0,2.0,CCGT
+0.2,+ seawater intake limited to 80%,0.5,With MED,lifecycle,786.4557195935275,452.29461475,786.4557195935275,15,1.75,0,1,0,0,7.7,CCGT
+0.2,+ thermal output 60%,0.4,No thermal,capital,275.1165,275.1165,529.5716729463476,16,1.75,0,0,0,0,5.9,-
+0.2,+ thermal output 60%,0.4,No thermal,lifecycle,529.5716729463476,275.1165,529.5716729463476,16,1.75,0,0,0,0,5.9,-
+0.2,+ thermal output 60%,0.4,With MED,capital,233.79996975000006,233.79996975000006,720.9856659672578,11,1.75,0,6,0,0,2.5,CCGT
+0.2,+ thermal output 60%,0.4,With MED,lifecycle,561.3954795596302,269.77461475,561.3954795596302,15,1.75,0,1,0,0,5.4,CCGT
+0.2,+ thermal output 60%,0.5,No thermal,capital,473.8365,473.8365,774.6076739299991,16,1.75,0,0,0,0,8.4,-
+0.2,+ thermal output 60%,0.5,No thermal,lifecycle,774.6076739299991,473.8365,774.6076739299991,16,1.75,0,0,0,0,8.4,-
+0.2,+ thermal output 60%,0.5,With MED,capital,377.2215542500001,377.2215542500001,1178.6057274118996,5,1.75,0,13,0,0,2.4,CCGT
+0.2,+ thermal output 60%,0.5,With MED,lifecycle,806.4314805432819,468.49461475,806.4314805432819,15,1.75,0,1,0,0,8.0,CCGT
+0.2,+ one DAF + UF train and one MED unit out,0.4,No thermal,capital,305.3565,305.3565,566.8597600525554,16,1.75,0,0,0,0,6.6,-
+0.2,+ one DAF + UF train and one MED unit out,0.4,No thermal,lifecycle,566.8597600525554,305.3565,566.8597600525554,16,1.75,0,0,0,0,6.6,-
+0.2,+ one DAF + UF train and one MED unit out,0.4,With MED,capital,296.4960850000001,296.4960850000001,948.6357990937489,8,1.375,0,10,0,0,2.6,CCGT
+0.2,+ one DAF + UF train and one MED unit out,0.4,With MED,lifecycle,667.9328712916525,356.17461475,667.9328712916525,15,1.75,0,1,0,0,7.4,CCGT
+0.2,+ one DAF + UF train and one MED unit out,0.5,No thermal,capital,506.2365,506.2365,814.5591958295076,16,1.75,0,0,0,0,9.0,-
+0.2,+ one DAF + UF train and one MED unit out,0.5,No thermal,lifecycle,814.5591958295076,506.2365,814.5591958295076,16,1.75,0,0,0,0,9.0,-
+0.2,+ one DAF + UF train and one MED unit out,0.5,With MED,capital,423.7784195000001,423.7784195000001,1396.486633907372,2,1.25,0,17,0,0,2.0,CCGT
+0.2,+ one DAF + UF train and one MED unit out,0.5,With MED,lifecycle,919.6274592585555,560.29461475,919.6274592585555,15,1.75,0,1,0,0,9.7,CCGT
+0.2,"+ slow restart (7 days, 40%, derated to day 40)",0.4,No thermal,capital,335.5965,335.5965,604.1478471587632,16,1.75,0,0,0,0,7.3,-
+0.2,"+ slow restart (7 days, 40%, derated to day 40)",0.4,No thermal,lifecycle,604.1478471587632,335.5965,604.1478471587632,16,1.75,0,0,0,0,7.3,-
+0.2,"+ slow restart (7 days, 40%, derated to day 40)",0.4,With MED,capital,297.0664600000001,297.0664600000001,954.4049249514418,8,1.5,0,10,0,0,2.5,CCGT
+0.2,"+ slow restart (7 days, 40%, derated to day 40)",0.4,With MED,lifecycle,715.8746975710626,395.05461475,715.8746975710626,15,1.75,0,1,0,0,8.3,CCGT
+0.2,"+ slow restart (7 days, 40%, derated to day 40)",0.5,No thermal,capital,592.6365,592.6365,921.09658756153,16,1.75,0,0,0,0,10.6,-
+0.2,"+ slow restart (7 days, 40%, derated to day 40)",0.5,No thermal,lifecycle,921.09658756153,592.6365,921.09658756153,16,1.75,0,0,0,0,10.6,-
+0.2,"+ slow restart (7 days, 40%, derated to day 40)",0.5,With MED,capital,431.6236070000001,431.6236070000001,1408.6932186127706,2,1.5,0,17,0,0,2.1,CCGT
+0.2,"+ slow restart (7 days, 40%, derated to day 40)",0.5,With MED,lifecycle,1115.3114262820648,584.741855,1115.3114262820648,12,1.75,0,5,0,0,8.8,CCGT
+0.2,+ release hold of 2 days,0.4,No thermal,capital,383.1165,383.1165,662.7434126113756,16,1.75,0,0,0,0,8.4,-
+0.2,+ release hold of 2 days,0.4,No thermal,lifecycle,662.7434126113756,383.1165,662.7434126113756,16,1.75,0,0,0,0,8.4,-
+0.2,+ release hold of 2 days,0.4,With MED,capital,306.2768350000001,306.2768350000001,970.8277899823368,8,1.625,0,10,0,0,2.6,CCGT
+0.2,+ release hold of 2 days,0.4,With MED,lifecycle,774.470263023675,442.57461475,774.470263023675,15,1.75,0,1,0,0,9.4,CCGT
+0.2,+ release hold of 2 days,0.5,No thermal,capital,662.8365,662.8365,1007.6582183437981,16,1.75,0,0,0,0,11.9,-
+0.2,+ release hold of 2 days,0.5,No thermal,lifecycle,1007.6582183437981,662.8365,1007.6582183437981,16,1.75,0,0,0,0,11.9,-
+0.2,+ release hold of 2 days,0.5,With MED,capital,436.9121280000001,436.9121280000001,1444.2621522103348,0,1.0,0,18,0,0,2.0,CCGT
+0.2,+ release hold of 2 days,0.5,With MED,lifecycle,1195.2144700810816,649.541855,1195.2144700810816,12,1.75,0,5,0,0,10.0,CCGT
+0.2,+ tanks half full,0.4,No thermal,capital,560.2365,560.2365,881.1450656620217,16,1.75,0,0,0,0,12.5,-
+0.2,+ tanks half full,0.4,No thermal,lifecycle,881.1450656620217,560.2365,881.1450656620217,16,1.75,0,0,0,0,12.5,-
+0.2,+ tanks half full,0.4,With MED,capital,327.42532475000013,327.42532475000013,1040.3819399729189,7,1.75,0,11,0,0,2.6,CCGT
+0.2,+ tanks half full,0.4,With MED,lifecycle,1008.7740345500424,498.34185500000007,1008.7740345500424,12,1.75,0,5,0,0,9.0,CCGT
+0.2,+ tanks half full,0.5,No thermal,capital,986.8365000000001,986.8365000000001,1407.1734373388824,16,1.75,0,0,0,0,17.9,-
+0.2,+ tanks half full,0.5,No thermal,lifecycle,1407.1734373388824,986.8365000000001,1407.1734373388824,16,1.75,0,0,0,0,17.9,-
+0.2,+ tanks half full,0.5,With MED,capital,461.18502400000017,461.18502400000017,1524.4989384442422,0,1.0,0,19,0,0,2.0,CCGT
+0.2,+ tanks half full,0.5,With MED,lifecycle,1483.7653427733803,552.7525650000001,1483.7653427733803,4,1.75,0,15,0,0,4.9,CCGT
+0.1,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.4,No thermal,capital,456.5565000000001,456.5565000000001,753.3001955835948,16,1.75,0,0,0,0,10.1,-
+0.1,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.4,No thermal,lifecycle,753.3001955835948,456.5565000000001,753.3001955835948,16,1.75,0,0,0,0,10.1,-
+0.1,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.4,With MED,capital,191.64527200000006,191.64527200000006,628.9406791593468,5,1.0,0,7,0,0,2.5,CCGT
+0.1,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.4,With MED,lifecycle,622.8324004086,192.12072512500006,622.8324004086,3,1.625,0,7,0,0,2.5,CCGT
+0.1,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.5,No thermal,capital,662.8365,662.8365,1007.6582183437981,16,1.75,0,0,0,0,11.9,-
+0.1,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.5,No thermal,lifecycle,1007.6582183437981,662.8365,1007.6582183437981,16,1.75,0,0,0,0,11.9,-
+0.1,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.5,With MED,capital,242.7289600000001,242.7289600000001,802.3678623390748,0,1.0,0,10,0,0,2.0,CCGT
+0.1,"Longest bloom, base responses, tanks 75% full, extra UF fully effective",0.5,With MED,lifecycle,802.3678623390748,242.7289600000001,802.3678623390748,0,1.0,0,10,0,0,2.0,CCGT
+0.1,+ extra UF area half effective,0.4,No thermal,capital,525.6765,525.6765,838.5301089692126,16,1.75,0,0,0,0,11.7,-
+0.1,+ extra UF area half effective,0.4,No thermal,lifecycle,790.6080770233033,536.112,790.6080770233033,16,1.0,0,0,0,0,13.3,-
+0.1,+ extra UF area half effective,0.4,With MED,capital,191.64527200000006,191.64527200000006,628.9406791593468,5,1.0,0,7,0,0,2.5,CCGT
+0.1,+ extra UF area half effective,0.4,With MED,lifecycle,625.5799386765659,221.75027200000008,625.5799386765659,0,1.0,0,7,0,0,3.7,CCGT
+0.1,+ extra UF area half effective,0.5,No thermal,capital,733.0365000000002,733.0365000000002,1094.2198491260667,16,1.75,0,0,0,0,13.2,-
+0.1,+ extra UF area half effective,0.5,No thermal,lifecycle,1047.6295345768074,744.552,1047.6295345768074,16,1.0,0,0,0,0,14.5,-
+0.1,+ extra UF area half effective,0.5,With MED,capital,242.7289600000001,242.7289600000001,802.3678623390748,0,1.0,0,10,0,0,2.0,CCGT
+0.1,+ extra UF area half effective,0.5,With MED,lifecycle,802.3678623390748,242.7289600000001,802.3678623390748,0,1.0,0,10,0,0,2.0,CCGT
+0.1,+ seawater intake limited to 80%,0.4,No thermal,capital,525.6765,525.6765,838.5301089692126,16,1.75,0,0,0,0,11.7,-
+0.1,+ seawater intake limited to 80%,0.4,No thermal,lifecycle,790.6080770233033,536.112,790.6080770233033,16,1.0,0,0,0,0,13.3,-
+0.1,+ seawater intake limited to 80%,0.4,With MED,capital,235.16484525000007,235.16484525000007,770.8229780015845,3,1.25,0,9,0,0,2.5,CCGT
+0.1,+ seawater intake limited to 80%,0.4,With MED,lifecycle,765.5279794662544,241.9191680000001,765.5279794662544,8,1.0,0,8,0,0,2.8,CCGT
+0.1,+ seawater intake limited to 80%,0.5,No thermal,capital,733.0365000000002,733.0365000000002,1094.2198491260667,16,1.75,0,0,0,0,13.2,-
+0.1,+ seawater intake limited to 80%,0.5,No thermal,lifecycle,1047.6295345768074,744.552,1047.6295345768074,16,1.0,0,0,0,0,14.5,-
+0.1,+ seawater intake limited to 80%,0.5,With MED,capital,302.41393950000014,302.41393950000014,995.3027027378346,2,1.25,0,12,0,0,2.0,CCGT
+0.1,+ seawater intake limited to 80%,0.5,With MED,lifecycle,993.7762421694017,308.2556426250001,993.7762421694017,1,1.375,0,12,0,0,2.2,CCGT
+0.1,+ thermal output 60%,0.4,No thermal,capital,525.6765,525.6765,838.5301089692126,16,1.75,0,0,0,0,11.7,-
+0.1,+ thermal output 60%,0.4,No thermal,lifecycle,790.6080770233033,536.112,790.6080770233033,16,1.0,0,0,0,0,13.3,-
+0.1,+ thermal output 60%,0.4,With MED,capital,305.98901225000014,305.98901225000014,996.219086331289,7,1.25,0,11,0,0,2.5,CCGT
+0.1,+ thermal output 60%,0.4,With MED,lifecycle,809.1674795976095,530.063896,809.1674795976095,13,1.0,0,1,0,0,12.9,CCGT
+0.1,+ thermal output 60%,0.5,No thermal,capital,733.0365000000002,733.0365000000002,1094.2198491260667,16,1.75,0,0,0,0,13.2,-
+0.1,+ thermal output 60%,0.5,No thermal,lifecycle,1047.6295345768074,744.552,1047.6295345768074,16,1.0,0,0,0,0,14.5,-
+0.1,+ thermal output 60%,0.5,With MED,capital,399.5055235000001,399.5055235000001,1316.2498476734645,2,1.25,0,16,0,0,2.0,CCGT
+0.1,+ thermal output 60%,0.5,With MED,lifecycle,1067.3811934098678,746.036896,1067.3811934098678,12,1.0,0,1,0,0,14.4,CCGT
+0.1,+ one DAF + UF train and one MED unit out,0.4,No thermal,capital,546.13575,546.13575,853.6262051868325,16,1.625,0,0,0,0,12.4,-
+0.1,+ one DAF + UF train and one MED unit out,0.4,No thermal,lifecycle,809.6841771633705,656.64,809.6841771633705,0,1.0,0,0,0,0,17.7,-
+0.1,+ one DAF + UF train and one MED unit out,0.4,With MED,capital,337.2556480000001,337.2556480000001,1102.231631044994,4,1.0,0,13,0,0,2.6,CCGT
+0.1,+ one DAF + UF train and one MED unit out,0.4,With MED,lifecycle,894.6763152590197,586.277896,894.6763152590197,15,1.0,0,1,0,0,14.0,CCGT
+0.1,+ one DAF + UF train and one MED unit out,0.5,No thermal,capital,754.6365000000001,754.6365000000001,1120.854197059072,16,1.75,0,0,0,0,13.6,-
+0.1,+ one DAF + UF train and one MED unit out,0.5,No thermal,lifecycle,1103.1045632149019,756.675,1103.1045632149019,16,1.5,0,0,0,0,14.0,-
+0.1,+ one DAF + UF train and one MED unit out,0.5,With MED,capital,436.9121280000001,436.9121280000001,1444.2621522103348,0,1.0,0,18,0,0,2.0,CCGT
+0.1,+ one DAF + UF train and one MED unit out,0.5,With MED,lifecycle,1213.5315431262086,780.16448,1213.5315431262086,0,1.0,0,5,0,0,14.2,CCGT
+0.1,"+ slow restart (7 days, 40%, derated to day 40)",0.4,No thermal,capital,629.3565,629.3565,966.3749790476396,16,1.75,0,0,0,0,14.1,-
+0.1,"+ slow restart (7 days, 40%, derated to day 40)",0.4,No thermal,lifecycle,934.4335558615335,652.752,934.4335558615335,16,1.0,0,0,0,0,16.0,-
+0.1,"+ slow restart (7 days, 40%, derated to day 40)",0.4,With MED,capital,337.2826480000001,337.2826480000001,1110.361396562792,5,1.0,0,13,0,0,2.5,CCGT
+0.1,"+ slow restart (7 days, 40%, derated to day 40)",0.4,With MED,lifecycle,1038.8903566912393,634.7696880000001,1038.8903566912393,13,1.0,0,3,0,0,14.2,CCGT
+0.1,"+ slow restart (7 days, 40%, derated to day 40)",0.5,No thermal,capital,1235.2365,1235.2365,1713.4684385684468,16,1.75,0,0,0,0,22.5,-
+0.1,"+ slow restart (7 days, 40%, derated to day 40)",0.5,No thermal,lifecycle,1713.4684385684468,1235.2365,1713.4684385684468,16,1.75,0,0,0,0,22.5,-
+0.1,"+ slow restart (7 days, 40%, derated to day 40)",0.5,With MED,capital,436.9121280000001,436.9121280000001,1444.2621522103348,0,1.0,0,18,0,0,2.0,CCGT
+0.1,"+ slow restart (7 days, 40%, derated to day 40)",0.5,With MED,lifecycle,1382.9749002821102,626.8308560000002,1382.9749002821102,7,1.0,0,11,0,0,8.1,CCGT
+0.1,+ release hold of 2 days,0.4,No thermal,capital,707.1165,707.1165,1062.2586316064596,16,1.75,0,0,0,0,15.9,-
+0.1,+ release hold of 2 days,0.4,No thermal,lifecycle,1046.2978171801572,743.4720000000001,1046.2978171801572,16,1.0,0,0,0,0,18.1,-
+0.1,+ release hold of 2 days,0.4,With MED,capital,348.46054400000014,348.46054400000014,1133.968746447907,0,1.0,0,14,0,0,2.7,CCGT
+0.1,+ release hold of 2 days,0.4,With MED,lifecycle,1112.4419874651085,441.6649600000001,1112.4419874651085,8,1.0,0,10,0,0,6.3,CCGT
+0.1,+ release hold of 2 days,0.5,No thermal,capital,1343.2365,1343.2365,1846.6401782334747,16,1.75,0,0,0,0,24.5,-
+0.1,+ release hold of 2 days,0.5,No thermal,lifecycle,1846.6401782334747,1343.2365,1846.6401782334747,16,1.75,0,0,0,0,24.5,-
+0.1,+ release hold of 2 days,0.5,With MED,capital,436.9121280000001,436.9121280000001,1444.2621522103348,0,1.0,0,18,0,0,2.0,CCGT
+0.1,+ release hold of 2 days,0.5,With MED,lifecycle,1436.6023379224114,553.0934400000001,1436.6023379224114,0,1.0,0,15,0,0,5.5,CCGT
+0.1,+ tanks half full,0.4,No thermal,capital,1052.7165,1052.7165,1488.4081985345495,16,1.75,0,0,0,0,23.9,-
+0.1,+ tanks half full,0.4,No thermal,lifecycle,1488.4081985345495,1052.7165,1488.4081985345495,16,1.75,0,0,0,0,23.9,-
+0.1,+ tanks half full,0.4,With MED,capital,362.09891900000014,362.09891900000014,1188.2375431365942,4,1.25,0,14,0,0,2.5,CCGT
+0.1,+ tanks half full,0.4,With MED,lifecycle,1187.7952868655022,365.8485440000001,1187.7952868655022,4,1.0,0,14,0,0,2.7,CCGT
+0.1,+ tanks half full,0.5,No thermal,capital,2002.0365,2002.0365,2658.987790190146,16,1.75,0,0,0,0,36.7,-
+0.1,+ tanks half full,0.5,No thermal,lifecycle,2658.987790190146,2002.0365,2658.987790190146,16,1.75,0,0,0,0,36.7,-
+0.1,+ tanks half full,0.5,With MED,capital,461.18502400000017,461.18502400000017,1524.4989384442422,0,1.0,0,19,0,0,2.0,CCGT
+0.1,+ tanks half full,0.5,With MED,lifecycle,1497.5308480763458,480.1121280000001,1497.5308480763458,0,1.0,0,18,0,0,2.8,CCGT

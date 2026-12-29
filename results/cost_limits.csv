@@ -1,0 +1,349 @@
+range,input,dc_share,short_recovery,basis,low,base,high,margin_at_low,margin_at_high,switching_value,note
+sourced,swro_capex,0.4,none,capital,1120.0,1449.0,1750.0,-161.09417000000002,-272.344404,,MED cheaper over the range
+sourced,swro_capex,0.4,none,lifecycle,1120.0,1449.0,1750.0,-10.539274604990169,-124.75782161943914,,MED cheaper over the range
+sourced,med_capex,0.4,none,capital,1768.0,2062.0,3388.0,-266.393676,-15.263144000000068,,MED cheaper over the range
+sourced,med_capex,0.4,none,lifecycle,1768.0,2062.0,3388.0,-122.16906164608406,29.514651430033837,2653.6161499023438,MED cheaper below
+sourced,msf_capex,0.4,none,capital,2504.0,3093.0,4566.0,-215.75752,-215.75752,,MED cheaper over the range
+sourced,msf_capex,0.4,none,lifecycle,2504.0,3093.0,4566.0,-63.1453098512352,-63.1453098512352,,MED cheaper over the range
+sourced,storage_capex,0.4,none,capital,130.0,180.0,205.0,-129.35752000000002,-258.9575200000001,,MED cheaper over the range
+sourced,storage_capex,0.4,none,lifecycle,130.0,180.0,205.0,1.3780300940170491,-116.35918555814783,132.73902893066406,MED cheaper above
+sourced,daf_premium,0.4,none,capital,0.05,0.08,0.18,-205.97677,-268.67087399999986,,MED cheaper over the range
+sourced,daf_premium,0.4,none,lifecycle,0.05,0.08,0.18,-55.10506606895922,-118.51224406448625,,MED cheaper over the range
+sourced,sub_premium,0.4,none,capital,0.045,0.13,0.35,-215.75752,-215.75752,,MED cheaper over the range
+sourced,sub_premium,0.4,none,lifecycle,0.045,0.13,0.35,-63.1453098512352,-63.1453098512352,,MED cheaper over the range
+sourced,steam_penalty,0.4,none,capital,8.4,12.0,15.5,-215.75752,-215.75752,,MED cheaper over the range
+sourced,steam_penalty,0.4,none,lifecycle,8.4,12.0,15.5,-154.78384691690928,-5.9567970588447,,MED cheaper over the range
+sourced,msf_steam_penalty,0.4,none,capital,8.9,14.0,17.2,-215.75752,-215.75752,,MED cheaper over the range
+sourced,msf_steam_penalty,0.4,none,lifecycle,8.9,14.0,17.2,-63.1453098512352,-63.1453098512352,,MED cheaper over the range
+sourced,power_price,0.4,none,capital,0.02919441968666209,0.05595597106610234,0.05838883937332418,-215.75752,-215.75752,,MED cheaper over the range
+sourced,power_price,0.4,none,lifecycle,0.02919441968666209,0.05595597106610234,0.05838883937332418,-42.50355079036797,-65.43614413087153,,MED cheaper over the range
+sourced,steam_power_price,0.4,none,capital,0.014636679072815411,0.0448858158233006,0.05952249489611601,-215.75752,-215.75752,,MED cheaper over the range
+sourced,steam_power_price,0.4,none,lifecycle,0.014636679072815411,0.0448858158233006,0.05952249489611601,-291.8526878879629,-3.8538351899410372,,MED cheaper over the range
+sourced,gas_price,0.4,none,capital,2.0407446756345924,2.0407446756345924,9.0,-215.75752,-215.75752,,MED cheaper over the range
+sourced,gas_price,0.4,none,lifecycle,2.0407446756345924,2.0407446756345924,9.0,-63.1453098512352,-63.1453098512352,,MED cheaper over the range
+sourced,rate,0.4,none,capital,0.03,0.07,0.1,-215.75752,-215.75752,,MED cheaper over the range
+sourced,rate,0.4,none,lifecycle,0.03,0.07,0.1,-9.079445001174804,-96.84433060820606,,MED cheaper over the range
+sourced,life_years,0.4,none,capital,20.0,25,30.0,-215.75752,-215.75752,,MED cheaper over the range
+sourced,life_years,0.4,none,lifecycle,20.0,25,30.0,-76.97130556595062,-55.042606135041865,,MED cheaper over the range
+sourced,a_med,0.4,none,capital,0.88,0.9,0.95,-215.75752,-215.75752,,MED cheaper over the range
+sourced,a_med,0.4,none,lifecycle,0.88,0.9,0.95,-68.68010813476383,-51.96607296598063,,MED cheaper over the range
+sourced,boiler_eff,0.4,none,capital,0.8,0.85,0.9,-215.75752,-215.75752,,MED cheaper over the range
+sourced,boiler_eff,0.4,none,lifecycle,0.8,0.85,0.9,-63.1453098512352,-63.1453098512352,,MED cheaper over the range
+sourced,boiler_usd_per_kw,0.4,none,capital,80.0,120.0,170.0,-215.75752,-215.75752,,MED cheaper over the range
+sourced,boiler_usd_per_kw,0.4,none,lifecycle,80.0,120.0,170.0,-63.1453098512352,-63.1453098512352,,MED cheaper over the range
+sourced,ro_energy,0.4,none,capital,2.8,3.5,5.4,-215.75752,-215.75752,,MED cheaper over the range
+sourced,ro_energy,0.4,none,lifecycle,2.8,3.5,5.4,-45.37352798599636,-123.38760673491106,,MED cheaper over the range
+sourced,med_electricity,0.4,none,capital,1.2,1.8,2.5,-215.75752,-215.75752,,MED cheaper over the range
+sourced,med_electricity,0.4,none,lifecycle,1.2,1.8,2.5,-82.13168454774961,-45.37352798599636,,MED cheaper over the range
+sourced,fixed_om,0.4,none,capital,0.015,0.02,0.04,-215.75752,-215.75752,,MED cheaper over the range
+sourced,fixed_om,0.4,none,lifecycle,0.015,0.02,0.04,-68.64240122268825,-44.56866293625637,,MED cheaper over the range
+sourced,storage_om,0.4,none,capital,0.005,0.02,0.02,-215.75752,-215.75752,,MED cheaper over the range
+sourced,storage_om,0.4,none,lifecycle,0.005,0.02,0.02,-16.325874074283092,-63.1453098512352,,MED cheaper over the range
+sourced,daf_opex,0.4,none,capital,0.01,0.02,0.06,-215.75752,-215.75752,,MED cheaper over the range
+sourced,daf_opex,0.4,none,lifecycle,0.01,0.02,0.06,-57.083989900645975,-111.48452885010374,,MED cheaper over the range
+sourced,integration,0.4,none,capital,0.04,0.1,0.15,-234.08663800000005,-200.48325500000004,,MED cheaper over the range
+sourced,integration,0.4,none,lifecycle,0.04,0.1,0.15,-85.69160571607733,-48.077899168608155,,MED cheaper over the range
+sourced,uf_area_cost,0.4,none,capital,0.04,0.09,0.2,-215.75752,-215.75752,,MED cheaper over the range
+sourced,uf_area_cost,0.4,none,lifecycle,0.04,0.09,0.2,-63.1453098512352,-63.1453098512352,,MED cheaper over the range
+sourced,uf_replacement,0.4,none,capital,0.0043,0.008,0.0106,-215.75752,-215.75752,,MED cheaper over the range
+sourced,uf_replacement,0.4,none,lifecycle,0.0043,0.008,0.0106,-53.77355652719939,-72.96882427693106,,MED cheaper over the range
+wide,med_capex,0.4,none,capital,1449.0,2062.0,6000.0,-333.93673575,74.83712999999995,3703.903280639649,MED cheaper below
+wide,med_capex,0.4,none,lifecycle,1449.0,2062.0,6000.0,-192.62700779268278,134.48963778629957,2653.6233673095703,MED cheaper below
+wide,steam_penalty,0.4,none,capital,0.0,12.0,40.0,-215.75752,-215.75752,,MED cheaper over the range
+wide,steam_penalty,0.4,none,lifecycle,0.0,12.0,40.0,-416.16740118467624,-1.6373857773116924,,MED cheaper over the range
+wide,steam_power_price,0.4,none,capital,0.0,0.0448858158233006,0.2,-215.75752,-215.75752,,MED cheaper over the range
+wide,steam_power_price,0.4,none,lifecycle,0.0,0.0448858158233006,0.2,-416.16740118467624,-1.6373857773116924,,MED cheaper over the range
+wide,integration,0.4,none,capital,0.0,0.1,2.0,-246.30605000000008,62.57030999999989,0.9758850097656251,MED cheaper below
+wide,integration,0.4,none,lifecycle,0.0,0.1,2.0,-100.75901639870438,119.36376964224644,0.41560668945312507,MED cheaper below
+wide,storage_capex,0.4,none,capital,50.0,180.0,400.0,-0.4741040000000396,-595.9175200000002,,MED cheaper over the range
+wide,storage_capex,0.4,none,lifecycle,50.0,180.0,400.0,43.105175189059196,-531.8550133130354,132.73941040039062,MED cheaper above
+sourced,swro_capex,0.4,half,capital,1120.0,1449.0,1750.0,-117.07314849999995,-228.61241962499994,,MED cheaper over the range
+sourced,swro_capex,0.4,half,lifecycle,1120.0,1449.0,1750.0,-9.144474173575304,-120.31546457502145,,MED cheaper over the range
+sourced,med_capex,0.4,half,capital,1768.0,2062.0,3388.0,-222.66169162499997,-2.0071345000000065,,MED cheaper over the range
+sourced,med_capex,0.4,half,lifecycle,1768.0,2062.0,3388.0,-117.72670460166637,33.95700847445153,2543.0816040039062,MED cheaper below
+sourced,msf_capex,0.4,half,capital,2504.0,3093.0,4566.0,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,msf_capex,0.4,half,lifecycle,2504.0,3093.0,4566.0,-58.70295280681751,-58.70295280681751,,MED cheaper over the range
+sourced,storage_capex,0.4,half,capital,130.0,180.0,205.0,-112.74126999999999,-199.56201999999996,,MED cheaper over the range
+sourced,storage_capex,0.4,half,lifecycle,130.0,180.0,205.0,1.3780300940170491,-99.91817572154378,132.73902893066406,MED cheaper above
+sourced,daf_premium,0.4,half,capital,0.05,0.08,0.18,-160.98126999999994,-225.55018649999988,,MED cheaper over the range
+sourced,daf_premium,0.4,half,lifecycle,0.05,0.08,0.18,-50.66270902454153,-114.06988702006845,,MED cheaper over the range
+sourced,sub_premium,0.4,half,capital,0.045,0.13,0.35,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,sub_premium,0.4,half,lifecycle,0.045,0.13,0.35,-58.70295280681751,-58.70295280681751,,MED cheaper over the range
+sourced,steam_penalty,0.4,half,capital,8.4,12.0,15.5,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,steam_penalty,0.4,half,lifecycle,8.4,12.0,15.5,-150.3414898724916,-1.5144400144270094,,MED cheaper over the range
+sourced,msf_steam_penalty,0.4,half,capital,8.9,14.0,17.2,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,msf_steam_penalty,0.4,half,lifecycle,8.9,14.0,17.2,-58.70295280681751,-58.70295280681751,,MED cheaper over the range
+sourced,power_price,0.4,half,capital,0.02919441968666209,0.05595597106610234,0.05838883937332418,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,power_price,0.4,half,lifecycle,0.02919441968666209,0.05595597106610234,0.05838883937332418,-38.06119374595028,-60.993787086453835,,MED cheaper over the range
+sourced,steam_power_price,0.4,half,capital,0.014636679072815411,0.0448858158233006,0.05952249489611601,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,steam_power_price,0.4,half,lifecycle,0.014636679072815411,0.0448858158233006,0.05952249489611601,-287.4103308435452,0.5885218544766531,0.05909004701844828,MED cheaper below
+sourced,gas_price,0.4,half,capital,2.0407446756345924,2.0407446756345924,9.0,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,gas_price,0.4,half,lifecycle,2.0407446756345924,2.0407446756345924,9.0,-58.70295280681751,-58.70295280681751,,MED cheaper over the range
+sourced,rate,0.4,half,capital,0.03,0.07,0.1,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,rate,0.4,half,lifecycle,0.03,0.07,0.1,-8.282978686969159,-86.89461807420332,,MED cheaper over the range
+sourced,life_years,0.4,half,capital,20.0,25,30.0,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,life_years,0.4,half,lifecycle,20.0,25,30.0,-71.85822549357601,-51.07846533981876,,MED cheaper over the range
+sourced,a_med,0.4,half,capital,0.88,0.9,0.95,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,a_med,0.4,half,lifecycle,0.88,0.9,0.95,-64.23775109034614,-47.52371592156294,,MED cheaper over the range
+sourced,boiler_eff,0.4,half,capital,0.8,0.85,0.9,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,boiler_eff,0.4,half,lifecycle,0.8,0.85,0.9,-58.70295280681751,-58.70295280681751,,MED cheaper over the range
+sourced,boiler_usd_per_kw,0.4,half,capital,80.0,120.0,170.0,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,boiler_usd_per_kw,0.4,half,lifecycle,80.0,120.0,170.0,-58.70295280681751,-58.70295280681751,,MED cheaper over the range
+sourced,ro_energy,0.4,half,capital,2.8,3.5,5.4,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,ro_energy,0.4,half,lifecycle,2.8,3.5,5.4,-40.93117094157867,-118.94524969049337,,MED cheaper over the range
+sourced,med_electricity,0.4,half,capital,1.2,1.8,2.5,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,med_electricity,0.4,half,lifecycle,1.2,1.8,2.5,-77.68932750333192,-40.93117094157867,,MED cheaper over the range
+sourced,fixed_om,0.4,half,capital,0.015,0.02,0.04,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,fixed_om,0.4,half,lifecycle,0.015,0.02,0.04,-63.63014025991697,-42.40592156525281,,MED cheaper over the range
+sourced,storage_om,0.4,half,capital,0.005,0.02,0.02,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,storage_om,0.4,half,lifecycle,0.005,0.02,0.02,-15.659277979619674,-58.70295280681751,,MED cheaper over the range
+sourced,daf_opex,0.4,half,capital,0.01,0.02,0.06,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,daf_opex,0.4,half,lifecycle,0.01,0.02,0.06,-52.64163285622817,-107.04217180568605,,MED cheaper over the range
+sourced,integration,0.4,half,capital,0.04,0.1,0.15,-189.091138,-155.487755,,MED cheaper over the range
+sourced,integration,0.4,half,lifecycle,0.04,0.1,0.15,-81.24924867165964,-43.635542124190465,,MED cheaper over the range
+sourced,uf_area_cost,0.4,half,capital,0.04,0.09,0.2,-140.69741599999998,-215.75752,,MED cheaper over the range
+sourced,uf_area_cost,0.4,half,lifecycle,0.04,0.09,0.2,-41.3364700648101,-63.1453098512352,,MED cheaper over the range
+sourced,uf_replacement,0.4,half,capital,0.0043,0.008,0.0106,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+sourced,uf_replacement,0.4,half,lifecycle,0.0043,0.008,0.0106,-37.99293561105344,-71.8192454274448,,MED cheaper over the range
+wide,med_capex,0.4,half,capital,1449.0,2062.0,6000.0,-288.94123575,84.12934874999996,3418.7991302490236,MED cheaper below
+wide,med_capex,0.4,half,lifecycle,1449.0,2062.0,6000.0,-188.18465074826508,138.93199483071726,2543.070510864258,MED cheaper below
+wide,steam_penalty,0.4,half,capital,0.0,12.0,40.0,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+wide,steam_penalty,0.4,half,lifecycle,0.0,12.0,40.0,-411.72504414025855,2.804971267105998,15.7974853515625,MED cheaper below
+wide,steam_power_price,0.4,half,capital,0.0,0.0448858158233006,0.2,-170.76201999999995,-170.76201999999995,,MED cheaper over the range
+wide,steam_power_price,0.4,half,lifecycle,0.0,0.0448858158233006,0.2,-411.72504414025855,2.804971267105998,0.05908996582031249,MED cheaper below
+wide,integration,0.4,half,capital,0.0,0.1,2.0,-201.82587562500004,71.86252875000002,0.823797607421875,MED cheaper below
+wide,integration,0.4,half,lifecycle,0.0,0.1,2.0,-96.31665935428668,123.80612668666413,0.356634521484375,MED cheaper below
+wide,storage_capex,0.4,half,capital,50.0,180.0,400.0,-0.4741040000000396,-424.20202,,MED cheaper over the range
+wide,storage_capex,0.4,half,lifecycle,50.0,180.0,400.0,43.105175189059196,-380.90724735916933,132.73941040039062,MED cheaper above
+sourced,swro_capex,0.4,all,capital,1120.0,1449.0,1750.0,-49.69323050000003,-136.12556024999992,,MED cheaper over the range
+sourced,swro_capex,0.4,all,lifecycle,1120.0,1449.0,1750.0,7.773076744795048,-35.15010827189178,1313.1932067871094,MED cheaper above
+sourced,med_capex,0.4,all,capital,1768.0,2062.0,3388.0,-128.36883224999997,7.636432749999983,3153.7061157226562,MED cheaper below
+sourced,med_capex,0.4,all,lifecycle,1768.0,2062.0,3388.0,-34.559989767429556,47.827002779819054,2197.9614868164062,MED cheaper below
+sourced,msf_capex,0.4,all,capital,2504.0,3093.0,4566.0,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,msf_capex,0.4,all,lifecycle,2504.0,3093.0,4566.0,-10.928560985850709,-10.928560985850709,,MED cheaper over the range
+sourced,storage_capex,0.4,all,capital,130.0,180.0,205.0,-45.63355662499998,-92.43355662500005,,MED cheaper over the range
+sourced,storage_capex,0.4,all,lifecycle,130.0,180.0,205.0,12.291951462411703,-28.684792941187766,164.6131134033203,MED cheaper above
+sourced,daf_premium,0.4,all,capital,0.05,0.08,0.18,-70.10929099999998,-141.51353024999992,,MED cheaper over the range
+sourced,daf_premium,0.4,all,lifecycle,0.05,0.08,0.18,-6.908439094712435,-34.728403858925276,,MED cheaper over the range
+sourced,sub_premium,0.4,all,capital,0.045,0.13,0.35,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,sub_premium,0.4,all,lifecycle,0.045,0.13,0.35,-10.928560985850709,-10.928560985850709,,MED cheaper over the range
+sourced,steam_penalty,0.4,all,capital,8.4,12.0,15.5,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,steam_penalty,0.4,all,lifecycle,8.4,12.0,15.5,-55.80077268635671,12.355554290940518,13.073220520019532,MED cheaper below
+sourced,msf_steam_penalty,0.4,all,capital,8.9,14.0,17.2,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,msf_steam_penalty,0.4,all,lifecycle,8.9,14.0,17.2,-10.928560985850709,-10.928560985850709,,MED cheaper over the range
+sourced,power_price,0.4,all,capital,0.02919441968666209,0.05595597106610234,0.05838883937332418,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,power_price,0.4,all,lifecycle,0.02919441968666209,0.05595597106610234,0.05838883937332418,-0.6076814554169232,-11.866822761344679,,MED cheaper over the range
+sourced,steam_power_price,0.4,all,capital,0.014636679072815411,0.0448858158233006,0.05952249489611601,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,steam_power_price,0.4,all,lifecycle,0.014636679072815411,0.0448858158233006,0.05952249489611601,-187.24278228157613,14.458516159844066,0.04890033123639358,MED cheaper below
+sourced,gas_price,0.4,all,capital,2.0407446756345924,2.0407446756345924,9.0,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,gas_price,0.4,all,lifecycle,2.0407446756345924,2.0407446756345924,9.0,-10.928560985850709,-10.928560985850709,,MED cheaper over the range
+sourced,rate,0.4,all,capital,0.03,0.07,0.1,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,rate,0.4,all,lifecycle,0.03,0.07,0.1,9.42077974329743,-24.246234588243283,0.052349884033203134,MED cheaper above
+sourced,life_years,0.4,all,capital,20.0,25,30.0,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,life_years,0.4,all,lifecycle,20.0,25,30.0,-16.405276231443736,-7.023738706775248,,MED cheaper over the range
+sourced,a_med,0.4,all,capital,0.88,0.9,0.95,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,a_med,0.4,all,lifecycle,0.88,0.9,0.95,-13.164408362901668,-5.338942543223311,,MED cheaper over the range
+sourced,boiler_eff,0.4,all,capital,0.8,0.85,0.9,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,boiler_eff,0.4,all,lifecycle,0.8,0.85,0.9,-10.928560985850709,-10.928560985850709,,MED cheaper over the range
+sourced,boiler_usd_per_kw,0.4,all,capital,80.0,120.0,170.0,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,boiler_usd_per_kw,0.4,all,lifecycle,80.0,120.0,170.0,-10.928560985850709,-10.928560985850709,,MED cheaper over the range
+sourced,ro_energy,0.4,all,capital,2.8,3.5,5.4,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,ro_energy,0.4,all,lifecycle,2.8,3.5,5.4,-2.0426700532312907,-35.04740780296049,,MED cheaper over the range
+sourced,med_electricity,0.4,all,capital,1.2,1.8,2.5,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,med_electricity,0.4,all,lifecycle,1.2,1.8,2.5,-18.54503892809589,-2.0426700532312907,,MED cheaper over the range
+sourced,fixed_om,0.4,all,capital,0.015,0.02,0.04,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,fixed_om,0.4,all,lifecycle,0.015,0.02,0.04,-12.823213911457856,-3.3499492834218927,,MED cheaper over the range
+sourced,storage_om,0.4,all,capital,0.005,0.02,0.02,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,storage_om,0.4,all,lifecycle,0.005,0.02,0.02,3.597545786484716,-10.928560985850709,0.010955001831054686,MED cheaper above
+sourced,daf_opex,0.4,all,capital,0.01,0.02,0.06,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,daf_opex,0.4,all,lifecycle,0.01,0.02,0.06,-7.897901010555984,-29.617338248465217,,MED cheaper over the range
+sourced,integration,0.4,all,capital,0.04,0.1,0.15,-94.05113799999998,-65.05406449999998,,MED cheaper over the range
+sourced,integration,0.4,all,lifecycle,0.04,0.1,0.15,-19.96900739542673,-3.394855644537188,,MED cheaper over the range
+sourced,uf_area_cost,0.4,all,capital,0.04,0.09,0.2,-67.08845799999989,-147.44751999999994,,MED cheaper over the range
+sourced,uf_area_cost,0.4,all,lifecycle,0.04,0.09,0.2,-5.903408621928179,-43.965824956683946,,MED cheaper over the range
+sourced,uf_replacement,0.4,all,capital,0.0043,0.008,0.0106,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+sourced,uf_replacement,0.4,all,lifecycle,0.0043,0.008,0.0106,-2.7282768273192914,-16.69092282698068,,MED cheaper over the range
+wide,med_capex,0.4,all,capital,1449.0,2062.0,6000.0,-193.90123574999996,92.76934875,3153.6944915771483,MED cheaper below
+wide,med_capex,0.4,all,lifecycle,1449.0,2062.0,6000.0,-88.01710218629592,152.80198913608479,2197.9678253173834,MED cheaper below
+wide,steam_penalty,0.4,all,capital,0.0,12.0,40.0,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+wide,steam_penalty,0.4,all,lifecycle,0.0,12.0,40.0,-306.77956219819237,16.674965572473525,13.0731201171875,MED cheaper below
+wide,steam_power_price,0.4,all,capital,0.0,0.0448858158233006,0.2,-76.83355662499997,-76.83355662499997,,MED cheaper over the range
+wide,steam_power_price,0.4,all,lifecycle,0.0,0.0448858158233006,0.2,-306.77956219819237,16.674965572473525,0.0489007568359375,MED cheaper below
+wide,integration,0.4,all,capital,0.0,0.1,2.0,-107.53301625,80.50252875000001,0.682379150390625,MED cheaper below
+wide,integration,0.4,all,lifecycle,0.0,0.1,2.0,-25.99597166847775,137.67612099203154,0.17252807617187502,MED cheaper below
+wide,storage_capex,0.4,all,capital,50.0,180.0,400.0,0.5451459999999599,-214.11355662500011,54.237213134765625,MED cheaper above
+wide,storage_capex,0.4,all,lifecycle,50.0,180.0,400.0,43.01248862331778,-167.18340219281697,164.61410522460938,MED cheaper above
+sourced,swro_capex,0.5,none,capital,1120.0,1449.0,1750.0,-282.1718379999999,-428.6593876249999,,MED cheaper over the range
+sourced,swro_capex,0.5,none,lifecycle,1120.0,1449.0,1750.0,-67.09112758549657,-229.90436005371305,,MED cheaper over the range
+sourced,med_capex,0.5,none,capital,1768.0,2062.0,3388.0,-424.39512199999984,-70.38771599999995,,MED cheaper over the range
+sourced,med_capex,0.5,none,lifecycle,1768.0,2062.0,3388.0,-227.83894528809503,13.53404267023052,3051.2399291992188,MED cheaper below
+sourced,msf_capex,0.5,none,capital,2504.0,3093.0,4566.0,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,msf_capex,0.5,none,lifecycle,2504.0,3093.0,4566.0,-145.1837647116672,-145.1837647116672,,MED cheaper over the range
+sourced,storage_capex,0.5,none,capital,130.0,180.0,205.0,-219.31872799999985,-426.31872799999985,,MED cheaper over the range
+sourced,storage_capex,0.5,none,lifecycle,130.0,180.0,205.0,-10.709082378096468,-230.21088933855867,,MED cheaper over the range
+sourced,daf_premium,0.5,none,capital,0.05,0.08,0.18,-345.9078529999998,-407.14859762499987,,MED cheaper over the range
+sourced,daf_premium,0.5,none,lifecycle,0.05,0.08,0.18,-135.13345998382204,-192.39252122892879,,MED cheaper over the range
+sourced,sub_premium,0.5,none,capital,0.045,0.13,0.35,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,sub_premium,0.5,none,lifecycle,0.045,0.13,0.35,-145.1837647116672,-145.1837647116672,,MED cheaper over the range
+sourced,steam_penalty,0.5,none,capital,8.4,12.0,15.5,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,steam_penalty,0.5,none,lifecycle,8.4,12.0,15.5,-273.4317549964037,-42.961698122829375,,MED cheaper over the range
+sourced,msf_steam_penalty,0.5,none,capital,8.9,14.0,17.2,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,msf_steam_penalty,0.5,none,lifecycle,8.9,14.0,17.2,-145.1837647116672,-145.1837647116672,,MED cheaper over the range
+sourced,power_price,0.5,none,capital,0.02919441968666209,0.05595597106610234,0.05838883937332418,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,power_price,0.5,none,lifecycle,0.02919441968666209,0.05595597106610234,0.05838883937332418,-114.2211261203662,-148.41286076679762,,MED cheaper over the range
+sourced,steam_power_price,0.5,none,capital,0.014636679072815411,0.0448858158233006,0.05952249489611601,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,steam_power_price,0.5,none,lifecycle,0.014636679072815411,0.0448858158233006,0.05952249489611601,-441.173939576027,-32.446888778312086,,MED cheaper over the range
+sourced,gas_price,0.5,none,capital,2.0407446756345924,2.0407446756345924,9.0,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,gas_price,0.5,none,lifecycle,2.0407446756345924,2.0407446756345924,9.0,-145.1837647116672,-145.1837647116672,,MED cheaper over the range
+sourced,rate,0.5,none,capital,0.03,0.07,0.1,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,rate,0.5,none,lifecycle,0.03,0.07,0.1,-56.560803725364394,-192.04293888426355,,MED cheaper over the range
+sourced,life_years,0.5,none,capital,20.0,25,30.0,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,life_years,0.5,none,lifecycle,20.0,25,30.0,-164.42169760081174,-133.22242458587186,,MED cheaper over the range
+sourced,a_med,0.5,none,capital,0.88,0.9,0.95,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,a_med,0.5,none,lifecycle,0.88,0.9,0.95,-152.95441037224703,-128.41490938378558,,MED cheaper over the range
+sourced,boiler_eff,0.5,none,capital,0.8,0.85,0.9,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,boiler_eff,0.5,none,lifecycle,0.8,0.85,0.9,-145.1837647116672,-145.1837647116672,,MED cheaper over the range
+sourced,boiler_usd_per_kw,0.5,none,capital,80.0,120.0,170.0,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,boiler_usd_per_kw,0.5,none,lifecycle,80.0,120.0,170.0,-145.1837647116672,-145.1837647116672,,MED cheaper over the range
+sourced,ro_energy,0.5,none,capital,2.8,3.5,5.4,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,ro_energy,0.5,none,lifecycle,2.8,3.5,5.4,-118.52609191380918,-229.54490841245297,,MED cheaper over the range
+sourced,med_electricity,0.5,none,capital,1.2,1.8,2.5,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,med_electricity,0.5,none,lifecycle,1.2,1.8,2.5,-171.78661735042704,-118.52609191380918,,MED cheaper over the range
+sourced,fixed_om,0.5,none,capital,0.015,0.02,0.04,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,fixed_om,0.5,none,lifecycle,0.015,0.02,0.04,-153.25622757787198,-116.30563181768173,,MED cheaper over the range
+sourced,storage_om,0.5,none,capital,0.005,0.02,0.02,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,storage_om,0.5,none,lifecycle,0.005,0.02,0.02,-65.89278476682887,-145.1837647116672,,MED cheaper over the range
+sourced,daf_opex,0.5,none,capital,0.01,0.02,0.06,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,daf_opex,0.5,none,lifecycle,0.01,0.02,0.06,-137.60711477343068,-187.55818420669334,,MED cheaper over the range
+sourced,integration,0.5,none,capital,0.04,0.1,0.15,-382.97949319999987,-335.93475699999993,,MED cheaper over the range
+sourced,integration,0.5,none,lifecycle,0.04,0.1,0.15,-176.77050698608548,-122.58264868772676,,MED cheaper over the range
+sourced,uf_area_cost,0.5,none,capital,0.04,0.09,0.2,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,uf_area_cost,0.5,none,lifecycle,0.04,0.09,0.2,-145.1837647116672,-145.1837647116672,,MED cheaper over the range
+sourced,uf_replacement,0.5,none,capital,0.0043,0.008,0.0106,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+sourced,uf_replacement,0.5,none,lifecycle,0.0043,0.008,0.0106,-133.4690730566224,-156.65366823482873,,MED cheaper over the range
+wide,med_capex,0.5,none,capital,1449.0,2062.0,6000.0,-509.2617622499999,61.87713000000019,4101.532461547852,MED cheaper below
+wide,med_capex,0.5,none,lifecycle,1449.0,2062.0,6000.0,-317.58210935147247,118.50902902649659,3051.2525482177734,MED cheaper below
+wide,steam_penalty,0.5,none,capital,0.0,12.0,40.0,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+wide,steam_penalty,0.5,none,lifecycle,0.0,12.0,40.0,-600.556312798182,-21.91881510772714,,MED cheaper over the range
+wide,steam_power_price,0.5,none,capital,0.0,0.0448858158233006,0.2,-357.31872799999985,-357.31872799999985,,MED cheaper over the range
+wide,steam_power_price,0.5,none,lifecycle,0.0,0.0448858158233006,0.2,-600.556312798182,-21.91881510772714,,MED cheaper over the range
+wide,integration,0.5,none,capital,0.0,0.1,2.0,-400.08666999999997,49.61031000000014,1.1880065917968752,MED cheaper below
+wide,integration,0.5,none,lifecycle,0.0,0.1,2.0,-197.86488194176343,103.38316088244301,0.627728271484375,MED cheaper below
+wide,storage_capex,0.5,none,capital,50.0,180.0,400.0,-5.148208000000011,-964.5187279999997,,MED cheaper over the range
+wide,storage_capex,0.5,none,lifecycle,50.0,180.0,400.0,32.977833576286,-893.8500586692819,112.82760620117188,MED cheaper above
+sourced,swro_capex,0.5,half,capital,1120.0,1449.0,1750.0,-212.9847071249999,-357.74388762499984,,MED cheaper over the range
+sourced,swro_capex,0.5,half,lifecycle,1120.0,1449.0,1750.0,-43.76875310230366,-203.2502177872069,,MED cheaper over the range
+sourced,med_capex,0.5,half,capital,1768.0,2062.0,3388.0,-353.4796219999999,-29.403054999999995,,MED cheaper over the range
+sourced,med_capex,0.5,half,lifecycle,1768.0,2062.0,3388.0,-201.18480302158866,30.187933003421904,2636.8565063476562,MED cheaper below
+sourced,msf_capex,0.5,half,capital,2504.0,3093.0,4566.0,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,msf_capex,0.5,half,lifecycle,2504.0,3093.0,4566.0,-121.30856988960943,-121.30856988960943,,MED cheaper over the range
+sourced,storage_capex,0.5,half,capital,130.0,180.0,205.0,-184.4032279999999,-337.4032279999999,,MED cheaper over the range
+sourced,storage_capex,0.5,half,lifecycle,130.0,180.0,205.0,-8.856175827165544,-181.4208134884068,,MED cheaper over the range
+sourced,daf_premium,0.5,half,capital,0.05,0.08,0.18,-274.99235299999987,-339.28958199999994,,MED cheaper over the range
+sourced,daf_premium,0.5,half,lifecycle,0.05,0.08,0.18,-111.25826516176448,-167.7784801780897,,MED cheaper over the range
+sourced,sub_premium,0.5,half,capital,0.045,0.13,0.35,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,sub_premium,0.5,half,lifecycle,0.045,0.13,0.35,-121.30856988960943,-121.30856988960943,,MED cheaper over the range
+sourced,steam_penalty,0.5,half,capital,8.4,12.0,15.5,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,steam_penalty,0.5,half,lifecycle,8.4,12.0,15.5,-246.77761272989733,-19.63932363963613,,MED cheaper over the range
+sourced,msf_steam_penalty,0.5,half,capital,8.9,14.0,17.2,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,msf_steam_penalty,0.5,half,lifecycle,8.9,14.0,17.2,-121.30856988960943,-121.30856988960943,,MED cheaper over the range
+sourced,power_price,0.5,half,capital,0.02919441968666209,0.05595597106610234,0.05838883937332418,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,power_price,0.5,half,lifecycle,0.02919441968666209,0.05595597106610234,0.05838883937332418,-90.34593129830841,-124.12335521609157,,MED cheaper over the range
+sourced,steam_power_price,0.5,half,capital,0.014636679072815411,0.0448858158233006,0.05952249489611601,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,steam_power_price,0.5,half,lifecycle,0.014636679072815411,0.0448858158233006,0.05952249489611601,-414.51979730952064,-9.124514295118843,,MED cheaper over the range
+sourced,gas_price,0.5,half,capital,2.0407446756345924,2.0407446756345924,9.0,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,gas_price,0.5,half,lifecycle,2.0407446756345924,2.0407446756345924,9.0,-121.30856988960943,-121.30856988960943,,MED cheaper over the range
+sourced,rate,0.5,half,capital,0.03,0.07,0.1,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,rate,0.5,half,lifecycle,0.03,0.07,0.1,-46.69166825353818,-155.60285380710036,,MED cheaper over the range
+sourced,life_years,0.5,half,capital,20.0,25,30.0,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,life_years,0.5,half,lifecycle,20.0,25,30.0,-135.0400909026023,-111.51818518405605,,MED cheaper over the range
+sourced,a_med,0.5,half,capital,0.88,0.9,0.95,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,a_med,0.5,half,lifecycle,0.88,0.9,0.95,-128.0161120207622,-104.5397145617278,,MED cheaper over the range
+sourced,boiler_eff,0.5,half,capital,0.8,0.85,0.9,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,boiler_eff,0.5,half,lifecycle,0.8,0.85,0.9,-121.30856988960943,-121.30856988960943,,MED cheaper over the range
+sourced,boiler_usd_per_kw,0.5,half,capital,80.0,120.0,170.0,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,boiler_usd_per_kw,0.5,half,lifecycle,80.0,120.0,170.0,-121.30856988960943,-121.30856988960943,,MED cheaper over the range
+sourced,ro_energy,0.5,half,capital,2.8,3.5,5.4,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,ro_energy,0.5,half,lifecycle,2.8,3.5,5.4,-94.65089709175152,-202.8907661459466,,MED cheaper over the range
+sourced,med_electricity,0.5,half,capital,1.2,1.8,2.5,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,med_electricity,0.5,half,lifecycle,1.2,1.8,2.5,-145.13247508392067,-94.65089709175152,,MED cheaper over the range
+sourced,fixed_om,0.5,half,capital,0.015,0.02,0.04,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,fixed_om,0.5,half,lifecycle,0.015,0.02,0.04,-125.89229749072103,-100.99607935041615,,MED cheaper over the range
+sourced,storage_om,0.5,half,capital,0.005,0.02,0.02,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,storage_om,0.5,half,lifecycle,0.005,0.02,0.02,-57.51175364236212,-121.30856988960943,,MED cheaper over the range
+sourced,daf_opex,0.5,half,capital,0.01,0.02,0.06,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,daf_opex,0.5,half,lifecycle,0.01,0.02,0.06,-113.73191995137302,-162.66741456762963,,MED cheaper over the range
+sourced,integration,0.5,half,capital,0.04,0.1,0.15,-312.0639931999999,-265.019257,,MED cheaper over the range
+sourced,integration,0.5,half,lifecycle,0.04,0.1,0.15,-150.1163647195791,-98.70745386566921,,MED cheaper over the range
+sourced,uf_area_cost,0.5,half,capital,0.04,0.09,0.2,-257.4253739999999,-352.05372799999986,,MED cheaper over the range
+sourced,uf_area_cost,0.5,half,lifecycle,0.04,0.09,0.2,-92.98670020961481,-145.1837647116672,,MED cheaper over the range
+sourced,uf_replacement,0.5,half,capital,0.0043,0.008,0.0106,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+sourced,uf_replacement,0.5,half,lifecycle,0.0043,0.008,0.0106,-89.20341910846821,-145.3967658536326,,MED cheaper over the range
+wide,med_capex,0.5,half,capital,1449.0,2062.0,6000.0,-438.34626224999994,79.80934875000003,3568.434365844727,MED cheaper below
+wide,med_capex,0.5,half,lifecycle,1449.0,2062.0,6000.0,-290.9279670849661,135.16291935968775,2636.8737762451174,MED cheaper below
+wide,steam_penalty,0.5,half,capital,0.0,12.0,40.0,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+wide,steam_penalty,0.5,half,lifecycle,0.0,12.0,40.0,-573.9021705316757,-0.9641042039236254,,MED cheaper over the range
+wide,steam_power_price,0.5,half,capital,0.0,0.0448858158233006,0.2,-286.4032279999999,-286.4032279999999,,MED cheaper over the range
+wide,steam_power_price,0.5,half,lifecycle,0.0,0.0448858158233006,0.2,-573.9021705316757,-0.9641042039236254,,MED cheaper over the range
+wide,integration,0.5,half,capital,0.0,0.1,2.0,-329.17117,67.54252874999997,0.903619384765625,MED cheaper below
+wide,integration,0.5,half,lifecycle,0.0,0.1,2.0,-171.21073967525706,120.03705121563416,0.406671142578125,MED cheaper below
+wide,storage_capex,0.5,half,capital,50.0,180.0,400.0,-5.148208000000011,-735.2032279999997,,MED cheaper over the range
+wide,storage_capex,0.5,half,lifecycle,50.0,180.0,400.0,32.977833576286,-671.8773648940678,112.82760620117188,MED cheaper above
+sourced,swro_capex,0.5,all,capital,1120.0,1449.0,1750.0,-126.47641999999996,-249.81573174999988,,MED cheaper over the range
+sourced,swro_capex,0.5,all,lifecycle,1120.0,1449.0,1750.0,5.1096419514944955,-91.74948903714176,1191.8305358886719,MED cheaper above
+sourced,med_capex,0.5,all,capital,1768.0,2062.0,3388.0,-245.61546574999988,5.476432749999958,3275.2061157226562,MED cheaper below
+sourced,med_capex,0.5,all,lifecycle,1768.0,2062.0,3388.0,-91.25074208058516,45.1635679865185,2319.4614868164062,MED cheaper below
+sourced,msf_capex,0.5,all,capital,2504.0,3093.0,4566.0,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,msf_capex,0.5,all,lifecycle,2504.0,3093.0,4566.0,-39.16944812815484,-39.16944812815484,,MED cheaper over the range
+sourced,storage_capex,0.5,all,capital,130.0,180.0,205.0,-108.6694364999999,-216.6694364999999,,MED cheaper over the range
+sourced,storage_capex,0.5,all,lifecycle,130.0,180.0,205.0,10.368359667250274,-77.08640178278085,152.9309844970703,MED cheaper above
+sourced,daf_premium,0.5,all,capital,0.05,0.08,0.18,-172.64526999999993,-237.22357174999996,,MED cheaper over the range
+sourced,daf_premium,0.5,all,lifecycle,0.05,0.08,0.18,-31.129204345878748,-71.22185479339157,,MED cheaper over the range
+sourced,sub_premium,0.5,all,capital,0.045,0.13,0.35,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,sub_premium,0.5,all,lifecycle,0.045,0.13,0.35,-39.16944812815484,-39.16944812815484,,MED cheaper over the range
+sourced,steam_penalty,0.5,all,capital,8.4,12.0,15.5,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,steam_penalty,0.5,all,lifecycle,8.4,12.0,15.5,-126.83175727790672,9.692119497639965,14.03230987548828,MED cheaper below
+sourced,msf_steam_penalty,0.5,all,capital,8.9,14.0,17.2,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,msf_steam_penalty,0.5,all,lifecycle,8.9,14.0,17.2,-39.16944812815484,-39.16944812815484,,MED cheaper over the range
+sourced,power_price,0.5,all,capital,0.02919441968666209,0.05595597106610234,0.05838883937332418,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,power_price,0.5,all,lifecycle,0.02919441968666209,0.05595597106610234,0.05838883937332418,-18.527689067287497,-41.045971679142895,,MED cheaper over the range
+sourced,steam_power_price,0.5,all,capital,0.014636679072815411,0.0448858158233006,0.05952249489611601,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,steam_power_price,0.5,all,lifecycle,0.014636679072815411,0.0448858158233006,0.05952249489611601,-285.73607836592487,11.795081366543513,0.05248758021338515,MED cheaper below
+sourced,gas_price,0.5,all,capital,2.0407446756345924,2.0407446756345924,9.0,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,gas_price,0.5,all,lifecycle,2.0407446756345924,2.0407446756345924,9.0,-39.16944812815484,-39.16944812815484,,MED cheaper over the range
+sourced,rate,0.5,all,capital,0.03,0.07,0.1,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,rate,0.5,all,lifecycle,0.03,0.07,0.1,6.508531763034398,-65.0813020136053,0.03902749633789063,MED cheaper above
+sourced,life_years,0.5,all,capital,20.0,25,30.0,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,life_years,0.5,all,lifecycle,20.0,25,30.0,-49.825351663028414,-31.571936177878797,,MED cheaper over the range
+sourced,a_med,0.5,all,capital,0.88,0.9,0.95,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,a_med,0.5,all,lifecycle,0.88,0.9,0.95,-43.64114288225676,-27.990211242900386,,MED cheaper over the range
+sourced,boiler_eff,0.5,all,capital,0.8,0.85,0.9,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,boiler_eff,0.5,all,lifecycle,0.8,0.85,0.9,-39.16944812815484,-39.16944812815484,,MED cheaper over the range
+sourced,boiler_usd_per_kw,0.5,all,capital,80.0,120.0,170.0,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,boiler_usd_per_kw,0.5,all,lifecycle,80.0,120.0,170.0,-39.16944812815484,-39.16944812815484,,MED cheaper over the range
+sourced,ro_energy,0.5,all,capital,2.8,3.5,5.4,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,ro_energy,0.5,all,lifecycle,2.8,3.5,5.4,-21.39766626291612,-92.46928716941215,,MED cheaper over the range
+sourced,med_electricity,0.5,all,capital,1.2,1.8,2.5,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,med_electricity,0.5,all,lifecycle,1.2,1.8,2.5,-54.402404012645206,-21.39766626291612,,MED cheaper over the range
+sourced,fixed_om,0.5,all,capital,0.015,0.02,0.04,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,fixed_om,0.5,all,lifecycle,0.015,0.02,0.04,-42.958753979369135,-24.012224723297322,,MED cheaper over the range
+sourced,storage_om,0.5,all,capital,0.005,0.02,0.02,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,storage_om,0.5,all,lifecycle,0.005,0.02,0.02,-1.7795854813339247,-39.16944812815484,,MED cheaper over the range
+sourced,daf_opex,0.5,all,capital,0.01,0.02,0.06,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,daf_opex,0.5,all,lifecycle,0.01,0.02,0.06,-33.108128177565504,-65.49219290602696,,MED cheaper over the range
+sourced,integration,0.5,all,capital,0.04,0.1,0.15,-204.1998369499999,-163.891505,,MED cheaper over the range
+sourced,integration,0.5,all,lifecycle,0.04,0.1,0.15,-57.250340947307336,-24.102037445527912,,MED cheaper over the range
+sourced,uf_area_cost,0.5,all,capital,0.04,0.09,0.2,-167.72114499999992,-250.1287279999999,,MED cheaper over the range
+sourced,uf_area_cost,0.5,all,lifecycle,0.04,0.09,0.2,-29.11914340030978,-81.70244829827857,,MED cheaper over the range
+sourced,uf_replacement,0.5,all,capital,0.0043,0.008,0.0106,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+sourced,uf_replacement,0.5,all,lifecycle,0.0043,0.008,0.0106,-22.76887981109246,-50.694171810415014,,MED cheaper over the range
+wide,med_capex,0.5,all,capital,1449.0,2062.0,6000.0,-330.34626224999994,90.60934874999998,3275.191525268555,MED cheaper below
+wide,med_capex,0.5,all,lifecycle,1449.0,2062.0,6000.0,-169.9727849214313,150.13855434278423,2319.464859008789,MED cheaper below
+wide,steam_penalty,0.5,all,capital,0.0,12.0,40.0,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+wide,steam_penalty,0.5,all,lifecycle,0.0,12.0,40.0,-440.7304308666477,14.011530779172972,14.0323486328125,MED cheaper below
+wide,steam_power_price,0.5,all,capital,0.0,0.0448858158233006,0.2,-180.6694364999999,-180.6694364999999,,MED cheaper over the range
+wide,steam_power_price,0.5,all,lifecycle,0.0,0.0448858158233006,0.2,-440.7304308666477,14.011530779172972,0.0524871826171875,MED cheaper below
+wide,integration,0.5,all,capital,0.0,0.1,2.0,-221.30701375,78.34252875000004,0.7471984863281249,MED cheaper below
+wide,integration,0.5,all,lifecycle,0.0,0.1,2.0,-69.84069683320536,135.01268619873088,0.23734741210937502,MED cheaper below
+wide,storage_capex,0.5,all,capital,50.0,180.0,400.0,0.12702099999998495,-497.4694364999997,51.334075927734375,MED cheaper above
+wide,storage_capex,0.5,all,lifecycle,50.0,180.0,400.0,35.80025653730593,-417.9585054820418,152.93106079101562,MED cheaper above

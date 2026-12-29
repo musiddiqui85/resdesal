@@ -1,0 +1,476 @@
+group,case,dc_share,short_recovery,family,chosen_on,daf_uf_trains,uf_area,subsurface_trains,med_units,storage_days,coverage_severe_bloom,coverage_short_bloom,coverage_oil,coverage_lowest,storage_needed_days,extra_storage_days,extra_storage_musd
+Base,Base case,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.99134,1.0,0.99134,12.604036988112332,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.98598,1.0,0.98598,13.585481007453986,0.8854810074539863,38.25277952201221
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,0.99492,0.97758,1.0,0.97758,14.695584357647181,1.9955843576471821,86.20924425035827
+Falling output,DAF + UF loses 50% and thermal units 25%,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,0.99492,0.97758,1.0,0.97758,14.695584357647181,1.9955843576471821,86.20924425035827
+Falling output,DAF + UF and thermal units both lose 50%,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,0.99492,0.97758,1.0,0.97758,14.695584357647181,1.9955843576471821,86.20924425035827
+Second outage,"Half as long, 3 days after the restart",0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.976,1.0,0.976,16.045258185504213,3.345258185504214,144.51515361378205
+Second outage,"Half as long, 14 days after the restart",0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.98992,1.0,0.98992,12.913928856821746,0.213928856821747,9.241726614699472
+Restart,"One failed restart, 1 day up and 1 day down",0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.98102,1.0,0.98102,14.514279559298785,1.814279559298786,78.37687696170755
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.90902,1.0,0.90902,21.78648391275322,9.08648391275322,392.5361050309391
+Release hold,1 day,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.98562,1.0,0.98562,13.715645013664718,1.0156450136647184,43.875864590315835
+Release hold,2 days,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.97904,1.0,0.97904,14.840896366923229,2.1408963669232293,92.4867230510835
+Release hold,3 days,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.97024,1.0,0.97024,15.969922466154937,3.269922466154938,141.26065053789333
+Tanks,Filled for 7 days after a bloom warning,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.99616,1.0,0.99616,11.114758057027721,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.99874,1.0,0.99874,9.759918674379604,0.0,0.0
+Tanks,Always full at onset,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,1.0,1.0,1.0,8.34463184629765,0.0,0.0
+Tanks,At least 90% full at onset,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,1.0,1.0,1.0,8.791634147289795,0.0,0.0
+Tanks,At least 70% full at onset,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.99944,1.0,0.99944,10.159646398105993,0.0,0.0
+Tanks,Half full at onset,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.9568,1.0,0.9568,16.6892636925953,3.9892636925953013,172.33619152011704
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.99218,1.0,0.99218,12.4723176714417,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.96398,1.0,0.96398,17.869765330933404,5.169765330933405,223.33386229632316
+Demand,Critical demand 10% higher in the event,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.97996,1.0,0.97996,14.706059949690253,2.006059949690254,86.66178982661899
+Demand,Daily cycle of 30% around critical demand,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.99068,1.0,0.99068,12.753523063592997,0.053523063592997744,2.3121963472175024
+Demand,Cut from normal to critical demand after 1 day,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.97922,1.0,0.97922,14.65804520257798,1.9580452025779813,84.5875527513688
+Demand,Cut from normal to critical demand after 3 days,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.9233,0.99292,0.9233,18.960001478251492,6.260001478251493,270.4320638604645
+Losses,5% of critical demand lost,0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,1.0,0.98614,1.0,0.98614,13.645089367077565,0.945089367077566,40.827860657750854
+Base,Base case,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.99228,0.99102,0.99102,5.4915658328510135,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.9868,0.99102,0.9868,5.892353576497246,0.39235357649724634,16.94967450468104
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.97888,0.99102,0.97888,6.475377068763625,0.975377068763625,42.1362893705886
+Falling output,DAF + UF loses 50% and thermal units 25%,0.4,none,With MED,capital,10,1.0,0,5,5.5,0.99174,0.9497,0.99102,0.9497,7.844892871604183,2.3448928716041832,101.29937205330071
+Falling output,DAF + UF and thermal units both lose 50%,0.4,none,With MED,capital,10,1.0,0,5,5.5,0.93962,0.90364,0.99102,0.90364,10.190296075358873,4.690296075358873,202.6207904555033
+Second outage,"Half as long, 3 days after the restart",0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.99176,0.99102,0.99102,5.4915658328510135,0.0,0.0
+Second outage,"Half as long, 14 days after the restart",0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.99228,0.99102,0.99102,5.4915658328510135,0.0,0.0
+Restart,"One failed restart, 1 day up and 1 day down",0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.98494,0.96296,0.96296,6.4052917981426765,0.9052917981426765,39.10860567976362
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.94542,0.64704,0.64704,9.97075648253066,4.4707564825306605,193.13668004532454
+Release hold,1 day,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.98716,0.8832,0.8832,7.378525357997726,1.8785253579977264,81.15229546550178
+Release hold,2 days,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.98146,0.64616,0.64616,9.271889321023476,3.771889321023476,162.94561866821417
+Release hold,3 days,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.97412,0.32142,0.32142,11.172644072948527,5.672644072948527,245.0582239513764
+Tanks,Filled for 7 days after a bloom warning,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.99788,0.99102,0.99102,5.4915658328510135,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.99962,0.99102,0.99102,5.4915658328510135,0.0,0.0
+Tanks,Always full at onset,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,1.0,1.0,1.0,3.611893328174207,0.0,0.0
+Tanks,At least 90% full at onset,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.99996,1.0,0.99996,3.8302849381027606,0.0,0.0
+Tanks,At least 70% full at onset,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.99868,1.0,0.99868,4.377547757296173,0.0,0.0
+Tanks,Half full at onset,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.96562,0.87512,0.87512,7.223786656348414,1.7237866563484143,74.4675835542515
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.99238,0.99976,0.99238,5.385903851224027,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.97142,0.88986,0.88986,8.197694316653623,2.6976943166536227,116.5403944794365
+Demand,Critical demand 10% higher in the event,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.96858,0.97162,0.96858,7.260786448744184,1.7607864487441844,76.06597458574878
+Demand,Daily cycle of 30% around critical demand,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.9908,0.9861,0.9861,5.670233960495953,0.17023396049595263,7.354107093425154
+Demand,Cut from normal to critical demand after 1 day,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.96022,0.83582,0.83582,7.848962266592584,2.348962266592584,101.47516991679962
+Demand,Cut from normal to critical demand after 3 days,0.4,none,With MED,capital,10,1.0,0,5,5.5,0.99286,0.68704,0.5048,0.5048,12.527500309685262,7.027500309685262,303.5880133784034
+Losses,5% of critical demand lost,0.4,none,With MED,capital,10,1.0,0,5,5.5,1.0,0.9822,0.98288,0.9822,6.301001836086988,0.8010018360869884,34.6032793189579
+Base,Base case,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99146,1.0,0.99146,6.432922993317615,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.98558,1.0,0.98558,7.061014298827535,0.5610142988275353,24.23581770934953
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.97706,1.0,0.97706,7.772161423239257,1.2721614232392566,54.95737348393589
+Falling output,DAF + UF loses 50% and thermal units 25%,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,0.9983,0.9575,1.0,0.9575,8.915296405306092,2.4152964053060924,104.34080470922318
+Falling output,DAF + UF and thermal units both lose 50%,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,0.9803,0.9291,1.0,0.9291,10.10887941764993,3.6088794176499306,155.903590842477
+Second outage,"Half as long, 3 days after the restart",0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.98994,1.0,0.98994,6.631235909410953,0.13123590941095298,5.669391286553169
+Second outage,"Half as long, 14 days after the restart",0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99146,1.0,0.99146,6.432922993317615,0.0,0.0
+Restart,"One failed restart, 1 day up and 1 day down",0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.98324,0.99236,0.98324,7.332727203893604,0.8327272038936044,35.97381520820372
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.9374,0.81152,0.81152,10.70621972578761,4.20621972578761,181.7086921540248
+Release hold,1 day,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.98624,0.9596,0.9596,7.377594513241017,0.877594513241017,37.91208297201194
+Release hold,2 days,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.9803,0.8144,0.8144,9.271620574544341,2.7716205745443414,119.73400882031555
+Release hold,3 days,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.97286,0.56072,0.56072,11.172440865614234,4.672440865614234,201.84944539453494
+Tanks,Filled for 7 days after a bloom warning,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99724,1.0,0.99724,5.4913558712706845,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.9995,1.0,0.9995,5.4913558712706845,0.0,0.0
+Tanks,Always full at onset,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,1.0,1.0,1.0,4.3355003861808665,0.0,0.0
+Tanks,At least 90% full at onset,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99996,1.0,0.99996,4.583066420349358,0.0,0.0
+Tanks,At least 70% full at onset,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99876,1.0,0.99876,5.2407174579171025,0.0,0.0
+Tanks,Half full at onset,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.96342,1.0,0.96342,8.671000772361733,2.171000772361733,93.78723336602687
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99156,1.0,0.99156,6.428059050509779,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.96968,0.94584,0.94584,9.086009338779773,2.586009338779773,111.71560343528618
+Demand,Critical demand 10% higher in the event,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.97178,0.99796,0.97178,8.379644673789198,1.8796446737891976,81.20064990769335
+Demand,Daily cycle of 30% around critical demand,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99028,0.99996,0.99028,6.587314709098366,0.08731470909836592,3.7719954330494074
+Demand,Cut from normal to critical demand after 1 day,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.9657,0.93354,0.93354,8.510486369048783,2.010486369048783,86.85301114290742
+Demand,Cut from normal to critical demand after 3 days,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.7865,0.62146,0.62146,12.774232581265961,6.274232581265961,271.04684751068953
+Losses,5% of critical demand lost,0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.98292,0.9998,0.98292,7.387539977752228,0.8875399777522279,38.341727038896245
+Base,Base case,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.99134,1.0,0.99134,10.216275956804116,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.98446,1.0,0.98446,11.449891270750502,1.1498912707505013,49.67530289642166
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.97398,1.0,0.97398,12.786094950676217,2.4860949506762164,107.39930186921255
+Falling output,DAF + UF loses 50% and thermal units 25%,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.97398,1.0,0.97398,12.786094950676217,2.4860949506762164,107.39930186921255
+Falling output,DAF + UF and thermal units both lose 50%,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.97398,1.0,0.97398,12.786094950676217,2.4860949506762164,107.39930186921255
+Second outage,"Half as long, 3 days after the restart",0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.98354,1.0,0.98354,12.066829691984164,1.7668296919841637,76.32704269371588
+Second outage,"Half as long, 14 days after the restart",0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.99108,1.0,0.99108,10.266632619503017,0.0,0.0
+Restart,"One failed restart, 1 day up and 1 day down",0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.98298,1.0,0.98298,11.774562835720378,1.474562835720377,63.701114503120294
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.9324,0.9954,0.9324,17.63716939132253,7.337169391322529,316.9657177051333
+Release hold,1 day,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.98666,1.0,0.98666,11.134146144655093,0.834146144655092,36.035113449099974
+Release hold,2 days,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.9808,0.99996,0.9808,12.044160484468126,1.744160484468125,75.34773292902301
+Release hold,3 days,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.97336,0.96806,0.96806,13.019935551868915,2.7199355518689146,117.5012158407371
+Tanks,Filled for 7 days after a bloom warning,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.99644,1.0,0.99644,8.798009790749152,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.99882,1.0,0.99882,7.679067755098511,0.0,0.0
+Tanks,Always full at onset,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,1.0,1.0,1.0,6.900976932469558,0.0,0.0
+Tanks,At least 90% full at onset,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,1.0,1.0,1.0,7.293215703902227,0.0,0.0
+Tanks,At least 70% full at onset,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.99876,1.0,0.99876,8.372803717178096,0.0,0.0
+Tanks,Half full at onset,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.96416,1.0,0.96416,13.801953864939115,3.5019538649391144,151.28440696536975
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.99104,1.0,0.99104,10.282833449792708,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.97056,1.0,0.97056,14.431450357554759,4.131450357554758,178.47865544636556
+Demand,Critical demand 10% higher in the event,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.97982,1.0,0.97982,12.204071595079878,1.904071595079877,82.25589290745069
+Demand,Daily cycle of 30% around critical demand,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.99058,1.0,0.99058,10.386604432111385,0.08660443211138436,3.7413114672118044
+Demand,Cut from normal to critical demand after 1 day,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.97876,1.0,0.97876,12.286206161516041,1.9862061615160407,85.80410617749295
+Demand,Cut from normal to critical demand after 3 days,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.9204,0.93532,0.9204,16.523716647172275,6.2237166471722745,268.8645591578423
+Losses,5% of critical demand lost,0.4,half,No thermal,capital,16,1.75,0,0,10.3,1.0,0.98642,1.0,0.98642,11.211420864000738,0.9114208640007373,39.373381324831854
+Base,Base case,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.99102,1.0,0.99102,12.152963940405346,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.98506,1.0,0.98506,13.218217361500058,1.0182173615000583,43.98699001680253
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.9765,1.0,0.9765,14.355888949336086,2.155888949336086,93.13440261131893
+Falling output,DAF + UF loses 50% and thermal units 25%,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.9765,1.0,0.9765,14.355888949336086,2.155888949336086,93.13440261131893
+Falling output,DAF + UF and thermal units both lose 50%,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.9765,1.0,0.9765,14.355888949336086,2.155888949336086,93.13440261131893
+Second outage,"Half as long, 3 days after the restart",0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.97718,1.0,0.97718,15.345501861572465,3.145501861572466,135.8856804199305
+Second outage,"Half as long, 14 days after the restart",0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.98994,1.0,0.98994,12.429703165988375,0.2297031659883757,9.92317677069783
+Restart,"One failed restart, 1 day up and 1 day down",0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.9809,1.0,0.9809,14.060709917434293,1.8607099174342938,80.3826684331615
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.91274,1.0,0.91274,21.040979210031686,8.840979210031687,381.93030187336893
+Release hold,1 day,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.98546,1.0,0.98546,13.252802152255983,1.0528021522559836,45.48105297745849
+Release hold,2 days,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.9787,1.0,0.9787,14.392975492288684,2.192975492288685,94.73654126687119
+Release hold,3 days,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.9701,0.99988,0.9701,15.483945771254886,3.2839457712548867,141.8664573182111
+Tanks,Filled for 7 days after a bloom warning,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.99604,1.0,0.99604,10.70735628555135,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.99868,1.0,0.99868,9.407477568505886,0.0,0.0
+Tanks,Always full at onset,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,1.0,1.0,1.0,8.09899607192778,0.0,0.0
+Tanks,At least 90% full at onset,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,1.0,1.0,1.0,8.54694504703593,0.0,0.0
+Tanks,At least 70% full at onset,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.99926,1.0,0.99926,9.86397308995749,0.0,0.0
+Tanks,Half full at onset,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.95724,1.0,0.95724,16.19799214385556,3.997992143855562,172.71326061456028
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.99136,1.0,0.99136,12.119286634514184,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.96458,1.0,0.96458,17.211185802270297,5.0111858022702975,216.4832266580769
+Demand,Critical demand 10% higher in the event,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.97936,1.0,0.97936,14.277888919714814,2.0778889197148143,89.76480133167998
+Demand,Daily cycle of 30% around critical demand,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.9903,1.0,0.9903,12.321034798616486,0.12103479861648658,5.228703300232221
+Demand,Cut from normal to critical demand after 1 day,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.97874,1.0,0.97874,14.243975731573574,2.0439757315735747,88.29975160397844
+Demand,Cut from normal to critical demand after 3 days,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.92154,0.98546,0.92154,18.482750575544923,6.282750575544924,271.41482486354073
+Losses,5% of critical demand lost,0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,1.0,0.98558,1.0,0.98558,13.221182241512851,1.021182241512852,44.11507283335521
+Base,Base case,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.99228,0.99102,0.99102,5.4915658328510135,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.9868,0.99102,0.9868,5.892353576497246,0.39235357649724634,16.94967450468104
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.97888,0.99102,0.97888,6.475377068763625,0.975377068763625,42.1362893705886
+Falling output,DAF + UF loses 50% and thermal units 25%,0.4,half,With MED,capital,10,1.0,0,5,5.5,0.99174,0.9497,0.99102,0.9497,7.844892871604183,2.3448928716041832,101.29937205330071
+Falling output,DAF + UF and thermal units both lose 50%,0.4,half,With MED,capital,10,1.0,0,5,5.5,0.93962,0.90364,0.99102,0.90364,10.190296075358873,4.690296075358873,202.6207904555033
+Second outage,"Half as long, 3 days after the restart",0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.99176,0.99102,0.99102,5.4915658328510135,0.0,0.0
+Second outage,"Half as long, 14 days after the restart",0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.99228,0.99102,0.99102,5.4915658328510135,0.0,0.0
+Restart,"One failed restart, 1 day up and 1 day down",0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.98494,0.96296,0.96296,6.4052917981426765,0.9052917981426765,39.10860567976362
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.94542,0.64704,0.64704,9.97075648253066,4.4707564825306605,193.13668004532454
+Release hold,1 day,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.98716,0.8832,0.8832,7.378525357997726,1.8785253579977264,81.15229546550178
+Release hold,2 days,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.98146,0.64616,0.64616,9.271889321023476,3.771889321023476,162.94561866821417
+Release hold,3 days,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.97412,0.32142,0.32142,11.172644072948527,5.672644072948527,245.0582239513764
+Tanks,Filled for 7 days after a bloom warning,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.99788,0.99102,0.99102,5.4915658328510135,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.99962,0.99102,0.99102,5.4915658328510135,0.0,0.0
+Tanks,Always full at onset,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,1.0,1.0,1.0,3.611893328174207,0.0,0.0
+Tanks,At least 90% full at onset,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.99996,1.0,0.99996,3.8302849381027606,0.0,0.0
+Tanks,At least 70% full at onset,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.99868,1.0,0.99868,4.377547757296173,0.0,0.0
+Tanks,Half full at onset,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.96562,0.87512,0.87512,7.223786656348414,1.7237866563484143,74.4675835542515
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.99238,0.99976,0.99238,5.385903851224027,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.97142,0.88986,0.88986,8.197694316653623,2.6976943166536227,116.5403944794365
+Demand,Critical demand 10% higher in the event,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.96858,0.97162,0.96858,7.260786448744184,1.7607864487441844,76.06597458574878
+Demand,Daily cycle of 30% around critical demand,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.9908,0.9861,0.9861,5.670233960495953,0.17023396049595263,7.354107093425154
+Demand,Cut from normal to critical demand after 1 day,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.96022,0.83582,0.83582,7.848962266592584,2.348962266592584,101.47516991679962
+Demand,Cut from normal to critical demand after 3 days,0.4,half,With MED,capital,10,1.0,0,5,5.5,0.99286,0.68704,0.5048,0.5048,12.527500309685262,7.027500309685262,303.5880133784034
+Losses,5% of critical demand lost,0.4,half,With MED,capital,10,1.0,0,5,5.5,1.0,0.9822,0.98288,0.9822,6.301001836086988,0.8010018360869884,34.6032793189579
+Base,Base case,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99146,1.0,0.99146,6.432922993317615,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.98558,1.0,0.98558,7.061014298827535,0.5610142988275353,24.23581770934953
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.97706,1.0,0.97706,7.772161423239257,1.2721614232392566,54.95737348393589
+Falling output,DAF + UF loses 50% and thermal units 25%,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,0.9983,0.9575,1.0,0.9575,8.915296405306092,2.4152964053060924,104.34080470922318
+Falling output,DAF + UF and thermal units both lose 50%,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,0.9803,0.9291,1.0,0.9291,10.10887941764993,3.6088794176499306,155.903590842477
+Second outage,"Half as long, 3 days after the restart",0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.98994,1.0,0.98994,6.631235909410953,0.13123590941095298,5.669391286553169
+Second outage,"Half as long, 14 days after the restart",0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99146,1.0,0.99146,6.432922993317615,0.0,0.0
+Restart,"One failed restart, 1 day up and 1 day down",0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.98324,0.99236,0.98324,7.332727203893604,0.8327272038936044,35.97381520820372
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.9374,0.81152,0.81152,10.70621972578761,4.20621972578761,181.7086921540248
+Release hold,1 day,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.98624,0.9596,0.9596,7.377594513241017,0.877594513241017,37.91208297201194
+Release hold,2 days,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.9803,0.8144,0.8144,9.271620574544341,2.7716205745443414,119.73400882031555
+Release hold,3 days,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.97286,0.56072,0.56072,11.172440865614234,4.672440865614234,201.84944539453494
+Tanks,Filled for 7 days after a bloom warning,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99724,1.0,0.99724,5.4913558712706845,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.9995,1.0,0.9995,5.4913558712706845,0.0,0.0
+Tanks,Always full at onset,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,1.0,1.0,1.0,4.3355003861808665,0.0,0.0
+Tanks,At least 90% full at onset,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99996,1.0,0.99996,4.583066420349358,0.0,0.0
+Tanks,At least 70% full at onset,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99876,1.0,0.99876,5.2407174579171025,0.0,0.0
+Tanks,Half full at onset,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.96342,1.0,0.96342,8.671000772361733,2.171000772361733,93.78723336602687
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99156,1.0,0.99156,6.428059050509779,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.96968,0.94584,0.94584,9.086009338779773,2.586009338779773,111.71560343528618
+Demand,Critical demand 10% higher in the event,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.97178,0.99796,0.97178,8.379644673789198,1.8796446737891976,81.20064990769335
+Demand,Daily cycle of 30% around critical demand,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.99028,0.99996,0.99028,6.587314709098366,0.08731470909836592,3.7719954330494074
+Demand,Cut from normal to critical demand after 1 day,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.9657,0.93354,0.93354,8.510486369048783,2.010486369048783,86.85301114290742
+Demand,Cut from normal to critical demand after 3 days,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.7865,0.62146,0.62146,12.774232581265961,6.274232581265961,271.04684751068953
+Losses,5% of critical demand lost,0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,1.0,0.98292,0.9998,0.98292,7.387539977752228,0.8875399777522279,38.341727038896245
+Base,Base case,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.99108,1.0,0.99108,8.037787917833288,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.98234,1.0,0.98234,9.486849947081701,1.3868499470817017,59.91191771392951
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.96716,1.0,0.96716,11.045690865787103,2.9456908657871033,127.25384540200285
+Falling output,DAF + UF loses 50% and thermal units 25%,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.96716,1.0,0.96716,11.045690865787103,2.9456908657871033,127.25384540200285
+Falling output,DAF + UF and thermal units both lose 50%,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.96716,1.0,0.96716,11.045690865787103,2.9456908657871033,127.25384540200285
+Second outage,"Half as long, 3 days after the restart",0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.98734,1.0,0.98734,8.906342144534205,0.8063421445342058,34.833980643877695
+Second outage,"Half as long, 14 days after the restart",0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.99106,1.0,0.99106,8.042478605242035,0.0,0.0
+Restart,"One failed restart, 1 day up and 1 day down",0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.9834,1.0,0.9834,9.316846382944401,1.2168463829444018,52.56776374319817
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.94682,0.94768,0.94682,13.929277478085657,5.8292774780856575,251.82478705330044
+Release hold,1 day,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.98678,0.99972,0.98678,8.81359404418648,0.7135940441864808,30.82726270885597
+Release hold,2 days,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.9812,0.9508,0.9508,9.597500625918176,1.4975006259181765,64.69202703966522
+Release hold,3 days,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.97498,0.81766,0.81766,11.170198617884658,3.0701986178846585,132.63258029261723
+Tanks,Filled for 7 days after a bloom warning,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.9964,1.0,0.9964,6.748908676522469,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.9989,1.0,0.9989,5.9171244035610755,0.0,0.0
+Tanks,Always full at onset,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,1.0,1.0,1.0,5.576504898756101,0.0,0.0
+Tanks,At least 90% full at onset,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.99982,1.0,0.99982,5.884601158715306,0.0,0.0
+Tanks,At least 70% full at onset,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.9977,1.0,0.9977,6.711755540107119,0.0,0.0
+Tanks,Half full at onset,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.96856,1.0,0.96856,11.153009797512201,3.0530097975122015,131.8900232525271
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.99012,1.0,0.99012,8.2456347356019,0.14563473560190054,6.291420578002103
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.97408,0.98972,0.97408,11.21811417627256,3.1181141762725595,134.70253241497457
+Demand,Critical demand 10% higher in the event,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.97924,1.0,0.97924,9.934051995753139,1.8340519957531392,79.23104621653562
+Demand,Daily cycle of 30% around critical demand,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.99038,1.0,0.99038,8.186953802886121,0.08695380288612142,3.7564042846804457
+Demand,Cut from normal to critical demand after 1 day,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.97656,0.99522,0.97656,10.054682780408514,1.9546827804085147,84.44229611364784
+Demand,Cut from normal to critical demand after 3 days,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.91054,0.80376,0.80376,14.223094595247948,6.123094595247949,264.5176865147114
+Losses,5% of critical demand lost,0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,1.0,0.98572,1.0,0.98572,8.980182622923364,0.880182622923364,38.02388931028932
+Base,Base case,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.99114,0.99104,0.99104,5.4913558712706845,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.98396,0.99104,0.98396,6.200618304421142,0.700618304421142,30.26671075099334
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.97292,0.99104,0.97292,6.98170500324341,1.4817050032434098,64.0096561401153
+Falling output,DAF + UF loses 50% and thermal units 25%,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.952,0.99104,0.952,8.08179631663987,2.5817963166398705,111.53360087884239
+Falling output,DAF + UF and thermal units both lose 50%,0.4,all,With MED,capital,9,1.625,0,4,5.5,0.99976,0.92368,0.99104,0.92368,9.254511863766451,3.754511863766451,162.1949125147107
+Second outage,"Half as long, 3 days after the restart",0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.99048,0.99104,0.99048,5.5390110216471005,0.03901102164710046,1.68527613515474
+Second outage,"Half as long, 14 days after the restart",0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.99114,0.99104,0.99104,5.4913558712706845,0.0,0.0
+Restart,"One failed restart, 1 day up and 1 day down",0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.98348,0.9633,0.9633,6.398643872319748,0.8986438723197478,38.82141528421311
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.94768,0.65286,0.65286,9.930892426708315,4.430892426708315,191.4145528337992
+Release hold,1 day,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.98628,0.88328,0.88328,7.377594513241017,1.877594513241017,81.11208297201193
+Release hold,2 days,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.9806,0.64624,0.64624,9.271620574544341,3.7716205745443414,162.93400882031557
+Release hold,3 days,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.97358,0.32154,0.32154,11.172440865614234,5.672440865614234,245.04944539453493
+Tanks,Filled for 7 days after a bloom warning,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.9972,0.99104,0.99104,5.4913558712706845,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.9995,0.99104,0.99104,5.4913558712706845,0.0,0.0
+Tanks,Always full at onset,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.99996,1.0,0.99996,3.750996284785643,0.0,0.0
+Tanks,At least 90% full at onset,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.99988,1.0,0.99988,3.961967427998469,0.0,0.0
+Tanks,At least 70% full at onset,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.99804,1.0,0.99804,4.523120802870595,0.0,0.0
+Tanks,Half full at onset,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.96664,0.87536,0.87536,7.501992569571286,2.0019925695712857,86.48607900547955
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.99036,0.99976,0.99036,5.542357379925188,0.04235737992518818,1.829838812768129
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.97222,0.8899,0.8899,8.196216642059978,2.6962166420599782,116.47655893699105
+Demand,Critical demand 10% higher in the event,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.97038,0.97166,0.97038,7.335343647025163,1.8353436470251632,79.28684555148706
+Demand,Daily cycle of 30% around critical demand,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.98962,0.98612,0.98612,5.66958586626716,0.16958586626715988,7.3261094227413075
+Demand,Cut from normal to critical demand after 1 day,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.9631,0.83584,0.83584,7.848146077023107,2.348146077023107,101.43991052739823
+Demand,Cut from normal to critical demand after 3 days,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.76486,0.50496,0.50496,12.525988217545803,7.0259882175458035,303.52269099797877
+Losses,5% of critical demand lost,0.4,all,With MED,capital,9,1.625,0,4,5.5,1.0,0.98226,0.98288,0.98226,6.383460474015247,0.883460474015247,38.16549247745867
+Base,Base case,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.99102,0.99506,0.99102,5.670146130556042,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.98122,0.99506,0.98122,6.829183255262807,1.1291832552628067,48.78071662735325
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.9648,0.99506,0.9648,8.095705584197168,2.3957055841971675,103.49448123731764
+Falling output,DAF + UF loses 50% and thermal units 25%,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.95662,0.99506,0.95662,8.653847691068473,2.9538476910684723,127.606220254158
+Falling output,DAF + UF and thermal units both lose 50%,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.94726,0.99506,0.94726,9.228794985681343,3.528794985681343,152.44394338143402
+Second outage,"Half as long, 3 days after the restart",0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.99018,0.99506,0.99018,5.825541355913766,0.12554135591376614,5.423386575474698
+Second outage,"Half as long, 14 days after the restart",0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.99102,0.99506,0.99102,5.670146130556042,0.0,0.0
+Restart,"One failed restart, 1 day up and 1 day down",0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.98386,0.97288,0.97288,6.55007280486171,0.8500728048617097,36.72314517002585
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.95494,0.70042,0.70042,9.854616959513605,4.154616959513604,179.47945265098772
+Release hold,1 day,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.98656,0.9035,0.9035,7.375780440648369,1.675780440648369,72.39371503600954
+Release hold,2 days,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.98136,0.6872,0.6872,9.270700687025725,3.5707006870257247,154.25426967951134
+Release hold,3 days,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.97536,0.37048,0.37048,11.17188948326448,5.471889483264479,236.38562567702553
+Tanks,Filled for 7 days after a bloom warning,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.99682,0.99506,0.99506,5.490036297641018,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.99928,0.99506,0.99506,5.490036297641018,0.0,0.0
+Tanks,Always full at onset,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.99988,1.0,0.99988,4.000445142421299,0.0,0.0
+Tanks,At least 90% full at onset,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.9996,1.0,0.9996,4.213258224196658,0.0,0.0
+Tanks,At least 70% full at onset,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.9969,1.0,0.9969,4.777471391058663,0.0,0.0
+Tanks,Half full at onset,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.97024,0.90954,0.90954,8.000890284842598,2.3008902848425974,99.39846030520022
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.98946,1.0,0.98946,5.857326801031985,0.15732680103198504,6.796517804581753
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.97512,0.9039,0.9039,8.193457304869268,2.493457304869268,107.71735557035237
+Demand,Critical demand 10% higher in the event,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.9752,0.98038,0.9752,7.4704468837218,1.7704468837217995,76.48330537678174
+Demand,Daily cycle of 30% around critical demand,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.9899,0.9916,0.9899,5.814930140344572,0.11493014034457172,4.964982062885499
+Demand,Cut from normal to critical demand after 1 day,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.96958,0.86096,0.86096,7.8468212730752,2.1468212730752,92.74267899684864
+Demand,Cut from normal to critical demand after 3 days,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.85328,0.5279,0.5279,12.522964033266886,6.822964033266886,294.7520462371295
+Losses,5% of critical demand lost,0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,1.0,0.98384,0.98902,0.98384,6.573996290472159,0.8739962904721592,37.75663974839728
+Base,Base case,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.99102,1.0,0.99102,14.741328339651558,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,0.9876,0.985,1.0,0.985,16.58492751653041,1.7849275165304093,96.3860858926421
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,0.92662,0.97466,1.0,0.92662,34.35722096933493,19.55722096933493,1056.0899323440863
+Falling output,DAF + UF loses 50% and thermal units 25%,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,0.92662,0.97466,1.0,0.92662,34.35722096933493,19.55722096933493,1056.0899323440863
+Falling output,DAF + UF and thermal units both lose 50%,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,0.92662,0.97466,1.0,0.92662,34.35722096933493,19.55722096933493,1056.0899323440863
+Second outage,"Half as long, 3 days after the restart",0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.95344,1.0,0.95344,21.68972662958333,6.889726629583329,372.0452379974998
+Second outage,"Half as long, 14 days after the restart",0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.97418,1.0,0.97418,19.402984405601195,4.602984405601195,248.56115790246452
+Restart,"One failed restart, 1 day up and 1 day down",0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.97964,1.0,0.97964,16.981656392581517,2.181656392581516,117.80944519940186
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.88758,0.99998,0.88758,25.444672761089926,10.644672761089925,574.812329098856
+Release hold,1 day,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.98536,1.0,0.98536,15.957634056727661,1.1576340567276606,62.51223906329367
+Release hold,2 days,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.97794,1.0,0.97794,17.195957066031234,2.395957066031233,129.3816815656866
+Release hold,3 days,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.96918,1.0,0.96918,18.432752046914132,3.6327520469141312,196.16861053336308
+Tanks,Filled for 7 days after a bloom warning,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.99484,1.0,0.99484,13.543107389836273,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.99742,1.0,0.99742,12.413716521676678,0.0,0.0
+Tanks,Always full at onset,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,1.0,1.0,1.0,9.6158295155807,0.0,0.0
+Tanks,At least 90% full at onset,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.9999,1.0,0.9999,10.192009590188302,0.0,0.0
+Tanks,At least 70% full at onset,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.99922,1.0,0.99922,11.773109681256276,0.0,0.0
+Tanks,Half full at onset,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.95182,1.0,0.95182,19.2316590311614,4.431659031161399,239.30958768271555
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.99262,1.0,0.99262,14.463457365650378,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,0.99998,0.95876,1.0,0.95876,21.053261196938852,6.253261196938851,337.676104634698
+Demand,Critical demand 10% higher in the event,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,0.9934,0.97308,1.0,0.97308,18.29266089816914,3.492660898169138,188.60368850113346
+Demand,Daily cycle of 30% around critical demand,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.99052,1.0,0.99052,14.898559504395108,0.09855950439510686,5.32221323733577
+Demand,Cut from normal to critical demand after 1 day,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.98452,1.0,0.98452,16.094229603531602,1.2942296035316012,69.88839859070647
+Demand,Cut from normal to critical demand after 3 days,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,1.0,0.96292,1.0,0.96292,18.844220452675565,4.044220452675564,218.38790444448045
+Losses,5% of critical demand lost,0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,0.99932,0.98402,1.0,0.98402,16.383806416041114,1.5838064160411136,85.52554646622012
+Base,Base case,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.99188,0.9918,0.9918,5.556240930379849,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.5,none,With MED,capital,9,1.0,0,7,5.6,0.99998,0.98744,0.9918,0.98744,5.926523496788733,0.3265234967887336,17.632268826591616
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.5,none,With MED,capital,9,1.0,0,7,5.6,0.99028,0.98008,0.9918,0.98008,6.418839265169308,0.8188392651693084,44.217320319142644
+Falling output,DAF + UF loses 50% and thermal units 25%,0.5,none,With MED,capital,9,1.0,0,7,5.6,0.92202,0.93878,0.9918,0.92202,13.456039676832399,7.856039676832399,424.22614254894955
+Falling output,DAF + UF and thermal units both lose 50%,0.5,none,With MED,capital,9,1.0,0,7,5.6,0.77314,0.86376,0.9918,0.77314,23.10679676090906,17.50679676090906,945.3670250890892
+Second outage,"Half as long, 3 days after the restart",0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.98618,0.9918,0.98618,6.133386161862351,0.5333861618623512,28.802852740566966
+Second outage,"Half as long, 14 days after the restart",0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.99184,0.9918,0.9918,5.556240930379849,0.0,0.0
+Restart,"One failed restart, 1 day up and 1 day down",0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.98284,0.93266,0.93266,7.010933815697033,1.4109338156970335,76.1904260476398
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.9244,0.21334,0.21334,12.866365566618414,7.266365566618415,392.3837405973944
+Release hold,1 day,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.98664,0.8891,0.8891,7.435429679476698,1.8354296794766984,99.1132026917417
+Release hold,2 days,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.98024,0.65744,0.65744,9.333875613399076,3.7338756133990767,201.62928312355015
+Release hold,3 days,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.9726,0.33584,0.33584,11.23268011124563,5.63268011124563,304.164726007264
+Tanks,Filled for 7 days after a bloom warning,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.99638,0.9918,0.9918,5.556240930379849,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.9989,0.9918,0.9918,5.556240930379849,0.0,0.0
+Tanks,Always full at onset,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,1.0,1.0,1.0,3.6623197914799683,0.0,0.0
+Tanks,At least 90% full at onset,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.99996,1.0,0.99996,3.8904723081021566,0.0,0.0
+Tanks,At least 70% full at onset,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.99888,1.0,0.99888,4.449370614046421,0.0,0.0
+Tanks,Half full at onset,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.96128,0.88232,0.88232,7.324639582959937,1.724639582959937,93.1305374798366
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.9924,0.99982,0.9924,5.468300583626165,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.96754,0.892,0.892,8.294152140409118,2.694152140409118,145.48421558209236
+Demand,Critical demand 10% higher in the event,0.5,none,With MED,capital,9,1.0,0,7,5.6,0.999,0.9614,0.97316,0.9614,7.535747860479786,1.9357478604797862,104.53038446590847
+Demand,Daily cycle of 30% around critical demand,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.99048,0.98736,0.98736,5.731792017438295,0.13179201743829516,7.116768941667939
+Demand,Cut from normal to critical demand after 1 day,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.97386,0.91888,0.91888,7.064122264674979,1.4641222646749794,79.06260229244889
+Demand,Cut from normal to critical demand after 3 days,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.8568,0.68344,0.68344,10.072386207517205,4.472386207517205,241.5088552059291
+Losses,5% of critical demand lost,0.5,none,With MED,capital,9,1.0,0,7,5.6,1.0,0.98032,0.98408,0.98032,6.495345597079311,0.8953455970793112,48.3486622422828
+Base,Base case,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.9914,0.99996,0.9914,6.3490902417693516,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.9862,0.99996,0.9862,6.888369589401448,0.48836958940144726,26.371957827678152
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,0.996,0.97798,0.99996,0.97798,7.476279960507067,1.0762799605070663,58.11911786738159
+Falling output,DAF + UF loses 50% and thermal units 25%,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,0.96132,0.94784,0.99996,0.94784,10.461566715411653,4.061566715411653,219.32460263222924
+Falling output,DAF + UF and thermal units both lose 50%,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,0.87982,0.8986,0.99996,0.87982,17.781617047456326,11.381617047456325,614.6073205626416
+Second outage,"Half as long, 3 days after the restart",0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.9827,0.99996,0.9827,7.446843037653997,1.0468430376539963,56.5295240333158
+Second outage,"Half as long, 14 days after the restart",0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.99124,0.99996,0.99124,6.356896911019041,0.0,0.0
+Restart,"One failed restart, 1 day up and 1 day down",0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.98158,0.97532,0.97532,7.298729519428377,0.8987295194283771,48.53139404913235
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.91876,0.37734,0.37734,12.837792779354967,6.437792779354966,347.6408100851682
+Release hold,1 day,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.98616,0.95082,0.95082,7.4347579714003045,1.0347579714003041,55.87693045561642
+Release hold,2 days,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.97914,0.79502,0.79502,9.3332229024779,2.9332229024778993,158.39403673380656
+Release hold,3 days,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.97124,0.52866,0.52866,11.231694295581178,4.831694295581178,260.9114919613836
+Tanks,Filled for 7 days after a bloom warning,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.99604,0.99996,0.99604,5.555075750062721,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.9986,0.99996,0.9986,5.555075750062721,0.0,0.0
+Tanks,Always full at onset,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,1.0,1.0,1.0,4.233982204557005,0.0,0.0
+Tanks,At least 90% full at onset,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.99996,1.0,0.99996,4.471703097803509,0.0,0.0
+Tanks,At least 70% full at onset,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.99886,1.0,0.99886,5.1403365162093815,0.0,0.0
+Tanks,Half full at onset,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.95952,0.99686,0.95952,8.46796440911401,2.06796440911401,111.67007809215656
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.99182,1.0,0.99182,6.3061235008377405,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.96622,0.93816,0.93816,8.990595054699726,2.590595054699726,139.89213295378522
+Demand,Critical demand 10% higher in the event,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.9654,0.99548,0.9654,8.42290293145076,2.0229029314507603,109.23675829834104
+Demand,Daily cycle of 30% around critical demand,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.99006,0.99972,0.99006,6.503877588410458,0.10387758841045791,5.609389774164727
+Demand,Cut from normal to critical demand after 1 day,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.97604,0.96904,0.96904,7.671548703101895,1.271548703101895,68.66362996750235
+Demand,Cut from normal to critical demand after 3 days,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.89012,0.79312,0.79312,10.4063653263251,4.006365326325099,216.34372762155536
+Losses,5% of critical demand lost,0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,1.0,0.98064,0.99896,0.98064,7.369406292680417,0.969406292680417,52.347939804742516
+Base,Base case,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.99088,1.0,0.99088,12.399397554516735,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.98396,1.0,0.98396,13.681708468577883,1.2817084685778823,69.21225730320566
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.97176,1.0,0.97176,15.425983508019186,3.025983508019186,163.40310943303604
+Falling output,DAF + UF loses 50% and thermal units 25%,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.97176,1.0,0.97176,15.425983508019186,3.025983508019186,163.40310943303604
+Falling output,DAF + UF and thermal units both lose 50%,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.97176,1.0,0.97176,15.425983508019186,3.025983508019186,163.40310943303604
+Second outage,"Half as long, 3 days after the restart",0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.96414,1.0,0.96414,17.582799827670115,5.182799827670115,279.8711906941862
+Second outage,"Half as long, 14 days after the restart",0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.98196,1.0,0.98196,14.842340546315652,2.442340546315652,131.8863895010452
+Restart,"One failed restart, 1 day up and 1 day down",0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.98108,1.0,0.98108,14.313847750764028,1.9138477507640275,103.34777854125748
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.9099,0.98766,0.9099,21.584349393753975,9.184349393753974,495.95486726271463
+Release hold,1 day,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.98594,1.0,0.98594,13.492332887293852,1.0923328872938516,58.98597591386799
+Release hold,2 days,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.9795,1.0,0.9795,14.594140368730793,2.1941403687307925,118.4835799114628
+Release hold,3 days,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.97148,0.99996,0.97148,15.648576199162164,3.248576199162164,175.42311475475682
+Tanks,Filled for 7 days after a bloom warning,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.9952,1.0,0.9952,11.24104439616083,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.99768,1.0,0.99768,10.126017329980227,0.0,0.0
+Tanks,Always full at onset,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.99998,1.0,0.99998,8.249664896310444,0.0,0.0
+Tanks,At least 90% full at onset,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.99996,1.0,0.99996,8.683271655831444,0.0,0.0
+Tanks,At least 70% full at onset,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.99912,1.0,0.99912,10.019706899749783,0.0,0.0
+Tanks,Half full at onset,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.95878,1.0,0.95878,16.499329792620888,4.099329792620887,221.3638088015279
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.99134,1.0,0.99134,12.299316318468831,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.96534,1.0,0.96534,17.488854128150255,5.088854128150254,274.79812292011377
+Demand,Critical demand 10% higher in the event,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.97594,1.0,0.97594,15.194207795258807,2.7942077952588065,150.88722094397556
+Demand,Daily cycle of 30% around critical demand,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.99028,1.0,0.99028,12.5681139491464,0.16811394914639877,9.078153253905533
+Demand,Cut from normal to critical demand after 1 day,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.98392,1.0,0.98392,13.729808225731649,1.3298082257316484,71.809644189509
+Demand,Cut from normal to critical demand after 3 days,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.96136,1.0,0.96136,16.377252978048237,3.977252978048236,214.77166081460476
+Losses,5% of critical demand lost,0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,1.0,0.98486,1.0,0.98486,13.655750494596262,1.2557504945962616,67.81052670819813
+Base,Base case,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.99188,0.9918,0.9918,5.556240930379849,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.5,half,With MED,capital,9,1.0,0,7,5.6,0.99998,0.98744,0.9918,0.98744,5.926523496788733,0.3265234967887336,17.632268826591616
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.5,half,With MED,capital,9,1.0,0,7,5.6,0.99028,0.98008,0.9918,0.98008,6.418839265169308,0.8188392651693084,44.217320319142644
+Falling output,DAF + UF loses 50% and thermal units 25%,0.5,half,With MED,capital,9,1.0,0,7,5.6,0.92202,0.93878,0.9918,0.92202,13.456039676832399,7.856039676832399,424.22614254894955
+Falling output,DAF + UF and thermal units both lose 50%,0.5,half,With MED,capital,9,1.0,0,7,5.6,0.77314,0.86376,0.9918,0.77314,23.10679676090906,17.50679676090906,945.3670250890892
+Second outage,"Half as long, 3 days after the restart",0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.98618,0.9918,0.98618,6.133386161862351,0.5333861618623512,28.802852740566966
+Second outage,"Half as long, 14 days after the restart",0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.99184,0.9918,0.9918,5.556240930379849,0.0,0.0
+Restart,"One failed restart, 1 day up and 1 day down",0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.98284,0.93266,0.93266,7.010933815697033,1.4109338156970335,76.1904260476398
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.9244,0.21334,0.21334,12.866365566618414,7.266365566618415,392.3837405973944
+Release hold,1 day,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.98664,0.8891,0.8891,7.435429679476698,1.8354296794766984,99.1132026917417
+Release hold,2 days,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.98024,0.65744,0.65744,9.333875613399076,3.7338756133990767,201.62928312355015
+Release hold,3 days,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.9726,0.33584,0.33584,11.23268011124563,5.63268011124563,304.164726007264
+Tanks,Filled for 7 days after a bloom warning,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.99638,0.9918,0.9918,5.556240930379849,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.9989,0.9918,0.9918,5.556240930379849,0.0,0.0
+Tanks,Always full at onset,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,1.0,1.0,1.0,3.6623197914799683,0.0,0.0
+Tanks,At least 90% full at onset,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.99996,1.0,0.99996,3.8904723081021566,0.0,0.0
+Tanks,At least 70% full at onset,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.99888,1.0,0.99888,4.449370614046421,0.0,0.0
+Tanks,Half full at onset,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.96128,0.88232,0.88232,7.324639582959937,1.724639582959937,93.1305374798366
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.9924,0.99982,0.9924,5.468300583626165,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.96754,0.892,0.892,8.294152140409118,2.694152140409118,145.48421558209236
+Demand,Critical demand 10% higher in the event,0.5,half,With MED,capital,9,1.0,0,7,5.6,0.999,0.9614,0.97316,0.9614,7.535747860479786,1.9357478604797862,104.53038446590847
+Demand,Daily cycle of 30% around critical demand,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.99048,0.98736,0.98736,5.731792017438295,0.13179201743829516,7.116768941667939
+Demand,Cut from normal to critical demand after 1 day,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.97386,0.91888,0.91888,7.064122264674979,1.4641222646749794,79.06260229244889
+Demand,Cut from normal to critical demand after 3 days,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.8568,0.68344,0.68344,10.072386207517205,4.472386207517205,241.5088552059291
+Losses,5% of critical demand lost,0.5,half,With MED,capital,9,1.0,0,7,5.6,1.0,0.98032,0.98408,0.98032,6.495345597079311,0.8953455970793112,48.3486622422828
+Base,Base case,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.99096,0.99722,0.99096,5.879293657362918,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.98494,0.99722,0.98494,6.474620223376539,0.574620223376539,31.0294920623331
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.976,0.99722,0.976,7.097977301221352,1.1979773012213517,64.690774265953
+Falling output,DAF + UF loses 50% and thermal units 25%,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,0.9984,0.9443,0.99722,0.9443,8.563849165422068,2.663849165422068,143.84785493279168
+Falling output,DAF + UF and thermal units both lose 50%,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,0.97084,0.8956,0.99722,0.8956,10.184924341996561,4.284924341996561,231.3859144678143
+Second outage,"Half as long, 3 days after the restart",0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.98466,0.99722,0.98466,6.752974304679884,0.8529743046798837,46.06061245271371
+Second outage,"Half as long, 14 days after the restart",0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.99092,0.99722,0.99092,5.884917529007973,0.0,0.0
+Restart,"One failed restart, 1 day up and 1 day down",0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.98142,0.9526,0.9526,7.004877963670103,1.104877963670103,59.66341003818556
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.92594,0.27492,0.27492,12.837792779354967,6.937792779354966,374.6408100851682
+Release hold,1 day,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.9857,0.91636,0.91636,7.4347579714003045,1.5347579714003041,82.87693045561642
+Release hold,2 days,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.97912,0.71542,0.71542,9.3332229024779,3.4332229024778993,185.39403673380656
+Release hold,3 days,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.97142,0.40832,0.40832,11.231694295581178,5.331694295581178,287.9114919613836
+Tanks,Filled for 7 days after a bloom warning,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.9958,0.99722,0.9958,5.555075750062721,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.99856,0.99722,0.99722,5.555075750062721,0.0,0.0
+Tanks,Always full at onset,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.99998,1.0,0.99998,3.9680864875102126,0.0,0.0
+Tanks,At least 90% full at onset,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.99994,1.0,0.99994,4.208527144256452,0.0,0.0
+Tanks,At least 70% full at onset,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.99848,1.0,0.99848,4.80471338099391,0.0,0.0
+Tanks,Half full at onset,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.96098,0.93292,0.93292,7.936172975020425,2.036172975020425,109.95334065110295
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.99096,1.0,0.99096,5.87955940810729,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.96766,0.912,0.912,8.33070699387473,2.430706993874729,131.25817766923535
+Demand,Critical demand 10% higher in the event,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.96492,0.98472,0.96492,7.933856581390647,2.033856581390647,109.82825539509493
+Demand,Daily cycle of 30% around critical demand,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.98948,0.99438,0.98948,6.041666410655643,0.14166641065564267,7.649986175404703
+Demand,Cut from normal to critical demand after 1 day,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.97486,0.94108,0.94108,7.228011438733887,1.3280114387338866,71.71261769162989
+Demand,Cut from normal to critical demand after 3 days,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.88606,0.72962,0.72962,10.071412595410155,4.171412595410155,225.2562801521484
+Losses,5% of critical demand lost,0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,1.0,0.98018,0.99196,0.98018,6.883465290336895,0.9834652903368948,53.10712567819231
+Base,Base case,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.991,1.0,0.991,10.383202544469222,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.98336,1.0,0.98336,11.83903096070847,1.43903096070847,77.70767187825737
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.96902,1.0,0.96902,13.576625258477755,3.1766252584777543,171.53776395779875
+Falling output,DAF + UF loses 50% and thermal units 25%,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.96902,1.0,0.96902,13.576625258477755,3.1766252584777543,171.53776395779875
+Falling output,DAF + UF and thermal units both lose 50%,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.96902,1.0,0.96902,13.576625258477755,3.1766252584777543,171.53776395779875
+Second outage,"Half as long, 3 days after the restart",0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.97144,1.0,0.97144,14.239052336915135,3.8390523369151346,207.30882619341727
+Second outage,"Half as long, 14 days after the restart",0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.9865,1.0,0.9865,11.586174252418374,1.1861742524183736,64.05340963059217
+Restart,"One failed restart, 1 day up and 1 day down",0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.98192,1.0,0.98192,12.02169746999984,1.6216974699998392,87.57166337999132
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.92718,0.925,0.925,18.229334505226586,7.829334505226585,422.78406328223565
+Release hold,1 day,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.98642,1.0,0.98642,11.290211800550177,0.8902118005501762,48.07143722970952
+Release hold,2 days,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.98056,0.99996,0.98056,12.196180742130194,1.7961807421301934,96.99376007503045
+Release hold,3 days,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.9735,0.96982,0.96982,13.154090240017563,2.754090240017563,148.7208729609484
+Tanks,Filled for 7 days after a bloom warning,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.99526,1.0,0.99526,9.256556375436412,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.99786,1.0,0.99786,8.226152389915596,0.0,0.0
+Tanks,Always full at onset,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,1.0,1.0,1.0,7.009028182804745,0.0,0.0
+Tanks,At least 90% full at onset,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.99996,1.0,0.99996,7.416822015743432,0.0,0.0
+Tanks,At least 70% full at onset,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.9985,1.0,0.9985,8.525201584833374,0.0,0.0
+Tanks,Half full at onset,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.96388,1.0,0.96388,14.01805636560949,3.6180563656094904,195.37504374291248
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.99056,1.0,0.99056,10.453079416508812,0.05307941650881176,2.866288491475835
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.97002,1.0,0.97002,14.67901636992136,4.27901636992136,231.0668839757534
+Demand,Critical demand 10% higher in the event,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.97754,1.0,0.97754,12.787617543673667,2.3876175436736666,128.931347358378
+Demand,Daily cycle of 30% around critical demand,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.9902,1.0,0.9902,10.528113806370143,0.12811380637014302,6.918145543987723
+Demand,Cut from normal to critical demand after 1 day,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.98436,1.0,0.98436,11.683184602599475,1.2831846025994746,69.29196854037163
+Demand,Cut from normal to critical demand after 3 days,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.95904,0.99548,0.95904,14.399449646009625,3.9994496460096247,215.97028088451975
+Losses,5% of critical demand lost,0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,1.0,0.98552,1.0,0.98552,11.51669389037121,1.1166938903712094,60.301470080045306
+Base,Base case,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.99156,0.99184,0.99156,5.555075750062721,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.98512,0.99184,0.98512,6.1484021736074235,0.5484021736074238,29.61371737480089
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.9758,0.99184,0.9758,6.8185728742229985,1.2185728742229989,65.80293520804194
+Falling output,DAF + UF loses 50% and thermal units 25%,0.5,all,With MED,capital,9,1.5,0,6,5.6,0.99642,0.94412,0.99184,0.94412,8.25718781104313,2.65718781104313,143.48814179632902
+Falling output,DAF + UF and thermal units both lose 50%,0.5,all,With MED,capital,9,1.5,0,6,5.6,0.96096,0.89696,0.99184,0.89696,9.817060552320925,4.217060552320925,227.72126982532995
+Second outage,"Half as long, 3 days after the restart",0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.9866,0.99184,0.9866,6.211694119280141,0.6116941192801413,33.03148244112763
+Second outage,"Half as long, 14 days after the restart",0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.99154,0.99184,0.99154,5.555075750062721,0.0,0.0
+Restart,"One failed restart, 1 day up and 1 day down",0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.98288,0.9332,0.9332,7.004877963670103,1.4048779636701036,75.86341003818559
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.93338,0.21718,0.21718,12.837792779354967,7.237792779354967,390.8408100851682
+Release hold,1 day,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.98632,0.88916,0.88916,7.4347579714003045,1.8347579714003048,99.07693045561648
+Release hold,2 days,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.98036,0.65756,0.65756,9.3332229024779,3.7332229024779,201.59403673380658
+Release hold,3 days,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.97292,0.33602,0.33602,11.231694295581178,5.631694295581179,304.11149196138365
+Tanks,Filled for 7 days after a bloom warning,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.99616,0.99184,0.99184,5.555075750062721,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.99866,0.99184,0.99184,5.555075750062721,0.0,0.0
+Tanks,Always full at onset,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.99998,1.0,0.99998,3.7618991012404948,0.0,0.0
+Tanks,At least 90% full at onset,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.99992,1.0,0.99992,3.9761464817807433,0.0,0.0
+Tanks,At least 70% full at onset,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.99842,1.0,0.99842,4.546575935561479,0.0,0.0
+Tanks,Half full at onset,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.96396,0.88246,0.88246,7.5237982024809895,1.9237982024809899,103.88510293397346
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.99118,0.99982,0.99118,5.581996759070868,0.0,0.0
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.97002,0.8921,0.8921,8.29289589014475,2.692895890144751,145.41637806781657
+Demand,Critical demand 10% higher in the event,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.96622,0.9732,0.96622,7.530641534133585,1.930641534133585,104.25464284321359
+Demand,Daily cycle of 30% around critical demand,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.98996,0.98738,0.98738,5.731019137180691,0.13101913718069103,7.075033407757315
+Demand,Cut from normal to critical demand after 1 day,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.97536,0.9189,0.9189,7.063377252634055,1.4633772526340554,79.022371642239
+Demand,Cut from normal to critical demand after 3 days,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.8875,0.68358,0.68358,10.071412595410155,4.471412595410156,241.45628015214842
+Losses,5% of critical demand lost,0.5,all,With MED,capital,9,1.5,0,6,5.6,1.0,0.98088,0.98408,0.98088,6.517170283658379,0.917170283658379,49.527195317552476
+Base,Base case,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.9909,0.99984,0.9909,6.296076311419585,0.0,0.0
+Falling output,DAF + UF loses 25% of its output by the end of the event,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.98302,0.99984,0.98302,7.176278849350806,0.8762788493508058,47.31905786494351
+Falling output,DAF + UF loses 50% of its output by the end of the event,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.97012,0.99984,0.97012,8.189938989832497,1.8899389898324968,102.05670545095482
+Falling output,DAF + UF loses 50% and thermal units 25%,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.95438,0.99984,0.95438,9.17484394120588,2.8748439412058806,155.24157282511757
+Falling output,DAF + UF and thermal units both lose 50%,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.93288,0.99984,0.93288,10.29777055079709,3.9977705507970898,215.87960974304283
+Second outage,"Half as long, 3 days after the restart",0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.98422,0.99984,0.98422,7.460534859372813,1.160534859372813,62.66888240613191
+Second outage,"Half as long, 14 days after the restart",0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.99064,0.99984,0.99064,6.330513492284771,0.030513492284771182,1.647728583377644
+Restart,"One failed restart, 1 day up and 1 day down",0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.98248,0.97204,0.97204,7.303465559726947,1.0034655597269468,54.187140225255135
+Restart,"Two failed restarts, 2 days up and 3 days down each",0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.93744,0.3656,0.3656,12.775294845582955,6.4752948455829555,349.6659216614796
+Release hold,1 day,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.98634,0.94502,0.94502,7.432914374825009,1.1329143748250088,61.17737624055047
+Release hold,2 days,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.9807,0.78024,0.78024,9.331927766426736,3.031927766426736,163.7240993870437
+Release hold,3 days,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.9734,0.50558,0.50558,11.230907520054638,4.930907520054638,266.26900608295045
+Tanks,Filled for 7 days after a bloom warning,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.99576,0.99984,0.99576,5.5527637510048535,0.0,0.0
+Tanks,Filled for 14 days after a bloom warning,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.9984,0.99984,0.9984,5.5527637510048535,0.0,0.0
+Tanks,Always full at onset,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.99996,1.0,0.99996,4.3355585792138385,0.0,0.0
+Tanks,At least 90% full at onset,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.99988,1.0,0.99988,4.569709803171921,0.0,0.0
+Tanks,At least 70% full at onset,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.99792,1.0,0.99792,5.208325584968709,0.0,0.0
+Tanks,Half full at onset,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.9659,0.99006,0.9659,8.671117158427677,2.371117158427677,128.04032655509457
+Tanks,"Dead storage 17.5%, 74 to 100% full",0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.99004,1.0,0.99004,6.390457519456648,0.09045751945664815,4.884706050659
+Tanks,"Dead storage 17.5%, 50 to 100% full",0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.97152,0.93362,0.93362,8.867208414769632,2.567208414769632,138.62925439756012
+Demand,Critical demand 10% higher in the event,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.97174,0.99404,0.97174,8.264891007252697,1.9648910072526968,106.10411439164562
+Demand,Daily cycle of 30% around critical demand,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.98972,0.9993,0.98972,6.449064576167093,0.1490645761670928,8.04948711302301
+Demand,Cut from normal to critical demand after 1 day,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.97854,0.96442,0.96442,7.616213523773685,1.3162135237736852,71.07553028377902
+Demand,Cut from normal to critical demand after 3 days,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.9237,0.78232,0.78232,10.291172568977323,3.9911725689773236,215.5233187247755
+Losses,5% of critical demand lost,0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,1.0,0.98278,0.9983,0.98278,7.270765327209247,0.9707653272092474,52.421327669299366

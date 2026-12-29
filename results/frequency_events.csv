@@ -1,0 +1,82 @@
+dc_share,short_recovery,family,chosen_on,daf_uf_trains,uf_area,subsurface_trains,med_units,storage_days,target,hazard,coverage,unserved_days_per_event
+0.4,any,Baseline plant,,0,1.0,0,0,2.5,,severe_bloom,0.0,39.70532027028448
+0.4,any,Baseline plant,,0,1.0,0,0,2.5,,short_bloom,3.500000000000725e-05,6.556423945011446
+0.4,any,Baseline plant,,0,1.0,0,0,2.5,,oil,0.5688599999999999,0.2896527353815441
+0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,8.6,0.95,severe_bloom,1.0,0.0
+0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,8.6,0.95,short_bloom,0.95055,0.07116005392159447
+0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,8.6,0.95,oil,1.0,0.0
+0.4,none,With MED,capital,11,1.0,0,4,4.7,0.95,severe_bloom,1.0,0.0
+0.4,none,With MED,capital,11,1.0,0,4,4.7,0.95,short_bloom,0.956495,0.03635354045180841
+0.4,none,With MED,capital,11,1.0,0,4,4.7,0.95,oil,0.95702,0.011097062954264159
+0.4,none,With MED,lifecycle,15,1.0,0,1,7.5,0.95,severe_bloom,1.0,0.0
+0.4,none,With MED,lifecycle,15,1.0,0,1,7.5,0.95,short_bloom,0.951595,0.062135891211585824
+0.4,none,With MED,lifecycle,15,1.0,0,1,7.5,0.95,oil,1.0,0.0
+0.4,all,No thermal,capital,16,1.75,0,0,4.7,0.95,severe_bloom,1.0,0.0
+0.4,all,No thermal,capital,16,1.75,0,0,4.7,0.95,short_bloom,0.952935,0.06433648834994465
+0.4,all,No thermal,capital,16,1.75,0,0,4.7,0.95,oil,0.95718,0.011041931283718706
+0.4,all,No thermal,lifecycle,15,1.75,0,0,5.1,0.95,severe_bloom,1.0,0.0
+0.4,all,No thermal,lifecycle,15,1.75,0,0,5.1,0.95,short_bloom,0.95084,0.06868357815376966
+0.4,all,No thermal,lifecycle,15,1.75,0,0,5.1,0.95,oil,0.97836,0.004144128274799081
+0.4,all,With MED,capital,14,1.625,0,1,4.8,0.95,severe_bloom,1.0,0.0
+0.4,all,With MED,capital,14,1.625,0,1,4.8,0.95,short_bloom,0.9504,0.06256145853545764
+0.4,all,With MED,capital,14,1.625,0,1,4.8,0.95,oil,0.96324,0.008850733685616646
+0.4,all,With MED,lifecycle,13,1.75,0,1,4.8,0.95,severe_bloom,1.0,0.0
+0.4,all,With MED,lifecycle,13,1.75,0,1,4.8,0.95,short_bloom,0.9504,0.06256145853545764
+0.4,all,With MED,lifecycle,13,1.75,0,1,4.8,0.95,oil,0.96324,0.008850733685616646
+0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,0.99,severe_bloom,1.0,0.0
+0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,0.99,short_bloom,0.991175,0.00834688942214314
+0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,0.99,oil,1.0,0.0
+0.4,none,With MED,capital,10,1.0,0,5,5.5,0.99,severe_bloom,1.0,0.0
+0.4,none,With MED,capital,10,1.0,0,5,5.5,0.99,short_bloom,0.9918,0.004095723332862384
+0.4,none,With MED,capital,10,1.0,0,5,5.5,0.99,oil,0.9914,0.0010670695598703926
+0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,0.99,severe_bloom,1.0,0.0
+0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,0.99,short_bloom,0.99115,0.005090461502314952
+0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,0.99,oil,1.0,0.0
+0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,0.99,severe_bloom,1.0,0.0
+0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,0.99,short_bloom,0.990365,0.008248099246754037
+0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,0.99,oil,1.0,0.0
+0.4,all,With MED,capital,9,1.625,0,4,5.5,0.99,severe_bloom,1.0,0.0
+0.4,all,With MED,capital,9,1.625,0,4,5.5,0.99,short_bloom,0.990615,0.0052688430918087946
+0.4,all,With MED,capital,9,1.625,0,4,5.5,0.99,oil,0.991425,0.0010640839750291836
+0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,0.99,severe_bloom,1.0,0.0
+0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,0.99,short_bloom,0.990015,0.006648170013259533
+0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,0.99,oil,0.99559,0.0004028712799856358
+0.5,any,Baseline plant,,0,1.0,0,0,2.0,,severe_bloom,0.0,40.586940068890414
+0.5,any,Baseline plant,,0,1.0,0,0,2.0,,short_bloom,0.0,8.119709238710678
+0.5,any,Baseline plant,,0,1.0,0,0,2.0,,oil,0.42943,0.48410523886509355
+0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,10.4,0.95,severe_bloom,1.0,0.0
+0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,10.4,0.95,short_bloom,0.94992,0.07734737066416217
+0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,10.4,0.95,oil,1.0,0.0
+0.5,none,With MED,capital,10,1.0,0,6,4.7,0.95,severe_bloom,1.0,0.0
+0.5,none,With MED,capital,10,1.0,0,6,4.7,0.95,short_bloom,0.9544,0.03471090378858996
+0.5,none,With MED,capital,10,1.0,0,6,4.7,0.95,oil,0.95349,0.012526557487907986
+0.5,none,With MED,lifecycle,15,1.0,0,1,9.4,0.95,severe_bloom,1.0,0.0
+0.5,none,With MED,lifecycle,15,1.0,0,1,9.4,0.95,short_bloom,0.951175,0.06698243522877459
+0.5,none,With MED,lifecycle,15,1.0,0,1,9.4,0.95,oil,1.0,0.0
+0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,6.5,0.95,severe_bloom,1.0,0.0
+0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,6.5,0.95,short_bloom,0.95062,0.0725850426602073
+0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,6.5,0.95,oil,1.0,0.0
+0.5,all,With MED,capital,13,1.75,0,3,4.7,0.95,severe_bloom,1.0,0.0
+0.5,all,With MED,capital,13,1.75,0,3,4.7,0.95,short_bloom,0.955975,0.04654740044290878
+0.5,all,With MED,capital,13,1.75,0,3,4.7,0.95,oil,0.953655,0.012469105115099776
+0.5,all,With MED,lifecycle,15,1.75,0,1,5.8,0.95,severe_bloom,1.0,0.0
+0.5,all,With MED,lifecycle,15,1.75,0,1,5.8,0.95,short_bloom,0.95038,0.06657171999256328
+0.5,all,With MED,lifecycle,15,1.75,0,1,5.8,0.95,oil,0.996275,0.0003321950465610797
+0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,0.99,severe_bloom,1.0,0.0
+0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,0.99,short_bloom,0.990805,0.010235908504296556
+0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,0.99,oil,1.0,0.0
+0.5,none,With MED,capital,9,1.0,0,7,5.6,0.99,severe_bloom,1.0,0.0
+0.5,none,With MED,capital,9,1.0,0,7,5.6,0.99,short_bloom,0.99145,0.004077870940585827
+0.5,none,With MED,capital,9,1.0,0,7,5.6,0.99,oil,0.992315,0.0009223987051035166
+0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,0.99,severe_bloom,1.0,0.0
+0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,0.99,short_bloom,0.99112,0.004893490406755312
+0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,0.99,oil,0.99999,2.419689000676941e-07
+0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,0.99,severe_bloom,1.0,0.0
+0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,0.99,short_bloom,0.990645,0.008839417185167734
+0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,0.99,oil,1.0,0.0
+0.5,all,With MED,capital,9,1.5,0,6,5.6,0.99,severe_bloom,1.0,0.0
+0.5,all,With MED,capital,9,1.5,0,6,5.6,0.99,short_bloom,0.99083,0.004851072984858016
+0.5,all,With MED,capital,9,1.5,0,6,5.6,0.99,oil,0.992345,0.0009189317758836311
+0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,0.99,severe_bloom,1.0,0.0
+0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,0.99,short_bloom,0.990325,0.006189029328178971
+0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,0.99,oil,0.99991,2.7065480276177133e-06

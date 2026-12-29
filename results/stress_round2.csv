@@ -1,0 +1,39 @@
+case,dc_share,short_recovery,family,chosen_on,daf_uf_trains,uf_area,subsurface_trains,med_units,storage_days,storage_needed_days,unserved_days
+"Long severe bloom, weak response",0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,0.0,0.0
+"Long severe bloom, weak response",0.4,none,With MED,capital,10,1.0,0,5,5.5,0.0,0.0
+"Long severe bloom, weak response",0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,0.0,0.0
+"Long severe bloom, weak response",0.4,half,No thermal,capital,16,1.75,0,0,10.3,0.0,0.0
+"Long severe bloom, weak response",0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,0.0,0.0
+"Long severe bloom, weak response",0.4,half,With MED,capital,10,1.0,0,5,5.5,0.0,0.0
+"Long severe bloom, weak response",0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,0.0,0.0
+"Long severe bloom, weak response",0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,0.0,0.0
+"Long severe bloom, weak response",0.4,all,With MED,capital,9,1.625,0,4,5.5,0.0,0.0
+"Long severe bloom, weak response",0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,0.0,0.0
+"Long severe bloom, weak response",0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,12.052631578947379,0.0
+"Long severe bloom, weak response",0.5,none,With MED,capital,9,1.0,0,7,5.6,0.0,0.0
+"Long severe bloom, weak response",0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,0.0,0.0
+"Long severe bloom, weak response",0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,0.0,0.0
+"Long severe bloom, weak response",0.5,half,With MED,capital,9,1.0,0,7,5.6,0.0,0.0
+"Long severe bloom, weak response",0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,0.0,0.0
+"Long severe bloom, weak response",0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,0.0,0.0
+"Long severe bloom, weak response",0.5,all,With MED,capital,9,1.5,0,6,5.6,0.0,0.0
+"Long severe bloom, weak response",0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,0.0,0.0
+"Long precautionary closure, tanks half full",0.4,none,No thermal,capital and lifecycle,16,1.0,0,0,12.7,6.421052631578947,0.0
+"Long precautionary closure, tanks half full",0.4,none,With MED,capital,10,1.0,0,5,5.5,6.426596515239716,0.4632982576198579
+"Long precautionary closure, tanks half full",0.4,none,With MED,lifecycle,12,1.0,0,4,6.5,6.425476090016558,0.0
+"Long precautionary closure, tanks half full",0.4,half,No thermal,capital,16,1.75,0,0,10.3,6.421052631578947,0.0
+"Long precautionary closure, tanks half full",0.4,half,No thermal,lifecycle,16,1.125,0,0,12.2,6.421052631578947,0.0
+"Long precautionary closure, tanks half full",0.4,half,With MED,capital,10,1.0,0,5,5.5,6.426596515239716,0.4632982576198579
+"Long precautionary closure, tanks half full",0.4,half,With MED,lifecycle,12,1.0,0,4,6.5,6.425476090016558,0.0
+"Long precautionary closure, tanks half full",0.4,all,No thermal,capital and lifecycle,16,1.75,0,0,8.1,6.421052631578947,0.0
+"Long precautionary closure, tanks half full",0.4,all,With MED,capital,9,1.625,0,4,5.5,6.425476090016558,0.4627380450082792
+"Long precautionary closure, tanks half full",0.4,all,With MED,lifecycle,14,1.75,0,2,5.7,6.423252803608936,0.3616264018044677
+"Long precautionary closure, tanks half full",0.5,none,No thermal,capital and lifecycle,16,1.0,0,0,14.8,6.526315789473684,0.0
+"Long precautionary closure, tanks half full",0.5,none,With MED,capital,9,1.0,0,7,5.6,6.5360689527624976,0.46803447638124895
+"Long precautionary closure, tanks half full",0.5,none,With MED,lifecycle,11,1.0,0,6,6.4,6.534653571218529,0.0673267856092643
+"Long precautionary closure, tanks half full",0.5,half,No thermal,capital and lifecycle,16,1.75,0,0,12.4,6.526315789473684,0.0
+"Long precautionary closure, tanks half full",0.5,half,With MED,capital,9,1.0,0,7,5.6,6.5360689527624976,0.46803447638124895
+"Long precautionary closure, tanks half full",0.5,half,With MED,lifecycle,11,1.25,0,6,5.9,6.534653571218529,0.3173267856092643
+"Long precautionary closure, tanks half full",0.5,all,No thermal,capital and lifecycle,16,1.75,0,0,10.4,6.526315789473684,0.0
+"Long precautionary closure, tanks half full",0.5,all,With MED,capital,9,1.5,0,6,5.6,6.534653571218529,0.46732678560926466
+"Long precautionary closure, tanks half full",0.5,all,With MED,lifecycle,12,1.75,0,4,6.3,6.531845112520697,0.11592255626034875

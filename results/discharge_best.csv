@@ -1,0 +1,449 @@
+hazards,subsurface_cap_trains,discharge_limit,dc_share,short_recovery,family,basis,cost_musd,capital_musd,lifecycle_musd,daf_uf_trains,uf_area,subsurface_trains,med_units,msf_units,site_b_trains,storage_days,steam
+blooms and oil closure,0,,0.4,none,No thermal,capital,510.19200000000006,510.19200000000006,758.6468595036965,16,1.0,0,0,0,0,12.7,-
+blooms and oil closure,0,,0.4,none,No thermal,lifecycle,758.6468595036965,510.19200000000006,758.6468595036965,16,1.0,0,0,0,0,12.7,-
+blooms and oil closure,0,,0.4,none,With MED,capital,294.43448000000006,294.43448000000006,695.5563698115599,10,1.0,0,5,0,0,5.5,CCGT
+blooms and oil closure,0,,0.4,none,With MED,lifecycle,695.5015496524613,322.055584,695.5015496524613,12,1.0,0,4,0,0,6.5,CCGT
+blooms and oil closure,0,,0.4,all,No thermal,capital,370.1565,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms and oil closure,0,,0.4,all,No thermal,lifecycle,646.7628038515722,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms and oil closure,0,,0.4,all,With MED,capital,293.322943375,293.322943375,664.2779228474069,9,1.625,0,4,0,0,5.5,CCGT
+blooms and oil closure,0,,0.4,all,With MED,lifecycle,635.8342428657215,298.9927295,635.8342428657215,14,1.75,0,2,0,0,5.7,CCGT
+blooms and oil closure,0,,0.5,none,No thermal,capital,760.752,760.752,1067.6052955265616,16,1.0,0,0,0,0,14.8,-
+blooms and oil closure,0,,0.5,none,No thermal,lifecycle,1067.6052955265616,760.752,1067.6052955265616,16,1.0,0,0,0,0,14.8,-
+blooms and oil closure,0,,0.5,none,With MED,capital,403.4332720000001,403.4332720000001,922.4763509739928,9,1.0,0,7,0,0,5.6,CCGT
+blooms and oil closure,0,,0.5,none,With MED,lifecycle,922.4215308148944,431.05437600000005,922.4215308148944,11,1.0,0,6,0,0,6.4,CCGT
+blooms and oil closure,0,,0.5,all,No thermal,capital,581.8365,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms and oil closure,0,,0.5,all,No thermal,lifecycle,907.7794135950272,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms and oil closure,0,,0.5,all,With MED,capital,401.1670635000001,401.1670635000001,892.1715442394081,9,1.5,0,6,0,0,5.6,CCGT
+blooms and oil closure,0,,0.5,all,With MED,lifecycle,868.6099654668724,425.46895900000004,868.6099654668724,12,1.75,0,4,0,0,6.3,CCGT
+blooms and oil closure,0,1.0,0.4,none,No thermal,capital,510.19200000000006,510.19200000000006,758.6468595036965,16,1.0,0,0,0,0,12.7,-
+blooms and oil closure,0,1.0,0.4,none,No thermal,lifecycle,758.6468595036965,510.19200000000006,758.6468595036965,16,1.0,0,0,0,0,12.7,-
+blooms and oil closure,0,1.0,0.4,none,With MED,capital,294.43448000000006,294.43448000000006,695.5563698115599,10,1.0,0,5,0,0,5.5,CCGT
+blooms and oil closure,0,1.0,0.4,none,With MED,lifecycle,695.5015496524613,322.055584,695.5015496524613,12,1.0,0,4,0,0,6.5,CCGT
+blooms and oil closure,0,1.0,0.4,all,No thermal,capital,370.1565,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms and oil closure,0,1.0,0.4,all,No thermal,lifecycle,646.7628038515722,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms and oil closure,0,1.0,0.4,all,With MED,capital,293.322943375,293.322943375,664.2779228474069,9,1.625,0,4,0,0,5.5,CCGT
+blooms and oil closure,0,1.0,0.4,all,With MED,lifecycle,635.8342428657215,298.9927295,635.8342428657215,14,1.75,0,2,0,0,5.7,CCGT
+blooms and oil closure,0,1.0,0.5,none,No thermal,capital,760.752,760.752,1067.6052955265616,16,1.0,0,0,0,0,14.8,-
+blooms and oil closure,0,1.0,0.5,none,No thermal,lifecycle,1067.6052955265616,760.752,1067.6052955265616,16,1.0,0,0,0,0,14.8,-
+blooms and oil closure,0,1.0,0.5,none,With MED,capital,403.4332720000001,403.4332720000001,922.4763509739928,9,1.0,0,7,0,0,5.6,CCGT
+blooms and oil closure,0,1.0,0.5,none,With MED,lifecycle,922.4215308148944,431.05437600000005,922.4215308148944,11,1.0,0,6,0,0,6.4,CCGT
+blooms and oil closure,0,1.0,0.5,all,No thermal,capital,581.8365,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms and oil closure,0,1.0,0.5,all,No thermal,lifecycle,907.7794135950272,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms and oil closure,0,1.0,0.5,all,With MED,capital,401.1670635000001,401.1670635000001,892.1715442394081,9,1.5,0,6,0,0,5.6,CCGT
+blooms and oil closure,0,1.0,0.5,all,With MED,lifecycle,868.6099654668724,425.46895900000004,868.6099654668724,12,1.75,0,4,0,0,6.3,CCGT
+blooms and oil closure,0,0.9,0.4,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.4,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.4,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.4,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.4,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.4,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.4,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.4,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.5,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.5,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.5,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.5,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.5,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.5,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.5,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.9,0.5,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.4,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.4,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.4,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.4,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.4,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.4,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.4,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.4,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.5,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.5,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.5,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.5,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.5,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.5,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.5,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.8,0.5,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.4,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.4,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.4,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.4,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.4,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.4,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.4,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.4,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.5,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.5,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.5,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.5,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.5,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.5,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.5,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.7,0.5,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.4,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.4,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.4,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.4,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.4,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.4,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.4,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.4,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.5,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.5,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.5,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.5,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.5,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.5,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.5,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.6,0.5,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.4,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.4,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.4,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.4,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.4,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.4,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.4,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.4,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.5,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.5,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.5,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.5,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.5,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.5,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.5,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,0,0.5,0.5,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,,0.4,none,No thermal,capital,308.26575,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms and oil closure,2,,0.4,none,No thermal,lifecycle,493.46437733297637,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms and oil closure,2,,0.4,none,With MED,capital,199.50943800000005,199.50943800000005,469.797385808463,9,1.0,2,3,0,0,4.2,CCGT
+blooms and oil closure,2,,0.4,none,With MED,lifecycle,467.2185919939599,218.517542,467.2185919939599,12,1.0,2,2,0,0,4.9,CCGT
+blooms and oil closure,2,,0.4,all,No thermal,capital,208.41468750000007,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms and oil closure,2,,0.4,all,No thermal,lifecycle,423.5318939670236,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms and oil closure,2,,0.4,all,With MED,capital,198.42490137500005,198.42490137500005,446.6487043621078,9,1.625,2,2,0,0,4.1,CCGT
+blooms and oil closure,2,,0.4,all,With MED,lifecycle,432.9136844860492,200.6824585,432.9136844860492,12,1.625,2,1,0,0,4.2,CCGT
+blooms and oil closure,2,,0.5,none,No thermal,capital,528.58575,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms and oil closure,2,,0.5,none,No thermal,lifecycle,765.1347262496336,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms and oil closure,2,,0.5,none,With MED,capital,305.2682300000001,305.2682300000001,692.722214780945,8,1.0,2,5,0,0,4.5,CCGT
+blooms and oil closure,2,,0.5,none,With MED,lifecycle,692.722214780945,305.2682300000001,692.722214780945,8,1.0,2,5,0,0,4.5,CCGT
+blooms and oil closure,2,,0.5,all,No thermal,capital,401.7346875,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms and oil closure,2,,0.5,all,No thermal,lifecycle,661.9093079674237,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms and oil closure,2,,0.5,all,With MED,capital,303.384766125,303.384766125,648.9035163058476,11,1.625,2,3,0,0,4.5,CCGT
+blooms and oil closure,2,,0.5,all,With MED,lifecycle,645.6538773949719,326.250917,645.6538773949719,12,1.75,2,2,0,0,5.1,CCGT
+blooms and oil closure,2,1.0,0.4,none,No thermal,capital,308.26575,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms and oil closure,2,1.0,0.4,none,No thermal,lifecycle,493.46437733297637,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms and oil closure,2,1.0,0.4,none,With MED,capital,199.50943800000005,199.50943800000005,469.797385808463,9,1.0,2,3,0,0,4.2,CCGT
+blooms and oil closure,2,1.0,0.4,none,With MED,lifecycle,467.2185919939599,218.517542,467.2185919939599,12,1.0,2,2,0,0,4.9,CCGT
+blooms and oil closure,2,1.0,0.4,all,No thermal,capital,208.41468750000007,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms and oil closure,2,1.0,0.4,all,No thermal,lifecycle,423.5318939670236,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms and oil closure,2,1.0,0.4,all,With MED,capital,198.42490137500005,198.42490137500005,446.6487043621078,9,1.625,2,2,0,0,4.1,CCGT
+blooms and oil closure,2,1.0,0.4,all,With MED,lifecycle,432.9136844860492,200.6824585,432.9136844860492,12,1.625,2,1,0,0,4.2,CCGT
+blooms and oil closure,2,1.0,0.5,none,No thermal,capital,528.58575,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms and oil closure,2,1.0,0.5,none,No thermal,lifecycle,765.1347262496336,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms and oil closure,2,1.0,0.5,none,With MED,capital,305.2682300000001,305.2682300000001,692.722214780945,8,1.0,2,5,0,0,4.5,CCGT
+blooms and oil closure,2,1.0,0.5,none,With MED,lifecycle,692.722214780945,305.2682300000001,692.722214780945,8,1.0,2,5,0,0,4.5,CCGT
+blooms and oil closure,2,1.0,0.5,all,No thermal,capital,401.7346875,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms and oil closure,2,1.0,0.5,all,No thermal,lifecycle,661.9093079674237,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms and oil closure,2,1.0,0.5,all,With MED,capital,303.384766125,303.384766125,648.9035163058476,11,1.625,2,3,0,0,4.5,CCGT
+blooms and oil closure,2,1.0,0.5,all,With MED,lifecycle,645.6538773949719,326.250917,645.6538773949719,12,1.75,2,2,0,0,5.1,CCGT
+blooms and oil closure,2,0.9,0.4,none,No thermal,capital,308.26575,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms and oil closure,2,0.9,0.4,none,No thermal,lifecycle,493.46437733297637,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms and oil closure,2,0.9,0.4,none,With MED,capital,199.50943800000005,199.50943800000005,469.797385808463,9,1.0,2,3,0,0,4.2,CCGT
+blooms and oil closure,2,0.9,0.4,none,With MED,lifecycle,467.2185919939599,218.517542,467.2185919939599,12,1.0,2,2,0,0,4.9,CCGT
+blooms and oil closure,2,0.9,0.4,all,No thermal,capital,208.41468750000007,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms and oil closure,2,0.9,0.4,all,No thermal,lifecycle,423.5318939670236,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms and oil closure,2,0.9,0.4,all,With MED,capital,198.42490137500005,198.42490137500005,446.6487043621078,9,1.625,2,2,0,0,4.1,CCGT
+blooms and oil closure,2,0.9,0.4,all,With MED,lifecycle,432.9136844860492,200.6824585,432.9136844860492,12,1.625,2,1,0,0,4.2,CCGT
+blooms and oil closure,2,0.9,0.5,none,No thermal,capital,528.58575,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms and oil closure,2,0.9,0.5,none,No thermal,lifecycle,765.1347262496336,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms and oil closure,2,0.9,0.5,none,With MED,capital,305.2682300000001,305.2682300000001,692.722214780945,8,1.0,2,5,0,0,4.5,CCGT
+blooms and oil closure,2,0.9,0.5,none,With MED,lifecycle,692.722214780945,305.2682300000001,692.722214780945,8,1.0,2,5,0,0,4.5,CCGT
+blooms and oil closure,2,0.9,0.5,all,No thermal,capital,401.7346875,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms and oil closure,2,0.9,0.5,all,No thermal,lifecycle,661.9093079674237,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms and oil closure,2,0.9,0.5,all,With MED,capital,303.384766125,303.384766125,648.9035163058476,11,1.625,2,3,0,0,4.5,CCGT
+blooms and oil closure,2,0.9,0.5,all,With MED,lifecycle,645.6538773949719,326.250917,645.6538773949719,12,1.75,2,2,0,0,5.1,CCGT
+blooms and oil closure,2,0.8,0.4,none,No thermal,capital,308.26575,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms and oil closure,2,0.8,0.4,none,No thermal,lifecycle,493.46437733297637,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms and oil closure,2,0.8,0.4,none,With MED,capital,199.50943800000005,199.50943800000005,469.797385808463,9,1.0,2,3,0,0,4.2,CCGT
+blooms and oil closure,2,0.8,0.4,none,With MED,lifecycle,467.2185919939599,218.517542,467.2185919939599,12,1.0,2,2,0,0,4.9,CCGT
+blooms and oil closure,2,0.8,0.4,all,No thermal,capital,208.41468750000007,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms and oil closure,2,0.8,0.4,all,No thermal,lifecycle,423.5318939670236,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms and oil closure,2,0.8,0.4,all,With MED,capital,198.42490137500005,198.42490137500005,446.6487043621078,9,1.625,2,2,0,0,4.1,CCGT
+blooms and oil closure,2,0.8,0.4,all,With MED,lifecycle,432.9136844860492,200.6824585,432.9136844860492,12,1.625,2,1,0,0,4.2,CCGT
+blooms and oil closure,2,0.8,0.5,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.8,0.5,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.8,0.5,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.8,0.5,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.8,0.5,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.8,0.5,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.8,0.5,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.8,0.5,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.4,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.4,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.4,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.4,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.4,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.4,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.4,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.4,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.5,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.5,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.5,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.5,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.5,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.5,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.5,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.7,0.5,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.4,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.4,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.4,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.4,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.4,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.4,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.4,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.4,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.5,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.5,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.5,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.5,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.5,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.5,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.5,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.6,0.5,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.4,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.4,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.4,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.4,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.4,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.4,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.4,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.4,all,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.5,none,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.5,none,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.5,none,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.5,none,With MED,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.5,all,No thermal,capital,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.5,all,No thermal,lifecycle,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.5,all,With MED,capital,,,,,,,,,,,
+blooms and oil closure,2,0.5,0.5,all,With MED,lifecycle,,,,,,,,,,,
+blooms only,0,,0.4,none,No thermal,capital,510.19200000000006,510.19200000000006,758.6468595036965,16,1.0,0,0,0,0,12.7,-
+blooms only,0,,0.4,none,No thermal,lifecycle,758.6468595036965,510.19200000000006,758.6468595036965,16,1.0,0,0,0,0,12.7,-
+blooms only,0,,0.4,none,With MED,capital,209.03327200000007,209.03327200000007,682.7672195769422,9,1.0,0,7,0,0,2.5,CCGT
+blooms only,0,,0.4,none,With MED,lifecycle,672.0586602446417,228.01437600000008,672.0586602446417,11,1.0,0,6,0,0,3.3,CCGT
+blooms only,0,,0.4,all,No thermal,capital,370.1565,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms only,0,,0.4,all,No thermal,lifecycle,646.7628038515722,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms only,0,,0.4,all,With MED,capital,206.90290725000006,206.90290725000006,659.957691023641,11,1.25,0,6,0,0,2.5,CCGT
+blooms only,0,,0.4,all,With MED,lifecycle,635.5594210530732,236.46895900000007,635.5594210530732,12,1.75,0,4,0,0,3.5,CCGT
+blooms only,0,,0.5,none,No thermal,capital,760.752,760.752,1067.6052955265616,16,1.0,0,0,0,0,14.8,-
+blooms only,0,,0.5,none,No thermal,lifecycle,1067.6052955265616,760.752,1067.6052955265616,16,1.0,0,0,0,0,14.8,-
+blooms only,0,,0.5,none,With MED,capital,277.5049600000001,277.5049600000001,910.020943174266,8,1.0,0,10,0,0,2.0,CCGT
+blooms only,0,,0.5,none,With MED,lifecycle,896.3700267728724,307.23206400000004,896.3700267728724,8,1.0,0,9,0,0,3.0,CCGT
+blooms only,0,,0.5,all,No thermal,capital,581.8365,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms only,0,,0.5,all,No thermal,lifecycle,907.7794135950272,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms only,0,,0.5,all,With MED,capital,272.79356400000006,272.79356400000006,874.1681387175342,8,1.5,0,9,0,0,2.0,CCGT
+blooms only,0,,0.5,all,With MED,lifecycle,852.6882773293112,309.45808450000004,852.6882773293112,10,1.75,0,7,0,0,3.1,CCGT
+blooms only,0,1.0,0.4,none,No thermal,capital,510.19200000000006,510.19200000000006,758.6468595036965,16,1.0,0,0,0,0,12.7,-
+blooms only,0,1.0,0.4,none,No thermal,lifecycle,758.6468595036965,510.19200000000006,758.6468595036965,16,1.0,0,0,0,0,12.7,-
+blooms only,0,1.0,0.4,none,With MED,capital,209.03327200000007,209.03327200000007,682.7672195769422,9,1.0,0,7,0,0,2.5,CCGT
+blooms only,0,1.0,0.4,none,With MED,lifecycle,672.0586602446417,228.01437600000008,672.0586602446417,11,1.0,0,6,0,0,3.3,CCGT
+blooms only,0,1.0,0.4,all,No thermal,capital,370.1565,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms only,0,1.0,0.4,all,No thermal,lifecycle,646.7628038515722,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms only,0,1.0,0.4,all,With MED,capital,206.90290725000006,206.90290725000006,659.957691023641,11,1.25,0,6,0,0,2.5,CCGT
+blooms only,0,1.0,0.4,all,With MED,lifecycle,635.5594210530732,236.46895900000007,635.5594210530732,12,1.75,0,4,0,0,3.5,CCGT
+blooms only,0,1.0,0.5,none,No thermal,capital,760.752,760.752,1067.6052955265616,16,1.0,0,0,0,0,14.8,-
+blooms only,0,1.0,0.5,none,No thermal,lifecycle,1067.6052955265616,760.752,1067.6052955265616,16,1.0,0,0,0,0,14.8,-
+blooms only,0,1.0,0.5,none,With MED,capital,277.5049600000001,277.5049600000001,910.020943174266,8,1.0,0,10,0,0,2.0,CCGT
+blooms only,0,1.0,0.5,none,With MED,lifecycle,896.3700267728724,307.23206400000004,896.3700267728724,8,1.0,0,9,0,0,3.0,CCGT
+blooms only,0,1.0,0.5,all,No thermal,capital,581.8365,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms only,0,1.0,0.5,all,No thermal,lifecycle,907.7794135950272,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms only,0,1.0,0.5,all,With MED,capital,272.79356400000006,272.79356400000006,874.1681387175342,8,1.5,0,9,0,0,2.0,CCGT
+blooms only,0,1.0,0.5,all,With MED,lifecycle,852.6882773293112,309.45808450000004,852.6882773293112,10,1.75,0,7,0,0,3.1,CCGT
+blooms only,0,0.9,0.4,none,No thermal,capital,510.19200000000006,510.19200000000006,758.6468595036965,16,1.0,0,0,0,0,12.7,-
+blooms only,0,0.9,0.4,none,No thermal,lifecycle,758.6468595036965,510.19200000000006,758.6468595036965,16,1.0,0,0,0,0,12.7,-
+blooms only,0,0.9,0.4,none,With MED,capital,209.03327200000007,209.03327200000007,682.7672195769422,9,1.0,0,7,0,0,2.5,CCGT
+blooms only,0,0.9,0.4,none,With MED,lifecycle,672.0586602446417,228.01437600000008,672.0586602446417,11,1.0,0,6,0,0,3.3,CCGT
+blooms only,0,0.9,0.4,all,No thermal,capital,370.1565,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms only,0,0.9,0.4,all,No thermal,lifecycle,646.7628038515722,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms only,0,0.9,0.4,all,With MED,capital,206.90290725000006,206.90290725000006,659.957691023641,11,1.25,0,6,0,0,2.5,CCGT
+blooms only,0,0.9,0.4,all,With MED,lifecycle,635.5594210530732,236.46895900000007,635.5594210530732,12,1.75,0,4,0,0,3.5,CCGT
+blooms only,0,0.9,0.5,none,No thermal,capital,760.752,760.752,1067.6052955265616,16,1.0,0,0,0,0,14.8,-
+blooms only,0,0.9,0.5,none,No thermal,lifecycle,1067.6052955265616,760.752,1067.6052955265616,16,1.0,0,0,0,0,14.8,-
+blooms only,0,0.9,0.5,none,With MED,capital,277.5049600000001,277.5049600000001,910.020943174266,8,1.0,0,10,0,0,2.0,CCGT
+blooms only,0,0.9,0.5,none,With MED,lifecycle,896.3700267728724,307.23206400000004,896.3700267728724,8,1.0,0,9,0,0,3.0,CCGT
+blooms only,0,0.9,0.5,all,No thermal,capital,581.8365,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms only,0,0.9,0.5,all,No thermal,lifecycle,907.7794135950272,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms only,0,0.9,0.5,all,With MED,capital,272.79356400000006,272.79356400000006,874.1681387175342,8,1.5,0,9,0,0,2.0,CCGT
+blooms only,0,0.9,0.5,all,With MED,lifecycle,852.6882773293112,309.45808450000004,852.6882773293112,10,1.75,0,7,0,0,3.1,CCGT
+blooms only,0,0.8,0.4,none,No thermal,capital,510.19200000000006,510.19200000000006,758.6468595036965,16,1.0,0,0,0,0,12.7,-
+blooms only,0,0.8,0.4,none,No thermal,lifecycle,758.6468595036965,510.19200000000006,758.6468595036965,16,1.0,0,0,0,0,12.7,-
+blooms only,0,0.8,0.4,none,With MED,capital,209.03327200000007,209.03327200000007,682.7672195769422,9,1.0,0,7,0,0,2.5,CCGT
+blooms only,0,0.8,0.4,none,With MED,lifecycle,672.0586602446417,228.01437600000008,672.0586602446417,11,1.0,0,6,0,0,3.3,CCGT
+blooms only,0,0.8,0.4,all,No thermal,capital,370.1565,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms only,0,0.8,0.4,all,No thermal,lifecycle,646.7628038515722,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms only,0,0.8,0.4,all,With MED,capital,206.90290725000006,206.90290725000006,659.957691023641,11,1.25,0,6,0,0,2.5,CCGT
+blooms only,0,0.8,0.4,all,With MED,lifecycle,635.5594210530732,236.46895900000007,635.5594210530732,12,1.75,0,4,0,0,3.5,CCGT
+blooms only,0,0.8,0.5,none,No thermal,capital,922.752,922.752,1267.3629050241036,16,1.0,0,0,0,0,17.8,-
+blooms only,0,0.8,0.5,none,No thermal,lifecycle,1267.3629050241036,922.752,1267.3629050241036,16,1.0,0,0,0,0,17.8,-
+blooms only,0,0.8,0.5,none,With MED,capital,277.5049600000001,277.5049600000001,910.020943174266,8,1.0,0,10,0,0,2.0,CCGT
+blooms only,0,0.8,0.5,none,With MED,lifecycle,896.3700267728724,307.23206400000004,896.3700267728724,8,1.0,0,9,0,0,3.0,CCGT
+blooms only,0,0.8,0.5,all,No thermal,capital,581.8365,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms only,0,0.8,0.5,all,No thermal,lifecycle,907.7794135950272,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms only,0,0.8,0.5,all,With MED,capital,272.79356400000006,272.79356400000006,874.1681387175342,8,1.5,0,9,0,0,2.0,CCGT
+blooms only,0,0.8,0.5,all,With MED,lifecycle,852.6882773293112,309.45808450000004,852.6882773293112,10,1.75,0,7,0,0,3.1,CCGT
+blooms only,0,0.7,0.4,none,No thermal,capital,,,,,,,,,,,
+blooms only,0,0.7,0.4,none,No thermal,lifecycle,,,,,,,,,,,
+blooms only,0,0.7,0.4,none,With MED,capital,209.03327200000007,209.03327200000007,682.7672195769422,9,1.0,0,7,0,0,2.5,CCGT
+blooms only,0,0.7,0.4,none,With MED,lifecycle,672.0586602446417,228.01437600000008,672.0586602446417,11,1.0,0,6,0,0,3.3,CCGT
+blooms only,0,0.7,0.4,all,No thermal,capital,370.1565,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms only,0,0.7,0.4,all,No thermal,lifecycle,646.7628038515722,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms only,0,0.7,0.4,all,With MED,capital,206.90290725000006,206.90290725000006,659.957691023641,11,1.25,0,6,0,0,2.5,CCGT
+blooms only,0,0.7,0.4,all,With MED,lifecycle,635.5594210530732,236.46895900000007,635.5594210530732,12,1.75,0,4,0,0,3.5,CCGT
+blooms only,0,0.7,0.5,none,No thermal,capital,,,,,,,,,,,
+blooms only,0,0.7,0.5,none,No thermal,lifecycle,,,,,,,,,,,
+blooms only,0,0.7,0.5,none,With MED,capital,277.5049600000001,277.5049600000001,910.020943174266,8,1.0,0,10,0,0,2.0,CCGT
+blooms only,0,0.7,0.5,none,With MED,lifecycle,896.3700267728724,307.23206400000004,896.3700267728724,8,1.0,0,9,0,0,3.0,CCGT
+blooms only,0,0.7,0.5,all,No thermal,capital,581.8365,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms only,0,0.7,0.5,all,No thermal,lifecycle,907.7794135950272,581.8365,907.7794135950272,16,1.75,0,0,0,0,10.4,-
+blooms only,0,0.7,0.5,all,With MED,capital,272.79356400000006,272.79356400000006,874.1681387175342,8,1.5,0,9,0,0,2.0,CCGT
+blooms only,0,0.7,0.5,all,With MED,lifecycle,852.6882773293112,309.45808450000004,852.6882773293112,10,1.75,0,7,0,0,3.1,CCGT
+blooms only,0,0.6,0.4,none,No thermal,capital,,,,,,,,,,,
+blooms only,0,0.6,0.4,none,No thermal,lifecycle,,,,,,,,,,,
+blooms only,0,0.6,0.4,none,With MED,capital,209.03327200000007,209.03327200000007,682.7672195769422,9,1.0,0,7,0,0,2.5,CCGT
+blooms only,0,0.6,0.4,none,With MED,lifecycle,672.0586602446417,228.01437600000008,672.0586602446417,11,1.0,0,6,0,0,3.3,CCGT
+blooms only,0,0.6,0.4,all,No thermal,capital,370.1565,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms only,0,0.6,0.4,all,No thermal,lifecycle,646.7628038515722,370.1565,646.7628038515722,16,1.75,0,0,0,0,8.1,-
+blooms only,0,0.6,0.4,all,With MED,capital,206.90290725000006,206.90290725000006,659.957691023641,11,1.25,0,6,0,0,2.5,CCGT
+blooms only,0,0.6,0.4,all,With MED,lifecycle,635.5594210530732,236.46895900000007,635.5594210530732,12,1.75,0,4,0,0,3.5,CCGT
+blooms only,0,0.6,0.5,none,No thermal,capital,,,,,,,,,,,
+blooms only,0,0.6,0.5,none,No thermal,lifecycle,,,,,,,,,,,
+blooms only,0,0.6,0.5,none,With MED,capital,277.5049600000001,277.5049600000001,910.020943174266,8,1.0,0,10,0,0,2.0,CCGT
+blooms only,0,0.6,0.5,none,With MED,lifecycle,896.3700267728724,307.23206400000004,896.3700267728724,8,1.0,0,9,0,0,3.0,CCGT
+blooms only,0,0.6,0.5,all,No thermal,capital,,,,,,,,,,,
+blooms only,0,0.6,0.5,all,No thermal,lifecycle,,,,,,,,,,,
+blooms only,0,0.6,0.5,all,With MED,capital,272.79356400000006,272.79356400000006,874.1681387175342,8,1.5,0,9,0,0,2.0,CCGT
+blooms only,0,0.6,0.5,all,With MED,lifecycle,852.6882773293112,309.45808450000004,852.6882773293112,10,1.75,0,7,0,0,3.1,CCGT
+blooms only,0,0.5,0.4,none,No thermal,capital,,,,,,,,,,,
+blooms only,0,0.5,0.4,none,No thermal,lifecycle,,,,,,,,,,,
+blooms only,0,0.5,0.4,none,With MED,capital,209.03327200000007,209.03327200000007,682.7672195769422,9,1.0,0,7,0,0,2.5,CCGT
+blooms only,0,0.5,0.4,none,With MED,lifecycle,672.0586602446417,228.01437600000008,672.0586602446417,11,1.0,0,6,0,0,3.3,CCGT
+blooms only,0,0.5,0.4,all,No thermal,capital,,,,,,,,,,,
+blooms only,0,0.5,0.4,all,No thermal,lifecycle,,,,,,,,,,,
+blooms only,0,0.5,0.4,all,With MED,capital,206.90290725000006,206.90290725000006,659.957691023641,11,1.25,0,6,0,0,2.5,CCGT
+blooms only,0,0.5,0.4,all,With MED,lifecycle,635.5594210530732,236.46895900000007,635.5594210530732,12,1.75,0,4,0,0,3.5,CCGT
+blooms only,0,0.5,0.5,none,No thermal,capital,,,,,,,,,,,
+blooms only,0,0.5,0.5,none,No thermal,lifecycle,,,,,,,,,,,
+blooms only,0,0.5,0.5,none,With MED,capital,277.5049600000001,277.5049600000001,910.020943174266,8,1.0,0,10,0,0,2.0,CCGT
+blooms only,0,0.5,0.5,none,With MED,lifecycle,896.3700267728724,307.23206400000004,896.3700267728724,8,1.0,0,9,0,0,3.0,CCGT
+blooms only,0,0.5,0.5,all,No thermal,capital,,,,,,,,,,,
+blooms only,0,0.5,0.5,all,No thermal,lifecycle,,,,,,,,,,,
+blooms only,0,0.5,0.5,all,With MED,capital,272.79356400000006,272.79356400000006,874.1681387175342,8,1.5,0,9,0,0,2.0,CCGT
+blooms only,0,0.5,0.5,all,With MED,lifecycle,852.6882773293112,309.45808450000004,852.6882773293112,10,1.75,0,7,0,0,3.1,CCGT
+blooms only,2,,0.4,none,No thermal,capital,308.26575,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms only,2,,0.4,none,No thermal,lifecycle,493.46437733297637,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms only,2,,0.4,none,With MED,capital,154.66233400000004,154.66233400000004,464.8042586567525,9,1.0,2,4,0,0,2.6,CCGT
+blooms only,2,,0.4,none,With MED,lifecycle,459.4225689110529,177.96343800000005,459.4225689110529,11,1.0,2,3,0,0,3.5,CCGT
+blooms only,2,,0.4,all,No thermal,capital,208.41468750000007,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,,0.4,all,No thermal,lifecycle,423.5318939670236,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,,0.4,all,With MED,capital,153.57779737500002,153.57779737500002,441.6555772103974,9,1.625,2,3,0,0,2.5,CCGT
+blooms only,2,,0.4,all,With MED,lifecycle,423.39448306069943,177.15280225000004,423.39448306069943,13,1.75,2,1,0,0,3.3,CCGT
+blooms only,2,,0.5,none,No thermal,capital,528.58575,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms only,2,,0.5,none,No thermal,lifecycle,765.1347262496336,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms only,2,,0.5,none,With MED,capital,218.81402200000005,218.81402200000005,686.7311126674749,8,1.0,2,7,0,0,2.0,CCGT
+blooms only,2,,0.5,none,With MED,lifecycle,673.2196574039776,242.0881260000001,673.2196574039776,9,1.0,2,6,0,0,2.8,CCGT
+blooms only,2,,0.5,all,No thermal,capital,401.7346875,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,,0.5,all,No thermal,lifecycle,661.9093079674237,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,,0.5,all,With MED,capital,215.39314162500006,215.39314162500006,657.3999461624584,9,1.375,2,6,0,0,2.0,CCGT
+blooms only,2,,0.5,all,With MED,lifecycle,636.3907762406624,215.64004250000005,636.3907762406624,10,1.75,2,5,0,0,2.0,CCGT
+blooms only,2,1.0,0.4,none,No thermal,capital,308.26575,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms only,2,1.0,0.4,none,No thermal,lifecycle,493.46437733297637,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms only,2,1.0,0.4,none,With MED,capital,154.66233400000004,154.66233400000004,464.8042586567525,9,1.0,2,4,0,0,2.6,CCGT
+blooms only,2,1.0,0.4,none,With MED,lifecycle,459.4225689110529,177.96343800000005,459.4225689110529,11,1.0,2,3,0,0,3.5,CCGT
+blooms only,2,1.0,0.4,all,No thermal,capital,208.41468750000007,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,1.0,0.4,all,No thermal,lifecycle,423.5318939670236,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,1.0,0.4,all,With MED,capital,153.57779737500002,153.57779737500002,441.6555772103974,9,1.625,2,3,0,0,2.5,CCGT
+blooms only,2,1.0,0.4,all,With MED,lifecycle,423.39448306069943,177.15280225000004,423.39448306069943,13,1.75,2,1,0,0,3.3,CCGT
+blooms only,2,1.0,0.5,none,No thermal,capital,528.58575,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms only,2,1.0,0.5,none,No thermal,lifecycle,765.1347262496336,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms only,2,1.0,0.5,none,With MED,capital,218.81402200000005,218.81402200000005,686.7311126674749,8,1.0,2,7,0,0,2.0,CCGT
+blooms only,2,1.0,0.5,none,With MED,lifecycle,673.2196574039776,242.0881260000001,673.2196574039776,9,1.0,2,6,0,0,2.8,CCGT
+blooms only,2,1.0,0.5,all,No thermal,capital,401.7346875,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,1.0,0.5,all,No thermal,lifecycle,661.9093079674237,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,1.0,0.5,all,With MED,capital,215.39314162500006,215.39314162500006,657.3999461624584,9,1.375,2,6,0,0,2.0,CCGT
+blooms only,2,1.0,0.5,all,With MED,lifecycle,636.3907762406624,215.64004250000005,636.3907762406624,10,1.75,2,5,0,0,2.0,CCGT
+blooms only,2,0.9,0.4,none,No thermal,capital,308.26575,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms only,2,0.9,0.4,none,No thermal,lifecycle,493.46437733297637,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms only,2,0.9,0.4,none,With MED,capital,154.66233400000004,154.66233400000004,464.8042586567525,9,1.0,2,4,0,0,2.6,CCGT
+blooms only,2,0.9,0.4,none,With MED,lifecycle,459.4225689110529,177.96343800000005,459.4225689110529,11,1.0,2,3,0,0,3.5,CCGT
+blooms only,2,0.9,0.4,all,No thermal,capital,208.41468750000007,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,0.9,0.4,all,No thermal,lifecycle,423.5318939670236,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,0.9,0.4,all,With MED,capital,153.57779737500002,153.57779737500002,441.6555772103974,9,1.625,2,3,0,0,2.5,CCGT
+blooms only,2,0.9,0.4,all,With MED,lifecycle,423.39448306069943,177.15280225000004,423.39448306069943,13,1.75,2,1,0,0,3.3,CCGT
+blooms only,2,0.9,0.5,none,No thermal,capital,528.58575,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms only,2,0.9,0.5,none,No thermal,lifecycle,765.1347262496336,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms only,2,0.9,0.5,none,With MED,capital,218.81402200000005,218.81402200000005,686.7311126674749,8,1.0,2,7,0,0,2.0,CCGT
+blooms only,2,0.9,0.5,none,With MED,lifecycle,673.2196574039776,242.0881260000001,673.2196574039776,9,1.0,2,6,0,0,2.8,CCGT
+blooms only,2,0.9,0.5,all,No thermal,capital,401.7346875,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,0.9,0.5,all,No thermal,lifecycle,661.9093079674237,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,0.9,0.5,all,With MED,capital,215.39314162500006,215.39314162500006,657.3999461624584,9,1.375,2,6,0,0,2.0,CCGT
+blooms only,2,0.9,0.5,all,With MED,lifecycle,636.3907762406624,215.64004250000005,636.3907762406624,10,1.75,2,5,0,0,2.0,CCGT
+blooms only,2,0.8,0.4,none,No thermal,capital,308.26575,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms only,2,0.8,0.4,none,No thermal,lifecycle,493.46437733297637,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms only,2,0.8,0.4,none,With MED,capital,154.66233400000004,154.66233400000004,464.8042586567525,9,1.0,2,4,0,0,2.6,CCGT
+blooms only,2,0.8,0.4,none,With MED,lifecycle,459.4225689110529,177.96343800000005,459.4225689110529,11,1.0,2,3,0,0,3.5,CCGT
+blooms only,2,0.8,0.4,all,No thermal,capital,208.41468750000007,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,0.8,0.4,all,No thermal,lifecycle,423.5318939670236,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,0.8,0.4,all,With MED,capital,153.57779737500002,153.57779737500002,441.6555772103974,9,1.625,2,3,0,0,2.5,CCGT
+blooms only,2,0.8,0.4,all,With MED,lifecycle,423.39448306069943,177.15280225000004,423.39448306069943,13,1.75,2,1,0,0,3.3,CCGT
+blooms only,2,0.8,0.5,none,No thermal,capital,528.58575,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms only,2,0.8,0.5,none,No thermal,lifecycle,765.1347262496336,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms only,2,0.8,0.5,none,With MED,capital,218.81402200000005,218.81402200000005,686.7311126674749,8,1.0,2,7,0,0,2.0,CCGT
+blooms only,2,0.8,0.5,none,With MED,lifecycle,673.2196574039776,242.0881260000001,673.2196574039776,9,1.0,2,6,0,0,2.8,CCGT
+blooms only,2,0.8,0.5,all,No thermal,capital,401.7346875,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,0.8,0.5,all,No thermal,lifecycle,661.9093079674237,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,0.8,0.5,all,With MED,capital,215.39314162500006,215.39314162500006,657.3999461624584,9,1.375,2,6,0,0,2.0,CCGT
+blooms only,2,0.8,0.5,all,With MED,lifecycle,636.3907762406624,215.64004250000005,636.3907762406624,10,1.75,2,5,0,0,2.0,CCGT
+blooms only,2,0.7,0.4,none,No thermal,capital,308.26575,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms only,2,0.7,0.4,none,No thermal,lifecycle,493.46437733297637,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms only,2,0.7,0.4,none,With MED,capital,154.66233400000004,154.66233400000004,464.8042586567525,9,1.0,2,4,0,0,2.6,CCGT
+blooms only,2,0.7,0.4,none,With MED,lifecycle,459.4225689110529,177.96343800000005,459.4225689110529,11,1.0,2,3,0,0,3.5,CCGT
+blooms only,2,0.7,0.4,all,No thermal,capital,208.41468750000007,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,0.7,0.4,all,No thermal,lifecycle,423.5318939670236,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,0.7,0.4,all,With MED,capital,153.57779737500002,153.57779737500002,441.6555772103974,9,1.625,2,3,0,0,2.5,CCGT
+blooms only,2,0.7,0.4,all,With MED,lifecycle,423.39448306069943,177.15280225000004,423.39448306069943,13,1.75,2,1,0,0,3.3,CCGT
+blooms only,2,0.7,0.5,none,No thermal,capital,528.58575,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms only,2,0.7,0.5,none,No thermal,lifecycle,765.1347262496336,528.58575,765.1347262496336,14,1.0,2,0,0,0,10.4,-
+blooms only,2,0.7,0.5,none,With MED,capital,218.81402200000005,218.81402200000005,686.7311126674749,8,1.0,2,7,0,0,2.0,CCGT
+blooms only,2,0.7,0.5,none,With MED,lifecycle,673.2196574039776,242.0881260000001,673.2196574039776,9,1.0,2,6,0,0,2.8,CCGT
+blooms only,2,0.7,0.5,all,No thermal,capital,401.7346875,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,0.7,0.5,all,No thermal,lifecycle,661.9093079674237,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,0.7,0.5,all,With MED,capital,215.39314162500006,215.39314162500006,657.3999461624584,9,1.375,2,6,0,0,2.0,CCGT
+blooms only,2,0.7,0.5,all,With MED,lifecycle,636.3907762406624,215.64004250000005,636.3907762406624,10,1.75,2,5,0,0,2.0,CCGT
+blooms only,2,0.6,0.4,none,No thermal,capital,308.26575,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms only,2,0.6,0.4,none,No thermal,lifecycle,493.46437733297637,308.26575,493.46437733297637,14,1.0,2,0,0,0,7.9,-
+blooms only,2,0.6,0.4,none,With MED,capital,154.66233400000004,154.66233400000004,464.8042586567525,9,1.0,2,4,0,0,2.6,CCGT
+blooms only,2,0.6,0.4,none,With MED,lifecycle,459.4225689110529,177.96343800000005,459.4225689110529,11,1.0,2,3,0,0,3.5,CCGT
+blooms only,2,0.6,0.4,all,No thermal,capital,208.41468750000007,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,0.6,0.4,all,No thermal,lifecycle,423.5318939670236,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,0.6,0.4,all,With MED,capital,153.57779737500002,153.57779737500002,441.6555772103974,9,1.625,2,3,0,0,2.5,CCGT
+blooms only,2,0.6,0.4,all,With MED,lifecycle,423.39448306069943,177.15280225000004,423.39448306069943,13,1.75,2,1,0,0,3.3,CCGT
+blooms only,2,0.6,0.5,none,No thermal,capital,636.58575,636.58575,898.3064659146617,14,1.0,2,0,0,0,12.4,-
+blooms only,2,0.6,0.5,none,No thermal,lifecycle,898.3064659146617,636.58575,898.3064659146617,14,1.0,2,0,0,0,12.4,-
+blooms only,2,0.6,0.5,none,With MED,capital,218.81402200000005,218.81402200000005,686.7311126674749,8,1.0,2,7,0,0,2.0,CCGT
+blooms only,2,0.6,0.5,none,With MED,lifecycle,673.2196574039776,242.0881260000001,673.2196574039776,9,1.0,2,6,0,0,2.8,CCGT
+blooms only,2,0.6,0.5,all,No thermal,capital,401.7346875,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,0.6,0.5,all,No thermal,lifecycle,661.9093079674237,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,0.6,0.5,all,With MED,capital,215.39314162500006,215.39314162500006,657.3999461624584,9,1.375,2,6,0,0,2.0,CCGT
+blooms only,2,0.6,0.5,all,With MED,lifecycle,636.3907762406624,215.64004250000005,636.3907762406624,10,1.75,2,5,0,0,2.0,CCGT
+blooms only,2,0.5,0.4,none,No thermal,capital,377.38575,377.38575,578.6942907185943,14,1.0,2,0,0,0,9.5,-
+blooms only,2,0.5,0.4,none,No thermal,lifecycle,578.6942907185943,377.38575,578.6942907185943,14,1.0,2,0,0,0,9.5,-
+blooms only,2,0.5,0.4,none,With MED,capital,154.66233400000004,154.66233400000004,464.8042586567525,9,1.0,2,4,0,0,2.6,CCGT
+blooms only,2,0.5,0.4,none,With MED,lifecycle,459.4225689110529,177.96343800000005,459.4225689110529,11,1.0,2,3,0,0,3.5,CCGT
+blooms only,2,0.5,0.4,all,No thermal,capital,208.41468750000007,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,0.5,0.4,all,No thermal,lifecycle,423.5318939670236,208.41468750000007,423.5318939670236,14,1.75,2,0,0,0,4.4,-
+blooms only,2,0.5,0.4,all,With MED,capital,153.57779737500002,153.57779737500002,441.6555772103974,9,1.625,2,3,0,0,2.5,CCGT
+blooms only,2,0.5,0.4,all,With MED,lifecycle,423.39448306069943,177.15280225000004,423.39448306069943,13,1.75,2,1,0,0,3.3,CCGT
+blooms only,2,0.5,0.5,none,No thermal,capital,,,,,,,,,,,
+blooms only,2,0.5,0.5,none,No thermal,lifecycle,,,,,,,,,,,
+blooms only,2,0.5,0.5,none,With MED,capital,218.81402200000005,218.81402200000005,686.7311126674749,8,1.0,2,7,0,0,2.0,CCGT
+blooms only,2,0.5,0.5,none,With MED,lifecycle,673.2196574039776,242.0881260000001,673.2196574039776,9,1.0,2,6,0,0,2.8,CCGT
+blooms only,2,0.5,0.5,all,No thermal,capital,401.7346875,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,0.5,0.5,all,No thermal,lifecycle,661.9093079674237,401.7346875,661.9093079674237,14,1.75,2,0,0,0,7.1,-
+blooms only,2,0.5,0.5,all,With MED,capital,215.39314162500006,215.39314162500006,657.3999461624584,9,1.375,2,6,0,0,2.0,CCGT
+blooms only,2,0.5,0.5,all,With MED,lifecycle,636.3907762406624,215.64004250000005,636.3907762406624,10,1.75,2,5,0,0,2.0,CCGT
