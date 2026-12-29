@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper (reference below) and this repository."
 title: "resdesal: resilience screening of large seawater desalination plants"
-version: 1.0.0
+version: 2.0.0
 license: MIT
 repository-code: "https://github.com/musiddiqui85/resdesal"
 url: "https://github.com/musiddiqui85/resdesal"
@@ -17,7 +17,7 @@ authors:
     email: smzubair@kfupm.edu.sa
 preferred-citation:
   type: article
-  title: "Resilience of large seawater desalination plants to algal blooms and oil spills: a least-cost comparison of storage, strengthened reverse osmosis and thermal diversity"
+  title: "Screening the resilience of large seawater desalination plants to algal blooms and oil spills: a least-cost comparison of storage, reverse osmosis, and thermal diversity"
   authors:
     - family-names: Siddiqui
       given-names: M. Usama

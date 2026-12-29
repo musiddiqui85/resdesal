@@ -4,7 +4,8 @@
 
 A 12-day short bloom in which DAF and UF keep 10% of their output, the low end of their range, with the other
 inputs at their base values and critical demand at 40% of capacity. Three cases: the baseline plant with its
-existing 2.5 days of storage, and the two cheapest designs to build at the 99% coverage target (Table 5).
+existing 2.5 days of storage, and the two cheapest designs to build at the 99% coverage
+target if extra UF area has no effect (Table 5).
 
 Each asset's output is its normal output times the survival factors on its path (equation 1). The peak of
 the cumulative shortfall N is found in closed form by montecarlo.max_shortfall (equations 5-11). Critical
@@ -31,8 +32,8 @@ factors["daf_uf"] = 0.1  # the low end of the assumed 10-80%
 
 cases = [
     ("Baseline plant (A0)", build("A0"), P.storage / P.critical_demand),
-    ("Strengthened RO: 14 DAF + UF trains, 2 subsurface trains", option_for(14, 2, 0), 8.0),
-    ("With MED: 4 DAF + UF trains, 2 subsurface trains, 4 MED units", option_for(4, 2, 4, "A4"), 4.5),
+    ("Strengthened RO: DAF + UF on all 16 trains", option_for(16, 0, 0), 12.7),
+    ("With MED: 10 DAF + UF trains, 5 MED units", option_for(10, 0, 5, "A4"), 5.5),
 ]
 print(f"Short bloom of {T:g} days, recovery over {rec:g} days to {gamma:.0%} of the lost output, derated until "
       f"{L:g} days after the event.\n")

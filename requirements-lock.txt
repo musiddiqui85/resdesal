@@ -2,6 +2,7 @@
 # pip install -r requirements-lock.txt && pip install -e . --no-deps
 numpy==2.4.1
 scipy==1.16.3
+numba==0.66.0
 matplotlib==3.10.8
 SALib==1.6.0
 pillow==12.1.0

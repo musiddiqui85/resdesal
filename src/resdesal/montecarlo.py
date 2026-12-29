@@ -218,7 +218,7 @@ def severity_copula(x: dict[str, np.ndarray], hazard: Hazard, rho: float, seed: 
         u_new = norm.cdf(sign * np.sqrt(rho) * z0 + np.sqrt(1.0 - rho) * norm.ppf(u))
         y[key] = from_uniform(s, u_new)
         if key == "med_process" and "msf_process" in hazard.factors:
-            y["msf_process"] = from_uniform(hazard.factors["msf_process"], u_new)  # the linked draw (D3)
+            y["msf_process"] = from_uniform(hazard.factors["msf_process"], u_new)  # the linked draw
     return y
 
 

@@ -1,4 +1,4 @@
-"""Cost sensitivity of the complete-design comparison (Table 6 and Table S14 of the paper).
+"""Cost sensitivity of the complete-design comparison (first version, its cases are reused in Table S14 of the paper).
 
     PYTHONPATH=src python scripts/cost_sensitivity.py
 

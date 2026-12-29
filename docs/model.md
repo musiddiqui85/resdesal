@@ -65,20 +65,30 @@ version (15) adds fixed O&M and the energy premium of the thermal units over 25 
 | *T*\* | `screening.breakeven_duration`, `screening.cover_cost` |
 | Cost per surviving capacity, capital and lifecycle | `economics.Measure`, `economics.measures` |
 | Annuity factor, steam and fuel premiums, boiler capital | `economics.annuity_factor`, `economics.med_energy_premium`, `economics.boiler_capex` |
-| Extra capital and lifecycle cost of a complete design | `scripts/design_study.py`, `costs` |
+| Extra capital and lifecycle cost of a complete design | `scripts/design_pricing.py`, `price` |
 
 ## 4. Coverage and the equal-service comparison
 
 For each hazard, *M* = 50,000 draws sample the outage length, recovery time, tank level at onset (50–100%), node
 survival factors and restart. The same draws are used for every design. Coverage is the share of draws in which
 the peak shortfall does not exceed the storage at onset (16). A design meets a target if its coverage reaches it
-in each target hazard: severe blooms, short blooms and precautionary oil closures.
+in each target hazard: severe blooms, short blooms and precautionary oil closures. The paper asks more: the lower end
+of the exact 95% confidence interval of the coverage must reach the target.
+
+With no start-up delay, a design enters the closed form only through its σ and its lost output. The scripts of the
+revised comparison use this to score every design quickly (`scripts/round2_model.py`), and the tests check the fast
+code against `montecarlo.evaluate`.
 
 | Item | Code |
 |---|---|
 | Draws, with the paper's seed | `montecarlo.sample_inputs` (seed 20261102 in `scripts/run_studies.py`) |
 | Peak shortfall, coverage and unserved water of each draw | `montecarlo.evaluate` returning `montecarlo.Draws` (`met`, `unserved`) |
-| Every design (0–16 DAF + UF trains, 0–2 subsurface trains, 0–20 MED, 0–6 MSF units, 2.5–12 days of storage) | `scripts/design_study.py`, `designs`, `option_for`, `enumerate_designs` |
-| Cheapest design per family and target | `scripts/design_study.py`, `best` |
-| Total-order Sobol indices (17) | `scripts/run_studies.py`, `sobol` (SALib) |
-| Smallest DAF + UF output for which strengthened RO alone suffices, *f*\* (18) | `scripts/run_studies.py`, `pretreatment_threshold` |
+| A design as an option (DAF + UF trains, subsurface trains, MED, MSF units) | `scripts/design_study.py`, `option_for` |
+| Selection rule (exact interval of the coverage) | `scripts/design_pricing.py`, `interval`, `bound_target` |
+| Fast coverage of many designs, and of events in which output falls, stops again or is held back | `scripts/round2_model.py`, `need_ratio`, `profile_ratio` |
+| Extra UF area: cost, and the share of the loss that it recovers | `scripts/design_pricing.py`, `price`, and `scripts/round2_model.py`, `SHORT` |
+| Prices in 2023 USD | `scripts/design_pricing.py`, `BASE` |
+| Cheapest design per family and target, up to 1.75 times the UF area and 20 days of storage | `scripts/main_comparison_study.py` |
+| Event variability and unknown responses apart | `scripts/knowledge_study.py` |
+| Total-order Sobol indices (Table S6) | `scripts/run_studies.py`, `sobol` (SALib) |
+| Smallest DAF + UF output for which strengthened RO alone suffices, *f*\* (17) | `scripts/run_studies.py`, `pretreatment_threshold` |

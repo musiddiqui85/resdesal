@@ -1,4 +1,4 @@
-"""MSF entry threshold (Fig. 9 and Section 3.7 of the paper).
+"""MSF entry threshold (first version of Section 3.7 of the paper).
 
     PYTHONPATH=src python scripts/msf_threshold.py
 

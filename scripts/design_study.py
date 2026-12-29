@@ -1,4 +1,4 @@
-"""Equal-service comparison of complete designs (Section 3.3 of the paper).
+"""Equal-service comparison of complete designs on the design space and costs of the first version of the paper.
 
     PYTHONPATH=src python scripts/design_study.py
 

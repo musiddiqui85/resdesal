@@ -1,4 +1,4 @@
-"""Tests of the assumptions that decide the design choice (Sections 3.4 and 3.5 of the paper).
+"""Tests of the assumptions that decide the design choice (first version, its cases are reused in Section 3.5 of the paper).
 
     PYTHONPATH=src python scripts/assumption_study.py [sensitivity] [stress] [map] [grid]
 

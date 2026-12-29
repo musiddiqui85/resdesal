@@ -1,4 +1,4 @@
-"""Monte Carlo coverage of the fixed-size design options A0-A7 (Section 3.2 and Fig. 6a of the paper).
+"""Monte Carlo coverage of the fixed-size design options A0-A7 (Section S19 and Fig. S2 of the paper).
 
     python examples/03_option_coverage.py [draws]
 
